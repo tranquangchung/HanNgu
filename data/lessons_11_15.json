@@ -1,0 +1,2145 @@
+[
+ {
+  "id": 11,
+  "title_zh": "我们都是留学生",
+  "title_py": "Wǒmen dōu shì liúxuéshēng",
+  "title_vi": "Chúng tôi đều là lưu học sinh",
+  "dialogs": [
+   {
+    "title": "(一) 这位是王教授",
+    "context": "Thư ký giới thiệu giáo sư Vương với hiệu trưởng...",
+    "lines": [
+     {
+      "s": "秘书",
+      "zh": "我先介绍一下儿，这是马校长，这位是王教授。",
+      "py": "Wǒ xiān jièshào yíxiàr, zhè shì Mǎ xiàozhǎng, zhè wèi shì Wáng jiàoshòu.",
+      "vi": "Trước tiên tôi xin giới thiệu một chút, đây là hiệu trưởng Mã, vị này là giáo sư Vương."
+     },
+     {
+      "s": "马校长",
+      "zh": "欢迎您，王教授。",
+      "py": "Huānyíng nín, Wáng jiàoshòu.",
+      "vi": "Hoan nghênh ông, giáo sư Vương."
+     },
+     {
+      "s": "王教授",
+      "zh": "谢谢！",
+      "py": "Xièxie!",
+      "vi": "Cảm ơn!"
+     }
+    ]
+   },
+   {
+    "title": "(二) 我们都是留学生",
+    "context": "",
+    "lines": [
+     {
+      "s": "A",
+      "zh": "你是留学生吗？",
+      "py": "Nǐ shì liúxuéshēng ma?",
+      "vi": "Bạn là lưu học sinh à?"
+     },
+     {
+      "s": "B",
+      "zh": "是。",
+      "py": "Shì.",
+      "vi": "Vâng."
+     },
+     {
+      "s": "A",
+      "zh": "罗兰也是留学生吗？",
+      "py": "Luólán yě shì liúxuéshēng ma?",
+      "vi": "Roland cũng là lưu học sinh à?"
+     },
+     {
+      "s": "B",
+      "zh": "她也是留学生。我们都是留学生。",
+      "py": "Tā yě shì liúxuéshēng. Wǒmen dōu shì liúxuéshēng.",
+      "vi": "Cô ấy cũng là lưu học sinh. Chúng tôi đều là lưu học sinh."
+     },
+     {
+      "s": "A",
+      "zh": "张东和田芳也都是留学生吗？",
+      "py": "Zhāng Dōng hé Tián Fāng yě dōu shì liúxuéshēng ma?",
+      "vi": "Trương Đông và Điền Phương cũng đều là lưu học sinh à?"
+     },
+     {
+      "s": "B",
+      "zh": "不，他们俩不是留学生。他们都是中国学生。",
+      "py": "Bù, tāmen liǎ bú shì liúxuéshēng. Tāmen dōu shì Zhōngguó xuésheng.",
+      "vi": "Không, hai người họ không phải là lưu học sinh. Họ đều là sinh viên Trung Quốc."
+     }
+    ]
+   },
+   {
+    "title": "(三) 你也是中国人吗",
+    "context": "",
+    "lines": [
+     {
+      "s": "爱德华",
+      "zh": "他是中国人吗？",
+      "py": "Tā shì Zhōngguó rén ma?",
+      "vi": "Anh ấy là người Trung Quốc à?"
+     },
+     {
+      "s": "李昌浩",
+      "zh": "是。",
+      "py": "Shì.",
+      "vi": "Đúng vậy."
+     },
+     {
+      "s": "爱德华",
+      "zh": "你也是中国人吗？",
+      "py": "Nǐ yě shì Zhōngguó rén ma?",
+      "vi": "Bạn cũng là người Trung Quốc à?"
+     },
+     {
+      "s": "李昌浩",
+      "zh": "不是。我是韩国人。",
+      "py": "Bú shì. Wǒ shì Hánguó rén.",
+      "vi": "Không phải. Tôi là người Hàn Quốc."
+     },
+     {
+      "s": "爱德华",
+      "zh": "对不起。",
+      "py": "Duìbuqǐ.",
+      "vi": "Xin lỗi."
+     },
+     {
+      "s": "李昌浩",
+      "zh": "没什么。",
+      "py": "Méi shénme.",
+      "vi": "Không có gì."
+     }
+    ]
+   }
+  ],
+  "vocab": [
+   {
+    "zh": "秘书",
+    "py": "mìshū",
+    "pos": "danh từ",
+    "hv": "bí thư",
+    "vi": "thư ký"
+   },
+   {
+    "zh": "先",
+    "py": "xiān",
+    "pos": "phó từ",
+    "hv": "tiên",
+    "vi": "trước, trước tiên"
+   },
+   {
+    "zh": "介绍",
+    "py": "jièshào",
+    "pos": "động từ",
+    "hv": "giới thiệu",
+    "vi": "giới thiệu"
+   },
+   {
+    "zh": "一下儿",
+    "py": "yíxiàr",
+    "pos": "số lượng từ",
+    "hv": "nhất hạ nhi",
+    "vi": "một chút, một tí (dùng sau động từ, biểu thị hành động ngắn hoặc thử)"
+   },
+   {
+    "zh": "校长",
+    "py": "xiàozhǎng",
+    "pos": "danh từ",
+    "hv": "hiệu trưởng",
+    "vi": "hiệu trưởng"
+   },
+   {
+    "zh": "位",
+    "py": "wèi",
+    "pos": "lượng từ",
+    "hv": "vị",
+    "vi": "vị (chỉ người)"
+   },
+   {
+    "zh": "教授",
+    "py": "jiàoshòu",
+    "pos": "danh từ",
+    "hv": "giáo thụ",
+    "vi": "giáo sư"
+   },
+   {
+    "zh": "欢迎",
+    "py": "huānyíng",
+    "pos": "động từ",
+    "hv": "hoan nghênh",
+    "vi": "hoan nghênh, chào mừng"
+   },
+   {
+    "zh": "留学生",
+    "py": "liúxuéshēng",
+    "pos": "danh từ",
+    "hv": "lưu học sinh",
+    "vi": "lưu học sinh"
+   },
+   {
+    "zh": "留学",
+    "py": "liú xué",
+    "pos": "động từ",
+    "hv": "lưu học",
+    "vi": "du học"
+   },
+   {
+    "zh": "我们",
+    "py": "wǒmen",
+    "pos": "đại từ",
+    "hv": "ngã môn",
+    "vi": "chúng tôi, chúng ta"
+   },
+   {
+    "zh": "你们",
+    "py": "nǐmen",
+    "pos": "đại từ",
+    "hv": "nhĩ môn",
+    "vi": "các bạn, các anh, các chị"
+   },
+   {
+    "zh": "他们",
+    "py": "tāmen",
+    "pos": "đại từ",
+    "hv": "tha môn",
+    "vi": "họ, bọn họ"
+   },
+   {
+    "zh": "都",
+    "py": "dōu",
+    "pos": "phó từ",
+    "hv": "đô",
+    "vi": "đều"
+   },
+   {
+    "zh": "和",
+    "py": "hé",
+    "pos": "liên từ",
+    "hv": "hoà",
+    "vi": "và"
+   },
+   {
+    "zh": "俩",
+    "py": "liǎ",
+    "pos": "số từ",
+    "hv": "lạng",
+    "vi": "hai (người)"
+   },
+   {
+    "zh": "学生",
+    "py": "xuésheng",
+    "pos": "danh từ",
+    "hv": "học sinh",
+    "vi": "học sinh"
+   },
+   {
+    "zh": "没什么",
+    "py": "méi shénme",
+    "pos": "cụm từ",
+    "hv": "một thậm ma",
+    "vi": "không có gì"
+   }
+  ],
+  "proper": [
+   {
+    "zh": "马",
+    "py": "Mǎ",
+    "vi": "Mã (họ của người Trung Quốc)"
+   },
+   {
+    "zh": "田芳",
+    "py": "Tián Fāng",
+    "vi": "Điền Phương (tên người Trung Quốc)"
+   },
+   {
+    "zh": "罗兰",
+    "py": "Luólán",
+    "vi": "Roland (tên người)"
+   },
+   {
+    "zh": "爱德华",
+    "py": "Àidéhuá",
+    "vi": "Edward (tên người)"
+   }
+  ],
+  "patterns": [
+   {
+    "zh": "我先介绍一下儿。",
+    "py": "Wǒ xiān jièshào yíxiàr.",
+    "vi": "Trước tiên tôi xin giới thiệu một chút."
+   },
+   {
+    "zh": "这位是王教授。",
+    "py": "Zhè wèi shì Wáng jiàoshòu.",
+    "vi": "Vị này là giáo sư Vương."
+   },
+   {
+    "zh": "欢迎您！",
+    "py": "Huānyíng nín!",
+    "vi": "Hoan nghênh ông/bà!"
+   },
+   {
+    "zh": "你是留学生吗？",
+    "py": "Nǐ shì liúxuéshēng ma?",
+    "vi": "Bạn là lưu học sinh à?"
+   },
+   {
+    "zh": "我们都是留学生。",
+    "py": "Wǒmen dōu shì liúxuéshēng.",
+    "vi": "Chúng tôi đều là lưu học sinh."
+   },
+   {
+    "zh": "他们俩不是留学生。",
+    "py": "Tāmen liǎ bú shì liúxuéshēng.",
+    "vi": "Hai người họ không phải là lưu học sinh."
+   },
+   {
+    "zh": "对不起。——没什么。",
+    "py": "Duìbuqǐ. —— Méi shénme.",
+    "vi": "Xin lỗi. —— Không có gì."
+   }
+  ],
+  "grammar": [
+   {
+    "title": "Chú thích: 我先介绍一下儿",
+    "explain": "Câu này có nghĩa là “Trước tiên tôi xin giới thiệu…”, dùng khi mở đầu giới thiệu người khác. 一下儿 đặt sau động từ biểu thị hành động ngắn, nhẹ nhàng.",
+    "examples": [
+     {
+      "zh": "我先介绍一下儿，这是马校长。",
+      "py": "Wǒ xiān jièshào yíxiàr, zhè shì Mǎ xiàozhǎng.",
+      "vi": "Trước tiên tôi xin giới thiệu một chút, đây là hiệu trưởng Mã."
+     }
+    ]
+   },
+   {
+    "title": "Hỏi như thế nào (1): Câu hỏi “…吗？”",
+    "explain": "Cuối câu trần thuật thêm trợ từ ngữ khí “吗” biểu thị sự nghi vấn, tạo thành câu hỏi có - không. Công thức: Câu trần thuật + 吗？",
+    "examples": [
+     {
+      "zh": "你是中国人吗？——是。（我是中国人。）",
+      "py": "Nǐ shì Zhōngguó rén ma? —— Shì. (Wǒ shì Zhōngguó rén.)",
+      "vi": "Bạn là người Trung Quốc à? —— Vâng. (Tôi là người Trung Quốc.)"
+     },
+     {
+      "zh": "你是老师吗？——不是。我是学生。",
+      "py": "Nǐ shì lǎoshī ma? —— Bú shì. Wǒ shì xuésheng.",
+      "vi": "Bạn là giáo viên à? —— Không phải. Tôi là học sinh."
+     },
+     {
+      "zh": "他们都是留学生吗？——他们都是留学生。",
+      "py": "Tāmen dōu shì liúxuéshēng ma? —— Tāmen dōu shì liúxuéshēng.",
+      "vi": "Họ đều là lưu học sinh à? —— Họ đều là lưu học sinh."
+     }
+    ]
+   },
+   {
+    "title": "Trạng ngữ (状语)",
+    "explain": "Thành phần bổ nghĩa đứng trước động từ và hình dung từ gọi là trạng ngữ. Phó từ, hình dung từ… đều có thể làm trạng ngữ.",
+    "examples": [
+     {
+      "zh": "爸爸妈妈都很好。",
+      "py": "Bàba māma dōu hěn hǎo.",
+      "vi": "Bố mẹ đều rất khỏe."
+     },
+     {
+      "zh": "汉字很难。",
+      "py": "Hànzì hěn nán.",
+      "vi": "Chữ Hán rất khó."
+     },
+     {
+      "zh": "语法不太难。",
+      "py": "Yǔfǎ bú tài nán.",
+      "vi": "Ngữ pháp không khó lắm."
+     }
+    ]
+   },
+   {
+    "title": "Phó từ “也” và “都”",
+    "explain": "Phó từ “也” (cũng) và “都” (đều) đứng trước động từ hoặc hình dung từ, làm trạng ngữ trong câu. Chúng không thể đứng trước chủ ngữ: không nói *也玛丽是留学生, *都他们是留学生. Công thức: Chủ ngữ + 也/都 + Động từ/Hình dung từ.",
+    "examples": [
+     {
+      "zh": "（麦克是留学生，）玛丽也是留学生。",
+      "py": "(Màikè shì liúxuéshēng,) Mǎlì yě shì liúxuéshēng.",
+      "vi": "(Mike là lưu học sinh,) Mary cũng là lưu học sinh."
+     },
+     {
+      "zh": "（田芳不是留学生，）张东也不是留学生。",
+      "py": "(Tián Fāng bú shì liúxuéshēng,) Zhāng Dōng yě bú shì liúxuéshēng.",
+      "vi": "(Điền Phương không phải lưu học sinh,) Trương Đông cũng không phải lưu học sinh."
+     },
+     {
+      "zh": "（麦克是留学生，玛丽也是留学生，）他们都是留学生。",
+      "py": "(Màikè shì liúxuéshēng, Mǎlì yě shì liúxuéshēng,) tāmen dōu shì liúxuéshēng.",
+      "vi": "(Mike là lưu học sinh, Mary cũng là lưu học sinh,) họ đều là lưu học sinh."
+     }
+    ]
+   },
+   {
+    "title": "Ngữ âm: Trọng âm câu (1)",
+    "explain": "Trong câu có một thành phần quan trọng hơn được đọc nhấn mạnh. Câu chủ-vị đơn giản: nhấn vị ngữ; nếu chủ ngữ là đại từ nghi vấn thì nhấn đại từ nghi vấn; câu có tân ngữ: nhấn tân ngữ; câu có định ngữ, trạng ngữ: thường nhấn định ngữ, trạng ngữ. Định ngữ do “一” + lượng từ tạo thành thì không nhấn.",
+    "examples": [
+     {
+      "zh": "爸爸'很忙。",
+      "py": "Bàba hěn máng.",
+      "vi": "Bố rất bận."
+     },
+     {
+      "zh": "'谁去？",
+      "py": "Shéi qù?",
+      "vi": "Ai đi?"
+     },
+     {
+      "zh": "我学习'汉语。",
+      "py": "Wǒ xuéxí Hànyǔ.",
+      "vi": "Tôi học tiếng Hán."
+     },
+     {
+      "zh": "他'也是留学生。",
+      "py": "Tā yě shì liúxuéshēng.",
+      "vi": "Anh ấy cũng là lưu học sinh."
+     },
+     {
+      "zh": "我吃一个'包子。",
+      "py": "Wǒ chī yí ge bāozi.",
+      "vi": "Tôi ăn một cái bánh bao."
+     }
+    ]
+   },
+   {
+    "title": "Ngữ âm: Ngữ điệu (1)",
+    "explain": "Tiếng Hán có hai loại ngữ điệu: lên giọng và xuống giọng, chủ yếu thể hiện ở âm tiết được nhấn mạnh cuối cùng. Thông thường câu nghi vấn đọc lên giọng, câu trần thuật đọc xuống giọng.",
+    "examples": [
+     {
+      "zh": "你是留学生吗？↗",
+      "py": "Nǐ shì liúxuéshēng ma?",
+      "vi": "Bạn là lưu học sinh à?"
+     },
+     {
+      "zh": "我是留学生。↘",
+      "py": "Wǒ shì liúxuéshēng.",
+      "vi": "Tôi là lưu học sinh."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 12,
+  "title_zh": "你在哪儿学习汉语",
+  "title_py": "Nǐ zài nǎr xuéxí Hànyǔ",
+  "title_vi": "Bạn học tiếng Hán ở đâu",
+  "dialogs": [
+   {
+    "title": "(一) 你在哪儿学习汉语",
+    "context": "",
+    "lines": [
+     {
+      "s": "A",
+      "zh": "你在哪儿学习汉语？",
+      "py": "Nǐ zài nǎr xuéxí Hànyǔ?",
+      "vi": "Bạn học tiếng Hán ở đâu?"
+     },
+     {
+      "s": "B",
+      "zh": "在北京语言大学。",
+      "py": "Zài Běijīng Yǔyán Dàxué.",
+      "vi": "Ở Đại học Ngôn ngữ Bắc Kinh."
+     },
+     {
+      "s": "A",
+      "zh": "你们的老师怎么样？",
+      "py": "Nǐmen de lǎoshī zěnmeyàng?",
+      "vi": "Thầy cô giáo của các bạn thế nào?"
+     },
+     {
+      "s": "B",
+      "zh": "很好！",
+      "py": "Hěn hǎo!",
+      "vi": "Rất tốt!"
+     },
+     {
+      "s": "A",
+      "zh": "你觉得学习汉语难吗？",
+      "py": "Nǐ juéde xuéxí Hànyǔ nán ma?",
+      "vi": "Bạn thấy học tiếng Hán có khó không?"
+     },
+     {
+      "s": "B",
+      "zh": "我觉得汉语语法不太难。听和说也比较容易，但是读和写很难。",
+      "py": "Wǒ juéde Hànyǔ yǔfǎ bú tài nán. Tīng hé shuō yě bǐjiào róngyì, dànshì dú hé xiě hěn nán.",
+      "vi": "Tôi thấy ngữ pháp tiếng Hán không khó lắm. Nghe và nói cũng tương đối dễ, nhưng đọc và viết rất khó."
+     }
+    ]
+   },
+   {
+    "title": "(二) 你们的老师是谁",
+    "context": "",
+    "lines": [
+     {
+      "s": "A",
+      "zh": "我给你们介绍一下儿，这位是新同学，是我的同屋。",
+      "py": "Wǒ gěi nǐmen jièshào yíxiàr, zhè wèi shì xīn tóngxué, shì wǒ de tóngwū.",
+      "vi": "Tôi giới thiệu với các bạn một chút, đây là bạn học mới, là bạn cùng phòng của tôi."
+     },
+     {
+      "s": "B",
+      "zh": "你好！你在哪个班学习？",
+      "py": "Nǐ hǎo! Nǐ zài nǎge bān xuéxí?",
+      "vi": "Chào bạn! Bạn học ở lớp nào?"
+     },
+     {
+      "s": "C",
+      "zh": "在103班。",
+      "py": "Zài yāo líng sān bān.",
+      "vi": "Ở lớp 103."
+     },
+     {
+      "s": "B",
+      "zh": "你们的老师是谁？",
+      "py": "Nǐmen de lǎoshī shì shéi?",
+      "vi": "Giáo viên của các bạn là ai?"
+     },
+     {
+      "s": "C",
+      "zh": "我们的老师是林老师。",
+      "py": "Wǒmen de lǎoshī shì Lín lǎoshī.",
+      "vi": "Giáo viên của chúng tôi là thầy Lâm."
+     }
+    ]
+   }
+  ],
+  "vocab": [
+   {
+    "zh": "语言",
+    "py": "yǔyán",
+    "pos": "danh từ",
+    "hv": "ngữ ngôn",
+    "vi": "ngôn ngữ"
+   },
+   {
+    "zh": "大学",
+    "py": "dàxué",
+    "pos": "danh từ",
+    "hv": "đại học",
+    "vi": "đại học"
+   },
+   {
+    "zh": "怎么样",
+    "py": "zěnmeyàng",
+    "pos": "đại từ",
+    "hv": "chẩm ma dạng",
+    "vi": "như thế nào (hỏi về tính chất, tình trạng, cách thức)"
+   },
+   {
+    "zh": "觉得",
+    "py": "juéde",
+    "pos": "động từ",
+    "hv": "giác đắc",
+    "vi": "cảm thấy, cho rằng"
+   },
+   {
+    "zh": "语法",
+    "py": "yǔfǎ",
+    "pos": "danh từ",
+    "hv": "ngữ pháp",
+    "vi": "ngữ pháp"
+   },
+   {
+    "zh": "听",
+    "py": "tīng",
+    "pos": "động từ",
+    "hv": "thính",
+    "vi": "nghe"
+   },
+   {
+    "zh": "说",
+    "py": "shuō",
+    "pos": "động từ",
+    "hv": "thuyết",
+    "vi": "nói, kể"
+   },
+   {
+    "zh": "比较",
+    "py": "bǐjiào",
+    "pos": "phó từ, động từ",
+    "hv": "tỉ giáo",
+    "vi": "tương đối; so sánh"
+   },
+   {
+    "zh": "容易",
+    "py": "róngyì",
+    "pos": "tính từ",
+    "hv": "dung dị",
+    "vi": "dễ, dễ dàng"
+   },
+   {
+    "zh": "但是",
+    "py": "dànshì",
+    "pos": "liên từ",
+    "hv": "đãn thị",
+    "vi": "nhưng"
+   },
+   {
+    "zh": "读",
+    "py": "dú",
+    "pos": "động từ",
+    "hv": "độc",
+    "vi": "đọc"
+   },
+   {
+    "zh": "写",
+    "py": "xiě",
+    "pos": "động từ",
+    "hv": "tả",
+    "vi": "viết"
+   },
+   {
+    "zh": "给",
+    "py": "gěi",
+    "pos": "giới từ",
+    "hv": "cấp",
+    "vi": "tới, cho"
+   },
+   {
+    "zh": "新",
+    "py": "xīn",
+    "pos": "tính từ",
+    "hv": "tân",
+    "vi": "mới"
+   },
+   {
+    "zh": "同学",
+    "py": "tóngxué",
+    "pos": "danh từ",
+    "hv": "đồng học",
+    "vi": "bạn học, bạn cùng lớp"
+   },
+   {
+    "zh": "同屋",
+    "py": "tóngwū",
+    "pos": "danh từ",
+    "hv": "đồng ốc",
+    "vi": "bạn cùng phòng"
+   },
+   {
+    "zh": "班",
+    "py": "bān",
+    "pos": "danh từ",
+    "hv": "ban",
+    "vi": "lớp"
+   }
+  ],
+  "proper": [
+   {
+    "zh": "北京语言大学",
+    "py": "Běijīng Yǔyán Dàxué",
+    "vi": "Trường Đại học Ngôn ngữ Bắc Kinh"
+   },
+   {
+    "zh": "林",
+    "py": "Lín",
+    "vi": "Lâm (họ của người Trung Quốc)"
+   }
+  ],
+  "patterns": [
+   {
+    "zh": "你在哪儿学习汉语？",
+    "py": "Nǐ zài nǎr xuéxí Hànyǔ?",
+    "vi": "Bạn học tiếng Hán ở đâu?"
+   },
+   {
+    "zh": "你们的老师怎么样？",
+    "py": "Nǐmen de lǎoshī zěnmeyàng?",
+    "vi": "Thầy cô giáo của các bạn thế nào?"
+   },
+   {
+    "zh": "你觉得学习汉语难吗？",
+    "py": "Nǐ juéde xuéxí Hànyǔ nán ma?",
+    "vi": "Bạn thấy học tiếng Hán có khó không?"
+   },
+   {
+    "zh": "听和说也比较容易，但是读和写很难。",
+    "py": "Tīng hé shuō yě bǐjiào róngyì, dànshì dú hé xiě hěn nán.",
+    "vi": "Nghe và nói cũng tương đối dễ, nhưng đọc và viết rất khó."
+   },
+   {
+    "zh": "我给你们介绍一下儿。",
+    "py": "Wǒ gěi nǐmen jièshào yíxiàr.",
+    "vi": "Tôi giới thiệu với các bạn một chút."
+   },
+   {
+    "zh": "你在哪个班学习？",
+    "py": "Nǐ zài nǎge bān xuéxí?",
+    "vi": "Bạn học ở lớp nào?"
+   },
+   {
+    "zh": "你们的老师是谁？",
+    "py": "Nǐmen de lǎoshī shì shéi?",
+    "vi": "Giáo viên của các bạn là ai?"
+   }
+  ],
+  "grammar": [
+   {
+    "title": "Hỏi như thế nào (2): Dùng đại từ nghi vấn để hỏi",
+    "explain": "Dùng đại từ nghi vấn 谁, 什么, 哪, 哪儿 (哪里), 怎么, 怎么样, 几, 多少… để hỏi về một sự vật hoặc số lượng cụ thể. Chú ý: ngoài câu hỏi dạng “câu trần thuật + 吗”, cuối các câu hỏi khác không thể dùng “吗”; không nói *你是哪国人吗？",
+    "examples": [
+     {
+      "zh": "谁叫玛丽？——我叫玛丽。",
+      "py": "Shéi jiào Mǎlì? —— Wǒ jiào Mǎlì.",
+      "vi": "Ai tên là Mary? —— Tôi tên là Mary."
+     },
+     {
+      "zh": "你们的老师是谁？——我们的老师是林老师。",
+      "py": "Nǐmen de lǎoshī shì shéi? —— Wǒmen de lǎoshī shì Lín lǎoshī.",
+      "vi": "Giáo viên của các bạn là ai? —— Giáo viên của chúng tôi là thầy Lâm."
+     },
+     {
+      "zh": "你学习什么？——我学习汉语。",
+      "py": "Nǐ xuéxí shénme? —— Wǒ xuéxí Hànyǔ.",
+      "vi": "Bạn học gì? —— Tôi học tiếng Hán."
+     },
+     {
+      "zh": "你是哪国人？——我是日本人。",
+      "py": "Nǐ shì nǎ guó rén? —— Wǒ shì Rìběn rén.",
+      "vi": "Bạn là người nước nào? —— Tôi là người Nhật Bản."
+     },
+     {
+      "zh": "你去哪儿？——我去图书馆。",
+      "py": "Nǐ qù nǎr? —— Wǒ qù túshūguǎn.",
+      "vi": "Bạn đi đâu? —— Tôi đi thư viện."
+     },
+     {
+      "zh": "你觉得这个大学怎么样？——我觉得这个大学很好。",
+      "py": "Nǐ juéde zhège dàxué zěnmeyàng? —— Wǒ juéde zhège dàxué hěn hǎo.",
+      "vi": "Bạn thấy trường đại học này thế nào? —— Tôi thấy trường này rất tốt."
+     },
+     {
+      "zh": "今天星期几？——今天星期三。",
+      "py": "Jīntiān xīngqī jǐ? —— Jīntiān xīngqīsān.",
+      "vi": "Hôm nay thứ mấy? —— Hôm nay thứ Tư."
+     },
+     {
+      "zh": "苹果一斤多少钱？——苹果一斤六块。",
+      "py": "Píngguǒ yì jīn duōshao qián? —— Píngguǒ yì jīn liù kuài.",
+      "vi": "Táo bao nhiêu tiền một cân? —— Táo sáu đồng một cân."
+     }
+    ]
+   },
+   {
+    "title": "Định ngữ và trợ từ kết cấu “的”",
+    "explain": "Thành phần bổ nghĩa cho danh từ hoặc ngữ danh từ gọi là định ngữ, đặt trước trung tâm ngữ. “的” đặt sau định ngữ là tiêu chí hình thức của định ngữ. (1) Danh từ/đại từ làm định ngữ biểu thị quan hệ sở hữu thì phải thêm “的”. (2) Cụm “很 + hình dung từ” làm định ngữ phải thêm “的”. (3) Có khi giữa định ngữ và trung tâm ngữ không dùng “的” (quan hệ chặt chẽ, chỉ tính chất).",
+    "examples": [
+     {
+      "zh": "这是图书馆的书。",
+      "py": "Zhè shì túshūguǎn de shū.",
+      "vi": "Đây là sách của thư viện."
+     },
+     {
+      "zh": "她是玛丽的同学。",
+      "py": "Tā shì Mǎlì de tóngxué.",
+      "vi": "Cô ấy là bạn học của Mary."
+     },
+     {
+      "zh": "我的书　老师的本子　我们的老师",
+      "py": "wǒ de shū, lǎoshī de běnzi, wǒmen de lǎoshī",
+      "vi": "sách của tôi, vở của thầy giáo, thầy giáo của chúng tôi"
+     },
+     {
+      "zh": "很好的同学　很新的杂志",
+      "py": "hěn hǎo de tóngxué, hěn xīn de zázhì",
+      "vi": "người bạn học rất tốt, tạp chí rất mới"
+     },
+     {
+      "zh": "男同学　中文书　汉语老师",
+      "py": "nán tóngxué, Zhōngwén shū, Hànyǔ lǎoshī",
+      "vi": "bạn học nam, sách tiếng Trung, giáo viên tiếng Hán"
+     }
+    ]
+   },
+   {
+    "title": "Giới từ “在” và “给”",
+    "explain": "“在” + từ chỉ nơi chốn đặt trước động từ vị ngữ, biểu thị địa điểm xảy ra động tác. “给” biểu thị đối tượng hoặc người tiếp nhận của hành vi. Công thức: Chủ ngữ + 在 + nơi chốn + Động từ; Chủ ngữ + 给 + người + Động từ.",
+    "examples": [
+     {
+      "zh": "我在北京语言大学学习。",
+      "py": "Wǒ zài Běijīng Yǔyán Dàxué xuéxí.",
+      "vi": "Tôi học ở Đại học Ngôn ngữ Bắc Kinh."
+     },
+     {
+      "zh": "他在十楼住。",
+      "py": "Tā zài shí lóu zhù.",
+      "vi": "Anh ấy ở tầng mười."
+     },
+     {
+      "zh": "给你介绍一下，这是我同屋。",
+      "py": "Gěi nǐ jièshào yíxià, zhè shì wǒ tóngwū.",
+      "vi": "Giới thiệu với bạn một chút, đây là bạn cùng phòng của tôi."
+     },
+     {
+      "zh": "下午，她给妈妈打电话。",
+      "py": "Xiàwǔ, tā gěi māma dǎ diànhuà.",
+      "vi": "Buổi chiều, cô ấy gọi điện cho mẹ."
+     }
+    ]
+   },
+   {
+    "title": "Ngữ âm: Trọng âm câu (2)",
+    "explain": "Định ngữ thường đọc nhấn mạnh, còn trợ từ kết cấu “的” luôn đọc nhẹ. Khi cụm giới từ - tân ngữ làm trạng ngữ và sau động từ có tân ngữ, tân ngữ của giới từ và của động từ đều nhấn mạnh, giới từ đọc nhẹ.",
+    "examples": [
+     {
+      "zh": "王老师是'我们的老师。",
+      "py": "Wáng lǎoshī shì wǒmen de lǎoshī.",
+      "vi": "Thầy Vương là thầy giáo của chúng tôi."
+     },
+     {
+      "zh": "我在'语言大学学习'汉语。",
+      "py": "Wǒ zài Yǔyán Dàxué xuéxí Hànyǔ.",
+      "vi": "Tôi học tiếng Hán ở Đại học Ngôn ngữ."
+     }
+    ]
+   },
+   {
+    "title": "Ngữ âm: Ngữ điệu (2)",
+    "explain": "Câu hỏi chỉ định riêng (dùng đại từ nghi vấn) có ngữ điệu tương đối cao, nhấn mạnh đại từ nghi vấn, cuối câu xuống giọng.",
+    "examples": [
+     {
+      "zh": "你学习'什么？",
+      "py": "Nǐ xuéxí shénme?",
+      "vi": "Bạn học gì?"
+     },
+     {
+      "zh": "我学习'汉语。",
+      "py": "Wǒ xuéxí Hànyǔ.",
+      "vi": "Tôi học tiếng Hán."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 13,
+  "title_zh": "这是不是中药",
+  "title_py": "Zhè shì bu shì zhōngyào",
+  "title_vi": "Đây có phải là thuốc Đông y không",
+  "dialogs": [
+   {
+    "title": "(一) 这个黑箱子很重",
+    "context": "Tại sân bay",
+    "lines": [
+     {
+      "s": "A",
+      "zh": "你没有箱子吗？",
+      "py": "Nǐ méiyǒu xiāngzi ma?",
+      "vi": "Bạn không có vali à?"
+     },
+     {
+      "s": "B",
+      "zh": "有啊。我的在这儿呢。",
+      "py": "Yǒu a. Wǒ de zài zhèr ne.",
+      "vi": "Có chứ. Của tôi ở đây này."
+     },
+     {
+      "s": "A",
+      "zh": "我的很重，你的重不重？",
+      "py": "Wǒ de hěn zhòng, nǐ de zhòng bu zhòng?",
+      "vi": "Của tôi rất nặng, của bạn có nặng không?"
+     },
+     {
+      "s": "B",
+      "zh": "这个黑的很重，那个红的比较轻。",
+      "py": "Zhège hēi de hěn zhòng, nàge hóng de bǐjiào qīng.",
+      "vi": "Cái màu đen này rất nặng, cái màu đỏ kia tương đối nhẹ."
+     },
+     {
+      "s": "A",
+      "zh": "你的箱子很新，我的很旧。",
+      "py": "Nǐ de xiāngzi hěn xīn, wǒ de hěn jiù.",
+      "vi": "Vali của bạn rất mới, của tôi rất cũ."
+     },
+     {
+      "s": "B",
+      "zh": "那个新的是朋友的。这个旧的是我的。",
+      "py": "Nàge xīn de shì péngyou de. Zhège jiù de shì wǒ de.",
+      "vi": "Cái mới kia là của bạn tôi. Cái cũ này là của tôi."
+     }
+    ]
+   },
+   {
+    "title": "(二) 这是不是中药",
+    "context": "Tại Hải quan",
+    "lines": [
+     {
+      "s": "A",
+      "zh": "先生，这些黑的是什么？",
+      "py": "Xiānsheng, zhèxiē hēi de shì shénme?",
+      "vi": "Thưa ông, những thứ màu đen này là gì?"
+     },
+     {
+      "s": "B",
+      "zh": "这是一些药。",
+      "py": "Zhè shì yìxiē yào.",
+      "vi": "Đây là một ít thuốc."
+     },
+     {
+      "s": "A",
+      "zh": "什么药？",
+      "py": "Shénme yào?",
+      "vi": "Thuốc gì?"
+     },
+     {
+      "s": "B",
+      "zh": "中药。",
+      "py": "Zhōngyào.",
+      "vi": "Thuốc Đông y."
+     },
+     {
+      "s": "A",
+      "zh": "这是不是药？",
+      "py": "Zhè shì bu shì yào?",
+      "vi": "Đây có phải là thuốc không?"
+     },
+     {
+      "s": "B",
+      "zh": "这不是药，这是茶叶。",
+      "py": "Zhè bú shì yào, zhè shì cháyè.",
+      "vi": "Đây không phải thuốc, đây là lá chè."
+     },
+     {
+      "s": "A",
+      "zh": "那个箱子里是什么？",
+      "py": "Nàge xiāngzi li shì shénme?",
+      "vi": "Trong cái vali kia là gì?"
+     },
+     {
+      "s": "B",
+      "zh": "都是日用品。有两件衣服、一把雨伞和一个平板电脑，还有一本书、一本词典、两个优盘和三支毛笔。",
+      "py": "Dōu shì rìyòngpǐn. Yǒu liǎng jiàn yīfu, yì bǎ yǔsǎn hé yí ge píngbǎn diànnǎo, hái yǒu yì běn shū, yì běn cídiǎn, liǎng ge yōupán hé sān zhī máobǐ.",
+      "vi": "Đều là đồ dùng hằng ngày. Có hai bộ quần áo, một cái ô và một máy tính bảng, còn có một quyển sách, một quyển từ điển, hai cái USB và ba cây bút lông."
+     }
+    ]
+   }
+  ],
+  "vocab": [
+   {
+    "zh": "没（有）",
+    "py": "méi(yǒu)",
+    "pos": "động từ, phó từ",
+    "hv": "một",
+    "vi": "không có; chưa có"
+   },
+   {
+    "zh": "箱子",
+    "py": "xiāngzi",
+    "pos": "danh từ",
+    "hv": "tương tử",
+    "vi": "cái hòm, vali, rương"
+   },
+   {
+    "zh": "有",
+    "py": "yǒu",
+    "pos": "động từ",
+    "hv": "hữu",
+    "vi": "có"
+   },
+   {
+    "zh": "这儿",
+    "py": "zhèr",
+    "pos": "đại từ",
+    "hv": "giá nhi",
+    "vi": "đây, ở đây"
+   },
+   {
+    "zh": "重",
+    "py": "zhòng",
+    "pos": "tính từ",
+    "hv": "trọng",
+    "vi": "nặng"
+   },
+   {
+    "zh": "黑",
+    "py": "hēi",
+    "pos": "tính từ",
+    "hv": "hắc",
+    "vi": "đen"
+   },
+   {
+    "zh": "红",
+    "py": "hóng",
+    "pos": "tính từ",
+    "hv": "hồng",
+    "vi": "đỏ"
+   },
+   {
+    "zh": "轻",
+    "py": "qīng",
+    "pos": "tính từ",
+    "hv": "khinh",
+    "vi": "nhẹ"
+   },
+   {
+    "zh": "旧",
+    "py": "jiù",
+    "pos": "tính từ",
+    "hv": "cựu",
+    "vi": "cũ"
+   },
+   {
+    "zh": "药",
+    "py": "yào",
+    "pos": "danh từ",
+    "hv": "dược",
+    "vi": "thuốc"
+   },
+   {
+    "zh": "中药",
+    "py": "zhōngyào",
+    "pos": "danh từ",
+    "hv": "trung dược",
+    "vi": "thuốc bắc, thuốc Đông y"
+   },
+   {
+    "zh": "西药",
+    "py": "xīyào",
+    "pos": "danh từ",
+    "hv": "tây dược",
+    "vi": "thuốc tây"
+   },
+   {
+    "zh": "茶叶",
+    "py": "cháyè",
+    "pos": "danh từ",
+    "hv": "trà diệp",
+    "vi": "lá chè"
+   },
+   {
+    "zh": "里",
+    "py": "li",
+    "pos": "danh từ",
+    "hv": "lí",
+    "vi": "trong, bên trong"
+   },
+   {
+    "zh": "日用品",
+    "py": "rìyòngpǐn",
+    "pos": "danh từ",
+    "hv": "nhật dụng phẩm",
+    "vi": "đồ dùng hằng ngày"
+   },
+   {
+    "zh": "件",
+    "py": "jiàn",
+    "pos": "lượng từ",
+    "hv": "kiện",
+    "vi": "cái, chiếc (lượng từ cho quần áo, sự việc)"
+   },
+   {
+    "zh": "衣服",
+    "py": "yīfu",
+    "pos": "danh từ",
+    "hv": "y phục",
+    "vi": "quần áo"
+   },
+   {
+    "zh": "把",
+    "py": "bǎ",
+    "pos": "lượng từ",
+    "hv": "bả",
+    "vi": "chiếc, cái (lượng từ cho đồ vật có tay cầm: ô, ghế...)"
+   },
+   {
+    "zh": "雨伞",
+    "py": "yǔsǎn",
+    "pos": "danh từ",
+    "hv": "vũ tản",
+    "vi": "cái ô, dù"
+   },
+   {
+    "zh": "雨",
+    "py": "yǔ",
+    "pos": "danh từ",
+    "hv": "vũ",
+    "vi": "mưa"
+   },
+   {
+    "zh": "平板电脑",
+    "py": "píngbǎn diànnǎo",
+    "pos": "danh từ",
+    "hv": "bình bản điện não",
+    "vi": "máy tính bảng"
+   },
+   {
+    "zh": "本",
+    "py": "běn",
+    "pos": "lượng từ",
+    "hv": "bản",
+    "vi": "quyển, cuốn"
+   },
+   {
+    "zh": "词典",
+    "py": "cídiǎn",
+    "pos": "danh từ",
+    "hv": "từ điển",
+    "vi": "từ điển"
+   },
+   {
+    "zh": "优盘",
+    "py": "yōupán",
+    "pos": "danh từ",
+    "hv": "ưu bàn",
+    "vi": "USB"
+   },
+   {
+    "zh": "支",
+    "py": "zhī",
+    "pos": "lượng từ",
+    "hv": "chi",
+    "vi": "cây, cái (lượng từ cho bút)"
+   },
+   {
+    "zh": "毛笔",
+    "py": "máobǐ",
+    "pos": "danh từ",
+    "hv": "mao bút",
+    "vi": "bút lông"
+   },
+   {
+    "zh": "笔",
+    "py": "bǐ",
+    "pos": "danh từ",
+    "hv": "bút",
+    "vi": "bút"
+   }
+  ],
+  "proper": [],
+  "patterns": [
+   {
+    "zh": "你没有箱子吗？",
+    "py": "Nǐ méiyǒu xiāngzi ma?",
+    "vi": "Bạn không có vali à?"
+   },
+   {
+    "zh": "我的很重，你的重不重？",
+    "py": "Wǒ de hěn zhòng, nǐ de zhòng bu zhòng?",
+    "vi": "Của tôi rất nặng, của bạn có nặng không?"
+   },
+   {
+    "zh": "这个黑的很重，那个红的比较轻。",
+    "py": "Zhège hēi de hěn zhòng, nàge hóng de bǐjiào qīng.",
+    "vi": "Cái màu đen này rất nặng, cái màu đỏ kia tương đối nhẹ."
+   },
+   {
+    "zh": "这个旧的是我的。",
+    "py": "Zhège jiù de shì wǒ de.",
+    "vi": "Cái cũ này là của tôi."
+   },
+   {
+    "zh": "这是不是药？",
+    "py": "Zhè shì bu shì yào?",
+    "vi": "Đây có phải là thuốc không?"
+   },
+   {
+    "zh": "那个箱子里是什么？",
+    "py": "Nàge xiāngzi li shì shénme?",
+    "vi": "Trong cái vali kia là gì?"
+   },
+   {
+    "zh": "有两件衣服、一把雨伞和一个平板电脑。",
+    "py": "Yǒu liǎng jiàn yīfu, yì bǎ yǔsǎn hé yí ge píngbǎn diànnǎo.",
+    "vi": "Có hai bộ quần áo, một cái ô và một máy tính bảng."
+   }
+  ],
+  "grammar": [
+   {
+    "title": "Chú thích: 这是一些药",
+    "explain": "Lượng từ “些” biểu thị số lượng không xác định, thường dùng sau “一”, “哪”, “这”, “那”. Chú ý: “些” chỉ dùng với số từ “一”, không thể kết hợp với số từ khác.",
+    "examples": [
+     {
+      "zh": "一些人　一些书　哪些书　这些留学生",
+      "py": "yìxiē rén, yìxiē shū, nǎxiē shū, zhèxiē liúxuéshēng",
+      "vi": "một số người, một số sách, những sách nào, những lưu học sinh này"
+     }
+    ]
+   },
+   {
+    "title": "Câu vị ngữ hình dung từ",
+    "explain": "Câu vị ngữ hình dung từ dùng để miêu tả và đánh giá sự vật. Thể phủ định thường thêm 不 trước hình dung từ. Giữa chủ ngữ và vị ngữ không thêm “是” (không nói *我是很忙). Trước hình dung từ thường có phó từ (很...); nếu không có phó từ thì câu mang ý so sánh. Công thức: Chủ ngữ + (很/比较/不/不太) + Hình dung từ.",
+    "examples": [
+     {
+      "zh": "这个箱子很重。",
+      "py": "Zhège xiāngzi hěn zhòng.",
+      "vi": "Cái vali này rất nặng."
+     },
+     {
+      "zh": "苹果比较便宜。",
+      "py": "Píngguǒ bǐjiào piányi.",
+      "vi": "Táo tương đối rẻ."
+     },
+     {
+      "zh": "汉语不太难。",
+      "py": "Hànyǔ bú tài nán.",
+      "vi": "Tiếng Hán không khó lắm."
+     },
+     {
+      "zh": "这个汉字难，（那个汉字不难。）",
+      "py": "Zhège Hànzì nán, (nàge Hànzì bù nán.)",
+      "vi": "Chữ Hán này khó, (chữ Hán kia không khó.)"
+     },
+     {
+      "zh": "这个箱子重，（那个箱子轻。）",
+      "py": "Zhège xiāngzi zhòng, (nàge xiāngzi qīng.)",
+      "vi": "Cái vali này nặng, (cái vali kia nhẹ.)"
+     }
+    ]
+   },
+   {
+    "title": "Hỏi như thế nào (3): Câu nghi vấn chính phản",
+    "explain": "Kết hợp hình thức khẳng định và phủ định của thành phần chính của vị ngữ tạo thành câu nghi vấn chính phản. Công thức: Động từ/Hình dung từ + 不 + Động từ/Hình dung từ?",
+    "examples": [
+     {
+      "zh": "他是不是老师？／他是老师不是？——是。／不是。",
+      "py": "Tā shì bu shì lǎoshī? / Tā shì lǎoshī bu shì? —— Shì. / Bú shì.",
+      "vi": "Anh ấy có phải là giáo viên không? —— Phải. / Không phải."
+     },
+     {
+      "zh": "你去不去银行？／你去银行不去？——去。／不去。",
+      "py": "Nǐ qù bu qù yínháng? / Nǐ qù yínháng bu qù? —— Qù. / Bú qù.",
+      "vi": "Bạn có đi ngân hàng không? —— Đi. / Không đi."
+     },
+     {
+      "zh": "你忙不忙？——很忙。／不忙。",
+      "py": "Nǐ máng bu máng? —— Hěn máng. / Bù máng.",
+      "vi": "Bạn có bận không? —— Rất bận. / Không bận."
+     }
+    ]
+   },
+   {
+    "title": "Kết cấu chữ “的”",
+    "explain": "Kết cấu chữ “的” là “的” thêm vào sau danh từ, đại từ, hình dung từ, động từ hoặc cụm từ, có vai trò tương đương danh từ, có thể làm các thành phần câu mà danh từ đảm nhiệm.",
+    "examples": [
+     {
+      "zh": "这些箱子是谁的？——新的是朋友的，旧的是我的。",
+      "py": "Zhèxiē xiāngzi shì shéi de? —— Xīn de shì péngyou de, jiù de shì wǒ de.",
+      "vi": "Những cái vali này là của ai? —— Cái mới là của bạn tôi, cái cũ là của tôi."
+     },
+     {
+      "zh": "这是谁的书？——我爸爸的。",
+      "py": "Zhè shì shéi de shū? —— Wǒ bàba de.",
+      "vi": "Đây là sách của ai? —— Của bố tôi."
+     }
+    ]
+   },
+   {
+    "title": "Ngữ âm: Trọng âm từ (3) và Ngữ điệu (3)",
+    "explain": "Trọng âm của từ đa âm tiết phần lớn rơi vào âm tiết cuối cùng. Câu nghi vấn chính phản có ngữ điệu tương đối cao, nhấn mạnh hình thức khẳng định, đọc nhẹ hình thức phủ định, cuối câu xuống giọng.",
+    "examples": [
+     {
+      "zh": "语言大学　英语词典　中国银行",
+      "py": "Yǔyán Dàxué, Yīngyǔ cídiǎn, Zhōngguó Yínháng",
+      "vi": "Đại học Ngôn ngữ, từ điển tiếng Anh, Ngân hàng Trung Quốc"
+     },
+     {
+      "zh": "这'是不是中药？↘",
+      "py": "Zhè shì bu shì zhōngyào?",
+      "vi": "Đây có phải là thuốc Đông y không?"
+     },
+     {
+      "zh": "你'去不去邮局？↘",
+      "py": "Nǐ qù bu qù yóujú?",
+      "vi": "Bạn có đi bưu điện không?"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 14,
+  "title_zh": "你的车是新的还是旧的",
+  "title_py": "Nǐ de chē shì xīn de háishi jiù de",
+  "title_vi": "Xe của bạn mới hay cũ",
+  "dialogs": [
+   {
+    "title": "(一) 您身体好吗",
+    "context": "",
+    "lines": [
+     {
+      "s": "关经理",
+      "zh": "王老师，好久不见了。",
+      "py": "Wáng lǎoshī, hǎojiǔ bú jiàn le.",
+      "vi": "Thầy Vương, lâu lắm không gặp."
+     },
+     {
+      "s": "王老师",
+      "zh": "啊！关经理，欢迎，欢迎！",
+      "py": "À! Guān jīnglǐ, huānyíng, huānyíng!",
+      "vi": "A! Giám đốc Quan, hoan nghênh, hoan nghênh!"
+     },
+     {
+      "s": "关经理",
+      "zh": "您身体好吗？",
+      "py": "Nín shēntǐ hǎo ma?",
+      "vi": "Ông có khỏe không?"
+     },
+     {
+      "s": "王老师",
+      "zh": "很好。您身体怎么样？",
+      "py": "Hěn hǎo. Nín shēntǐ zěnmeyàng?",
+      "vi": "Rất khỏe. Sức khỏe ông thế nào?"
+     },
+     {
+      "s": "关经理",
+      "zh": "马马虎虎。",
+      "py": "Mǎmǎhūhū.",
+      "vi": "Tàm tạm."
+     },
+     {
+      "s": "王老师",
+      "zh": "最近工作忙不忙？",
+      "py": "Zuìjìn gōngzuò máng bu máng?",
+      "vi": "Gần đây công việc có bận không?"
+     },
+     {
+      "s": "关经理",
+      "zh": "不太忙。您呢？",
+      "py": "Bú tài máng. Nín ne?",
+      "vi": "Không bận lắm. Còn ông?"
+     },
+     {
+      "s": "王老师",
+      "zh": "刚开学，有点儿忙。喝点儿什么？茶还是咖啡？",
+      "py": "Gāng kāi xué, yǒudiǎnr máng. Hē diǎnr shénme? Chá háishi kāfēi?",
+      "vi": "Vừa khai giảng nên hơi bận. Uống chút gì nhé? Trà hay cà phê?"
+     },
+     {
+      "s": "关经理",
+      "zh": "来杯茶吧！",
+      "py": "Lái bēi chá ba!",
+      "vi": "Cho một cốc trà nhé!"
+     }
+    ]
+   },
+   {
+    "title": "(二) 你的自行车是新的还是旧的",
+    "context": "Dưới lầu có rất nhiều xe đạp, sau giờ học Điền Phương phải tìm xe đạp của mình...",
+    "lines": [
+     {
+      "s": "田芳",
+      "zh": "我的车呢？",
+      "py": "Wǒ de chē ne?",
+      "vi": "Xe của tôi đâu nhỉ?"
+     },
+     {
+      "s": "张东",
+      "zh": "你的车是什么颜色的？",
+      "py": "Nǐ de chē shì shénme yánsè de?",
+      "vi": "Xe của bạn màu gì?"
+     },
+     {
+      "s": "田芳",
+      "zh": "蓝的。",
+      "py": "Lán de.",
+      "vi": "Màu xanh lam."
+     },
+     {
+      "s": "张东",
+      "zh": "是新的还是旧的？",
+      "py": "Shì xīn de háishi jiù de?",
+      "vi": "Mới hay cũ?"
+     },
+     {
+      "s": "田芳",
+      "zh": "新的。",
+      "py": "Xīn de.",
+      "vi": "Mới."
+     },
+     {
+      "s": "张东",
+      "zh": "那辆蓝的是不是你的？",
+      "py": "Nà liàng lán de shì bu shì nǐ de?",
+      "vi": "Chiếc màu xanh kia có phải của bạn không?"
+     },
+     {
+      "s": "田芳",
+      "zh": "哪辆？",
+      "py": "Nǎ liàng?",
+      "vi": "Chiếc nào?"
+     },
+     {
+      "s": "张东",
+      "zh": "那辆。",
+      "py": "Nà liàng.",
+      "vi": "Chiếc kia."
+     },
+     {
+      "s": "田芳",
+      "zh": "不是。……啊，在那儿呢。",
+      "py": "Bú shì. …… À, zài nàr ne.",
+      "vi": "Không phải. … À, ở kia rồi."
+     }
+    ]
+   }
+  ],
+  "vocab": [
+   {
+    "zh": "经理",
+    "py": "jīnglǐ",
+    "pos": "danh từ",
+    "hv": "kinh lý",
+    "vi": "giám đốc"
+   },
+   {
+    "zh": "好久",
+    "py": "hǎojiǔ",
+    "pos": "tính từ",
+    "hv": "hảo cửu",
+    "vi": "đã lâu, rất lâu rồi"
+   },
+   {
+    "zh": "啊",
+    "py": "à",
+    "pos": "thán từ",
+    "hv": "",
+    "vi": "a (thán từ dùng ở cuối câu, biểu thị chợt hiểu ra)"
+   },
+   {
+    "zh": "马马虎虎",
+    "py": "mǎmǎhūhū",
+    "pos": "tính từ",
+    "hv": "mã mã hổ hổ",
+    "vi": "tạm, bình thường"
+   },
+   {
+    "zh": "最近",
+    "py": "zuìjìn",
+    "pos": "danh từ",
+    "hv": "tối cận",
+    "vi": "gần đây, sắp tới"
+   },
+   {
+    "zh": "刚",
+    "py": "gāng",
+    "pos": "phó từ",
+    "hv": "cương",
+    "vi": "vừa, mới"
+   },
+   {
+    "zh": "开学",
+    "py": "kāi xué",
+    "pos": "động từ",
+    "hv": "khai học",
+    "vi": "khai giảng"
+   },
+   {
+    "zh": "开",
+    "py": "kāi",
+    "pos": "động từ",
+    "hv": "khai",
+    "vi": "mở, bắt đầu"
+   },
+   {
+    "zh": "有（一）点儿",
+    "py": "yǒu (yì)diǎnr",
+    "pos": "phó từ",
+    "hv": "hữu nhất điểm nhi",
+    "vi": "một chút, hơi"
+   },
+   {
+    "zh": "还是",
+    "py": "háishi",
+    "pos": "liên từ",
+    "hv": "hoàn thị",
+    "vi": "hay là"
+   },
+   {
+    "zh": "咖啡",
+    "py": "kāfēi",
+    "pos": "danh từ",
+    "hv": "ca phê",
+    "vi": "cà phê"
+   },
+   {
+    "zh": "杯",
+    "py": "bēi",
+    "pos": "danh từ, lượng từ",
+    "hv": "bôi",
+    "vi": "cốc"
+   },
+   {
+    "zh": "车",
+    "py": "chē",
+    "pos": "danh từ",
+    "hv": "xa",
+    "vi": "xe"
+   },
+   {
+    "zh": "自行车",
+    "py": "zìxíngchē",
+    "pos": "danh từ",
+    "hv": "tự hành xa",
+    "vi": "xe đạp"
+   },
+   {
+    "zh": "汽车",
+    "py": "qìchē",
+    "pos": "danh từ",
+    "hv": "khí xa",
+    "vi": "xe ô tô"
+   },
+   {
+    "zh": "摩托车",
+    "py": "mótuōchē",
+    "pos": "danh từ",
+    "hv": "ma thác xa",
+    "vi": "xe máy"
+   },
+   {
+    "zh": "出租车",
+    "py": "chūzūchē",
+    "pos": "danh từ",
+    "hv": "xuất tô xa",
+    "vi": "xe taxi"
+   },
+   {
+    "zh": "颜色",
+    "py": "yánsè",
+    "pos": "danh từ",
+    "hv": "nhan sắc",
+    "vi": "màu sắc"
+   },
+   {
+    "zh": "蓝",
+    "py": "lán",
+    "pos": "tính từ",
+    "hv": "lam",
+    "vi": "màu xanh lam"
+   },
+   {
+    "zh": "辆",
+    "py": "liàng",
+    "pos": "lượng từ",
+    "hv": "lượng",
+    "vi": "chiếc, cái (xe)"
+   }
+  ],
+  "proper": [
+   {
+    "zh": "关",
+    "py": "Guān",
+    "vi": "Quan (họ của người Trung Quốc), họ Quan"
+   }
+  ],
+  "patterns": [
+   {
+    "zh": "好久不见了。",
+    "py": "Hǎojiǔ bú jiàn le.",
+    "vi": "Lâu lắm không gặp."
+   },
+   {
+    "zh": "您身体怎么样？——马马虎虎。",
+    "py": "Nín shēntǐ zěnmeyàng? —— Mǎmǎhūhū.",
+    "vi": "Sức khỏe ông thế nào? —— Tàm tạm."
+   },
+   {
+    "zh": "最近工作忙不忙？",
+    "py": "Zuìjìn gōngzuò máng bu máng?",
+    "vi": "Gần đây công việc có bận không?"
+   },
+   {
+    "zh": "刚开学，有点儿忙。",
+    "py": "Gāng kāi xué, yǒudiǎnr máng.",
+    "vi": "Vừa khai giảng nên hơi bận."
+   },
+   {
+    "zh": "茶还是咖啡？",
+    "py": "Chá háishi kāfēi?",
+    "vi": "Trà hay cà phê?"
+   },
+   {
+    "zh": "来杯茶吧！",
+    "py": "Lái bēi chá ba!",
+    "vi": "Cho một cốc trà nhé!"
+   },
+   {
+    "zh": "你的车是什么颜色的？",
+    "py": "Nǐ de chē shì shénme yánsè de?",
+    "vi": "Xe của bạn màu gì?"
+   },
+   {
+    "zh": "是新的还是旧的？",
+    "py": "Shì xīn de háishi jiù de?",
+    "vi": "Mới hay cũ?"
+   }
+  ],
+  "grammar": [
+   {
+    "title": "Chú thích: 有（一）点儿忙",
+    "explain": "“有（一）点儿” biểu thị mức độ chút ít, hơi (thường dùng cho sự việc không vừa ý). Công thức: 有（一）点儿 + Hình dung từ.",
+    "examples": [
+     {
+      "zh": "我最近有（一）点儿忙。",
+      "py": "Wǒ zuìjìn yǒu (yì)diǎnr máng.",
+      "vi": "Gần đây tôi hơi bận một chút."
+     },
+     {
+      "zh": "这个箱子有（一）点儿大。",
+      "py": "Zhège xiāngzi yǒu (yì)diǎnr dà.",
+      "vi": "Cái hộp này hơi to một chút."
+     }
+    ]
+   },
+   {
+    "title": "Chú thích: 啊，在那儿呢",
+    "explain": "Nghĩa của thán từ “啊” thay đổi theo thanh điệu; khi đọc thanh 4 có nghĩa là “đã hiểu ra” hoặc “đã biết”. Trợ từ ngữ khí “呢” dùng ở cuối câu trần thuật, biểu thị sự xác nhận.",
+    "examples": [
+     {
+      "zh": "啊，知道了。",
+      "py": "À, zhīdào le.",
+      "vi": "A, tôi biết rồi."
+     },
+     {
+      "zh": "啊，在那儿呢。",
+      "py": "À, zài nàr ne.",
+      "vi": "A, ở kia rồi."
+     }
+    ]
+   },
+   {
+    "title": "Câu vị ngữ chủ vị (1)",
+    "explain": "Câu có vị ngữ là cụm chủ-vị, dùng để nói rõ hoặc miêu tả chủ ngữ, gọi là câu vị ngữ chủ vị. Công thức: Chủ ngữ 1 + [Chủ ngữ 2 + Vị ngữ 2].",
+    "examples": [
+     {
+      "zh": "你身体怎么样？——我身体很好。",
+      "py": "Nǐ shēntǐ zěnmeyàng? —— Wǒ shēntǐ hěn hǎo.",
+      "vi": "Sức khỏe bạn thế nào? —— Sức khỏe tôi rất tốt."
+     },
+     {
+      "zh": "她工作忙不忙？——她工作不忙。",
+      "py": "Tā gōngzuò máng bu máng? —— Tā gōngzuò bù máng.",
+      "vi": "Công việc cô ấy có bận không? —— Công việc cô ấy không bận."
+     }
+    ]
+   },
+   {
+    "title": "Hỏi như thế nào (4): Câu hỏi lựa chọn “…还是…？”",
+    "explain": "Dùng “还是” để liên kết hai (hoặc nhiều) khả năng trong câu hỏi, yêu cầu người nghe lựa chọn một trong những khả năng đó. Công thức: A 还是 B？",
+    "examples": [
+     {
+      "zh": "你的车是新的还是旧的？——我的车是新的。",
+      "py": "Nǐ de chē shì xīn de háishi jiù de? —— Wǒ de chē shì xīn de.",
+      "vi": "Xe của bạn mới hay cũ? —— Xe của tôi mới."
+     },
+     {
+      "zh": "你今天去还是明天去？——我明天去。",
+      "py": "Nǐ jīntiān qù háishi míngtiān qù? —— Wǒ míngtiān qù.",
+      "vi": "Bạn đi hôm nay hay ngày mai? —— Tôi đi ngày mai."
+     },
+     {
+      "zh": "你喝点儿什么？茶还是咖啡？——来点儿茶吧。",
+      "py": "Nǐ hē diǎnr shénme? Chá háishi kāfēi? —— Lái diǎnr chá ba.",
+      "vi": "Bạn uống chút gì? Trà hay cà phê? —— Cho chút trà nhé."
+     }
+    ]
+   },
+   {
+    "title": "Hỏi như thế nào (5): Câu hỏi tỉnh lược “…呢？”",
+    "explain": "Câu hỏi tỉnh lược có hai cách dùng: (1) Không có ngữ cảnh trước sau thì hỏi về địa điểm (ở đâu). (2) Có ngữ cảnh thì ý nghĩa dựa vào câu trước để xác định. Công thức: Danh từ/Đại từ + 呢？",
+    "examples": [
+     {
+      "zh": "我的书呢？（= 我的书在哪儿？）",
+      "py": "Wǒ de shū ne? (= Wǒ de shū zài nǎr?)",
+      "vi": "Sách của tôi đâu? (= Sách của tôi ở đâu?)"
+     },
+     {
+      "zh": "这是谁的箱子？——我的。——那个呢？（= 那个箱子是谁的？）——我朋友的。",
+      "py": "Zhè shì shéi de xiāngzi? —— Wǒ de. —— Nàge ne? —— Wǒ péngyou de.",
+      "vi": "Đây là vali của ai? —— Của tôi. —— Còn cái kia? —— Của bạn tôi."
+     },
+     {
+      "zh": "你是哪国人？——我是英国人。你呢？——我是日本人。",
+      "py": "Nǐ shì nǎ guó rén? —— Wǒ shì Yīngguó rén. Nǐ ne? —— Wǒ shì Rìběn rén.",
+      "vi": "Bạn là người nước nào? —— Tôi là người Anh. Còn bạn? —— Tôi là người Nhật."
+     },
+     {
+      "zh": "最近工作忙不忙？——不太忙。您呢？（= 您忙吗？）",
+      "py": "Zuìjìn gōngzuò máng bu máng? —— Bú tài máng. Nín ne?",
+      "vi": "Gần đây công việc có bận không? —— Không bận lắm. Còn ông?"
+     }
+    ]
+   },
+   {
+    "title": "Ngữ âm: Ngữ điệu câu hỏi lựa chọn và câu hỏi tỉnh lược",
+    "explain": "Câu hỏi lựa chọn có ngữ điệu khá cao, tốc độ chậm; nhấn mạnh phần lựa chọn, “还是” đọc nhẹ, trước “还是” lên giọng, sau “还是” xuống giọng. Câu hỏi tỉnh lược dùng “呢”: từ đơn âm tiết trước “呢” đọc nhấn mạnh, cuối câu xuống giọng.",
+    "examples": [
+     {
+      "zh": "你的车是'新的还是'旧的？",
+      "py": "Nǐ de chē shì xīn de háishi jiù de?",
+      "vi": "Xe của bạn mới hay cũ?"
+     },
+     {
+      "zh": "'笔呢？",
+      "py": "Bǐ ne?",
+      "vi": "Bút đâu?"
+     },
+     {
+      "zh": "我去银行。'你呢？",
+      "py": "Wǒ qù yínháng. Nǐ ne?",
+      "vi": "Tôi đi ngân hàng. Còn bạn?"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 15,
+  "title_zh": "你家有几口人",
+  "title_py": "Nǐ jiā yǒu jǐ kǒu rén",
+  "title_vi": "Nhà bạn có mấy người",
+  "dialogs": [
+   {
+    "title": "(一) 你家有几口人",
+    "context": "Mike và Mary đang xem ảnh",
+    "lines": [
+     {
+      "s": "麦克",
+      "zh": "你家有几口人？",
+      "py": "Nǐ jiā yǒu jǐ kǒu rén?",
+      "vi": "Nhà bạn có mấy người?"
+     },
+     {
+      "s": "玛丽",
+      "zh": "我家有五口人，爸爸、妈妈、哥哥、姐姐和我。",
+      "py": "Wǒ jiā yǒu wǔ kǒu rén, bàba, māma, gēge, jiějie hé wǒ.",
+      "vi": "Nhà tôi có năm người, bố, mẹ, anh trai, chị gái và tôi."
+     },
+     {
+      "s": "麦克",
+      "zh": "你有没有全家的照片？",
+      "py": "Nǐ yǒu méiyǒu quán jiā de zhàopiàn?",
+      "vi": "Bạn có ảnh cả gia đình không?"
+     },
+     {
+      "s": "玛丽",
+      "zh": "有一张。你看，这是我们全家的照片。你有哥哥姐姐吗？",
+      "py": "Yǒu yì zhāng. Nǐ kàn, zhè shì wǒmen quán jiā de zhàopiàn. Nǐ yǒu gēge jiějie ma?",
+      "vi": "Có một tấm. Bạn xem, đây là ảnh cả nhà tôi. Bạn có anh chị không?"
+     },
+     {
+      "s": "麦克",
+      "zh": "我没有哥哥，也没有姐姐，只有两个弟弟。",
+      "py": "Wǒ méiyǒu gēge, yě méiyǒu jiějie, zhǐ yǒu liǎng ge dìdi.",
+      "vi": "Tôi không có anh trai, cũng không có chị gái, chỉ có hai em trai."
+     },
+     {
+      "s": "玛丽",
+      "zh": "你爸爸、妈妈做什么工作？",
+      "py": "Nǐ bàba, māma zuò shénme gōngzuò?",
+      "vi": "Bố mẹ bạn làm nghề gì?"
+     },
+     {
+      "s": "麦克",
+      "zh": "我妈妈是大夫，在医院工作，爸爸是一家公司的经理。",
+      "py": "Wǒ māma shì dàifu, zài yīyuàn gōngzuò, bàba shì yì jiā gōngsī de jīnglǐ.",
+      "vi": "Mẹ tôi là bác sĩ, làm việc ở bệnh viện, bố tôi là giám đốc một công ty."
+     },
+     {
+      "s": "玛丽",
+      "zh": "我妈妈在商店工作，爸爸是律师。",
+      "py": "Wǒ māma zài shāngdiàn gōngzuò, bàba shì lǜshī.",
+      "vi": "Mẹ tôi làm việc ở cửa hàng, bố tôi là luật sư."
+     }
+    ]
+   },
+   {
+    "title": "(二) 你们公司有多少员工",
+    "context": "Thầy giáo Vương đang nói chuyện với giám đốc Quan",
+    "lines": [
+     {
+      "s": "王老师",
+      "zh": "你们是一家什么公司？",
+      "py": "Nǐmen shì yì jiā shénme gōngsī?",
+      "vi": "Các ông là công ty gì?"
+     },
+     {
+      "s": "关经理",
+      "zh": "是一家外贸公司。",
+      "py": "Shì yì jiā wàimào gōngsī.",
+      "vi": "Là một công ty ngoại thương."
+     },
+     {
+      "s": "王老师",
+      "zh": "是一家大公司吗？",
+      "py": "Shì yì jiā dà gōngsī ma?",
+      "vi": "Là công ty lớn à?"
+     },
+     {
+      "s": "关经理",
+      "zh": "不是。是一家比较小的公司。",
+      "py": "Bú shì. Shì yì jiā bǐjiào xiǎo de gōngsī.",
+      "vi": "Không phải. Là một công ty tương đối nhỏ."
+     },
+     {
+      "s": "王老师",
+      "zh": "有多少员工？",
+      "py": "Yǒu duōshao yuángōng?",
+      "vi": "Có bao nhiêu nhân viên?"
+     },
+     {
+      "s": "关经理",
+      "zh": "大概有一百多个员工。",
+      "py": "Dàgài yǒu yìbǎi duō ge yuángōng.",
+      "vi": "Khoảng hơn một trăm nhân viên."
+     },
+     {
+      "s": "王老师",
+      "zh": "都是中国员工吗？",
+      "py": "Dōu shì Zhōngguó yuángōng ma?",
+      "vi": "Đều là nhân viên Trung Quốc à?"
+     },
+     {
+      "s": "关经理",
+      "zh": "不都是中国员工，也有外国员工。",
+      "py": "Bù dōu shì Zhōngguó yuángōng, yě yǒu wàiguó yuángōng.",
+      "vi": "Không phải đều là nhân viên Trung Quốc, cũng có nhân viên nước ngoài."
+     }
+    ]
+   }
+  ],
+  "vocab": [
+   {
+    "zh": "全",
+    "py": "quán",
+    "pos": "tính từ, phó từ",
+    "hv": "toàn",
+    "vi": "toàn bộ, tất cả, hoàn toàn"
+   },
+   {
+    "zh": "照片",
+    "py": "zhàopiàn",
+    "pos": "danh từ",
+    "hv": "chiếu phiến",
+    "vi": "ảnh"
+   },
+   {
+    "zh": "张",
+    "py": "zhāng",
+    "pos": "lượng từ",
+    "hv": "trương",
+    "vi": "bức, tấm (lượng từ của giấy, tranh ảnh)"
+   },
+   {
+    "zh": "看",
+    "py": "kàn",
+    "pos": "động từ",
+    "hv": "khán",
+    "vi": "nhìn, xem"
+   },
+   {
+    "zh": "姐姐",
+    "py": "jiějie",
+    "pos": "danh từ",
+    "hv": "tỉ tỉ",
+    "vi": "chị gái"
+   },
+   {
+    "zh": "只",
+    "py": "zhǐ",
+    "pos": "phó từ",
+    "hv": "chỉ",
+    "vi": "chỉ"
+   },
+   {
+    "zh": "做",
+    "py": "zuò",
+    "pos": "động từ",
+    "hv": "tác",
+    "vi": "làm"
+   },
+   {
+    "zh": "大夫",
+    "py": "dàifu",
+    "pos": "danh từ",
+    "hv": "đại phu",
+    "vi": "bác sĩ"
+   },
+   {
+    "zh": "医院",
+    "py": "yīyuàn",
+    "pos": "danh từ",
+    "hv": "y viện",
+    "vi": "bệnh viện"
+   },
+   {
+    "zh": "公司",
+    "py": "gōngsī",
+    "pos": "danh từ",
+    "hv": "công ty",
+    "vi": "công ty"
+   },
+   {
+    "zh": "商店",
+    "py": "shāngdiàn",
+    "pos": "danh từ",
+    "hv": "thương điếm",
+    "vi": "cửa hàng"
+   },
+   {
+    "zh": "律师",
+    "py": "lǜshī",
+    "pos": "danh từ",
+    "hv": "luật sư",
+    "vi": "luật sư"
+   },
+   {
+    "zh": "外贸",
+    "py": "wàimào",
+    "pos": "danh từ",
+    "hv": "ngoại mậu",
+    "vi": "ngoại thương"
+   },
+   {
+    "zh": "小",
+    "py": "xiǎo",
+    "pos": "tính từ",
+    "hv": "tiểu",
+    "vi": "nhỏ, bé"
+   },
+   {
+    "zh": "员工",
+    "py": "yuángōng",
+    "pos": "danh từ",
+    "hv": "viên công",
+    "vi": "nhân viên"
+   },
+   {
+    "zh": "大概",
+    "py": "dàgài",
+    "pos": "phó từ",
+    "hv": "đại khái",
+    "vi": "khoảng"
+   },
+   {
+    "zh": "多",
+    "py": "duō",
+    "pos": "số từ",
+    "hv": "đa",
+    "vi": "nhiều, hơn (dùng sau số từ)"
+   },
+   {
+    "zh": "外国",
+    "py": "wàiguó",
+    "pos": "danh từ",
+    "hv": "ngoại quốc",
+    "vi": "nước ngoài"
+   }
+  ],
+  "proper": [],
+  "patterns": [
+   {
+    "zh": "你家有几口人？",
+    "py": "Nǐ jiā yǒu jǐ kǒu rén?",
+    "vi": "Nhà bạn có mấy người?"
+   },
+   {
+    "zh": "我家有五口人。",
+    "py": "Wǒ jiā yǒu wǔ kǒu rén.",
+    "vi": "Nhà tôi có năm người."
+   },
+   {
+    "zh": "你有没有全家的照片？",
+    "py": "Nǐ yǒu méiyǒu quán jiā de zhàopiàn?",
+    "vi": "Bạn có ảnh cả gia đình không?"
+   },
+   {
+    "zh": "我没有哥哥，也没有姐姐，只有两个弟弟。",
+    "py": "Wǒ méiyǒu gēge, yě méiyǒu jiějie, zhǐ yǒu liǎng ge dìdi.",
+    "vi": "Tôi không có anh trai, cũng không có chị gái, chỉ có hai em trai."
+   },
+   {
+    "zh": "你爸爸、妈妈做什么工作？",
+    "py": "Nǐ bàba, māma zuò shénme gōngzuò?",
+    "vi": "Bố mẹ bạn làm nghề gì?"
+   },
+   {
+    "zh": "我妈妈是大夫，在医院工作。",
+    "py": "Wǒ māma shì dàifu, zài yīyuàn gōngzuò.",
+    "vi": "Mẹ tôi là bác sĩ, làm việc ở bệnh viện."
+   },
+   {
+    "zh": "你们公司有多少员工？",
+    "py": "Nǐmen gōngsī yǒu duōshao yuángōng?",
+    "vi": "Công ty các ông có bao nhiêu nhân viên?"
+   },
+   {
+    "zh": "大概有一百多个员工。",
+    "py": "Dàgài yǒu yìbǎi duō ge yuángōng.",
+    "vi": "Khoảng hơn một trăm nhân viên."
+   }
+  ],
+  "grammar": [
+   {
+    "title": "Chú thích: “两” và “二”",
+    "explain": "“两” và “二” đều có nghĩa là 2 nhưng cách dùng khác nhau. 两 (liǎng): dùng trước lượng từ (两个, 两本, 两件, 两家) và trước 千, 万 (两千, 两万). 二 (èr): dùng khi đếm số (一、二、三), số thứ tự (第二, 二月, 二楼) và trước 十, 百 (二十, 二百).",
+    "examples": [
+     {
+      "zh": "我只有两个弟弟。",
+      "py": "Wǒ zhǐ yǒu liǎng ge dìdi.",
+      "vi": "Tôi chỉ có hai em trai."
+     },
+     {
+      "zh": "两个　两本　两千　两万",
+      "py": "liǎng ge, liǎng běn, liǎngqiān, liǎngwàn",
+      "vi": "hai cái, hai quyển, hai nghìn, hai vạn"
+     },
+     {
+      "zh": "第二　二月　二楼　二十　二百",
+      "py": "dì-èr, èryuè, èr lóu, èrshí, èrbǎi",
+      "vi": "thứ hai, tháng hai, tầng hai, hai mươi, hai trăm"
+     }
+    ]
+   },
+   {
+    "title": "Chú thích: 一百多个",
+    "explain": "Khi “多” được thêm vào sau một số từ, nó biểu thị con số thực tế lớn hơn số đã nêu (hơn…).",
+    "examples": [
+     {
+      "zh": "大概有一百多个员工。",
+      "py": "Dàgài yǒu yìbǎi duō ge yuángōng.",
+      "vi": "Khoảng hơn một trăm nhân viên."
+     }
+    ]
+   },
+   {
+    "title": "Chú thích: 不都是 và 都不是",
+    "explain": "“不都是” thể hiện sự phủ định một phần (không phải tất cả), “都不是” diễn tả sự phủ định hoàn toàn (đều không phải).",
+    "examples": [
+     {
+      "zh": "（三个日本人 + 四个美国人）→ 他们不都是美国人。",
+      "py": "Tāmen bù dōu shì Měiguó rén.",
+      "vi": "(Ba người Nhật + bốn người Mỹ) → Họ không phải đều là người Mỹ."
+     },
+     {
+      "zh": "（三个日本人 + 四个中国人）→ 他们都不是美国人。",
+      "py": "Tāmen dōu bú shì Měiguó rén.",
+      "vi": "(Ba người Nhật + bốn người Trung Quốc) → Họ đều không phải là người Mỹ."
+     }
+    ]
+   },
+   {
+    "title": "Câu chữ “有”",
+    "explain": "Câu chữ “有” biểu đạt sở hữu hoặc sự tồn tại. Khẳng định: A + 有 + B; Phủ định: A + 没有 + B; Nghi vấn chính phản: A + 有没有 + B?",
+    "examples": [
+     {
+      "zh": "你有自行车吗？——有。（我有自行车。）",
+      "py": "Nǐ yǒu zìxíngchē ma? —— Yǒu. (Wǒ yǒu zìxíngchē.)",
+      "vi": "Bạn có xe đạp không? —— Có. (Tôi có xe đạp.)"
+     },
+     {
+      "zh": "你有没有姐姐？——没有。（我没有姐姐。）",
+      "py": "Nǐ yǒu méiyǒu jiějie? —— Méiyǒu. (Wǒ méiyǒu jiějie.)",
+      "vi": "Bạn có chị gái không? —— Không. (Tôi không có chị gái.)"
+     },
+     {
+      "zh": "你家有几口人？——我家有五口人。",
+      "py": "Nǐ jiā yǒu jǐ kǒu rén? —— Wǒ jiā yǒu wǔ kǒu rén.",
+      "vi": "Nhà bạn có mấy người? —— Nhà tôi có năm người."
+     },
+     {
+      "zh": "你们公司有多少员工？——大概有一百多个员工。",
+      "py": "Nǐmen gōngsī yǒu duōshao yuángōng? —— Dàgài yǒu yìbǎi duō ge yuángōng.",
+      "vi": "Công ty các ông có bao nhiêu nhân viên? —— Khoảng hơn một trăm nhân viên."
+     }
+    ]
+   },
+   {
+    "title": "Cách đọc số",
+    "explain": "Số đếm từ 1 đến 10, 11–99, 100, 200… 900; 100×10 = 1000 一千 (yìqiān), 1000×10 = 10000 一万 (yíwàn). Số 0 ở giữa đọc là 零 (líng).",
+    "examples": [
+     {
+      "zh": "108　一百零八",
+      "py": "yìbǎi líng bā",
+      "vi": "một trăm linh tám"
+     },
+     {
+      "zh": "110　一百一（十）",
+      "py": "yìbǎi yī (shí)",
+      "vi": "một trăm mười"
+     },
+     {
+      "zh": "1018　一千零一十八",
+      "py": "yìqiān líng yīshíbā",
+      "vi": "một nghìn không trăm mười tám"
+     },
+     {
+      "zh": "1005　一千零五",
+      "py": "yìqiān líng wǔ",
+      "vi": "một nghìn không trăm linh năm"
+     },
+     {
+      "zh": "10890　一万零八百九十",
+      "py": "yíwàn líng bābǎi jiǔshí",
+      "vi": "mười nghìn tám trăm chín mươi"
+     }
+    ]
+   },
+   {
+    "title": "Hỏi số lượng: “几” và “多少”",
+    "explain": "Khi người hỏi ước tính số lượng trong khoảng 1–10 thì dùng “几”; khi lớn hơn 10 hoặc không thể ước tính thì dùng “多少”.",
+    "examples": [
+     {
+      "zh": "你吃几个？——我吃一个。",
+      "py": "Nǐ chī jǐ ge? —— Wǒ chī yí ge.",
+      "vi": "Bạn ăn mấy cái? —— Tôi ăn một cái."
+     },
+     {
+      "zh": "你换多少（人民币）？——我换五百美元。",
+      "py": "Nǐ huàn duōshao (rénmínbì)? —— Wǒ huàn wǔbǎi měiyuán.",
+      "vi": "Bạn đổi bao nhiêu (Nhân dân tệ)? —— Tôi đổi năm trăm đô la Mỹ."
+     }
+    ]
+   },
+   {
+    "title": "Cụm từ số lượng: Số từ + Lượng từ + Danh từ",
+    "explain": "Trong tiếng Hán, cụm số lượng làm định ngữ của danh từ, biểu đạt số lượng sự vật. Mỗi sự vật đều có đơn vị đo lường (lượng từ) tương ứng. Công thức: Số từ + Lượng từ + Danh từ.",
+    "examples": [
+     {
+      "zh": "一位/个老师　两本书　三辆自行车",
+      "py": "yí wèi/ge lǎoshī, liǎng běn shū, sān liàng zìxíngchē",
+      "vi": "một thầy giáo, hai quyển sách, ba chiếc xe đạp"
+     },
+     {
+      "zh": "四件衣服　五口/个人　六张照片",
+      "py": "sì jiàn yīfu, wǔ kǒu/ge rén, liù zhāng zhàopiàn",
+      "vi": "bốn bộ quần áo, năm người, sáu tấm ảnh"
+     },
+     {
+      "zh": "七支笔　八把雨伞　九个优盘　十斤苹果",
+      "py": "qī zhī bǐ, bā bǎ yǔsǎn, jiǔ ge yōupán, shí jīn píngguǒ",
+      "vi": "bảy cây bút, tám cái ô, chín cái USB, mười cân táo"
+     }
+    ]
+   },
+   {
+    "title": "Ngữ âm: Trọng âm của định ngữ",
+    "explain": "Đại từ nhân xưng làm định ngữ thường không nhấn mạnh, trung tâm ngữ được nhấn. Cụm số lượng làm định ngữ: số từ (trừ “一”) nhấn mạnh, lượng từ đọc nhẹ; “一” và lượng từ làm định ngữ thì không nhấn mạnh.",
+    "examples": [
+     {
+      "zh": "这是我'爸爸。",
+      "py": "Zhè shì wǒ bàba.",
+      "vi": "Đây là bố tôi."
+     },
+     {
+      "zh": "我有'两个妹妹。",
+      "py": "Wǒ yǒu liǎng ge mèimei.",
+      "vi": "Tôi có hai em gái."
+     },
+     {
+      "zh": "他有一个姐姐。",
+      "py": "Tā yǒu yí ge jiějie.",
+      "vi": "Anh ấy có một chị gái."
+     }
+    ]
+   }
+  ]
+ }
+]

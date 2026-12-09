@@ -1,0 +1,4148 @@
+{
+ "感": {
+  "py": "gǎn",
+  "hv": "cảm",
+  "strokes": 13,
+  "radical": {
+   "p": "心",
+   "name": "tâm",
+   "vi": "trái tim"
+  },
+  "parts": [
+   {
+    "p": "咸",
+    "name": "chữ hàm",
+    "vi": "đều, tất cả"
+   },
+   {
+    "p": "心",
+    "name": "bộ tâm",
+    "vi": "trái tim"
+   }
+  ],
+  "type": "Hình thanh",
+  "origin": "Gồm 心 (tim) chỉ nghĩa và 咸 (xián) chỉ âm; nghĩa gốc là lòng bị lay động, cảm động.",
+  "phonetic": "咸 (xián) gợi âm gǎn",
+  "meo": "TẤT CẢ (咸) chạm tới TRÁI TIM (心) thì sinh CẢM xúc. 感谢 = cảm ơn.",
+  "story": "Cả làng (咸 – tất cả) cùng đến thăm, ai cũng mang theo một trái tim (心) chân thành. Được cả làng quan tâm, ta CẢM động rưng rưng. Từ đó nhớ: 感 = cảm thấy, cảm động."
+ },
+ "意": {
+  "py": "yì",
+  "hv": "ý",
+  "strokes": 13,
+  "radical": {
+   "p": "心",
+   "name": "tâm",
+   "vi": "trái tim"
+  },
+  "parts": [
+   {
+    "p": "立",
+    "name": "bộ lập",
+    "vi": "đứng"
+   },
+   {
+    "p": "日",
+    "name": "bộ nhật",
+    "vi": "mặt trời"
+   },
+   {
+    "p": "心",
+    "name": "bộ tâm",
+    "vi": "trái tim"
+   }
+  ],
+  "type": "Hội ý",
+  "origin": "Gồm 音 (âm thanh, lời nói) và 心 (lòng): tiếng nói phát ra từ trong lòng, tức ý nghĩ, ý định.",
+  "phonetic": "",
+  "meo": "ÂM (音) phát ra từ TÂM (心) chính là Ý nghĩ. 意思 = ý nghĩa.",
+  "story": "Một người đứng (立) dưới mặt trời (日) đặt tay lên tim (心) mà nói. Lời nói từ tim chính là Ý của mình. Phần trên 立+日 ghép lại thành 音 – âm thanh."
+ },
+ "思": {
+  "py": "sī",
+  "hv": "tư",
+  "strokes": 9,
+  "radical": {
+   "p": "心",
+   "name": "tâm",
+   "vi": "trái tim"
+  },
+  "parts": [
+   {
+    "p": "田",
+    "name": "bộ điền",
+    "vi": "ruộng (vốn là 囟 – thóp đầu)"
+   },
+   {
+    "p": "心",
+    "name": "bộ tâm",
+    "vi": "trái tim"
+   }
+  ],
+  "type": "Hội ý",
+  "origin": "Phần trên vốn là 囟 (thóp đầu, bộ não), về sau viết thành 田; não + tim cùng hoạt động là suy nghĩ.",
+  "phonetic": "",
+  "meo": "Người nông dân nhìn RUỘNG (田) mà TIM (心) lo nghĩ – đó là TƯ (suy nghĩ). 意思 = ý nghĩa.",
+  "story": "Bác nông dân ngồi bên thửa ruộng (田), tim (心) cứ thấp thỏm nghĩ: năm nay lúa có tốt không? Ruộng nằm trên tim – nỗi lo cứ đè lên lòng, đó là suy TƯ."
+ },
+ "麻": {
+  "py": "má",
+  "hv": "ma",
+  "strokes": 11,
+  "radical": {
+   "p": "麻",
+   "name": "ma",
+   "vi": "cây gai"
+  },
+  "parts": [
+   {
+    "p": "广",
+    "name": "bộ nghiễm",
+    "vi": "mái nhà"
+   },
+   {
+    "p": "林",
+    "name": "chữ lâm (biến thể 𣏟)",
+    "vi": "sợi gai"
+   }
+  ],
+  "type": "Hội ý",
+  "origin": "Mái nhà (广) che những bó sợi gai đang phơi (𣏟): nghĩa gốc là cây gai lấy sợi; sau mở rộng thành tê, rối rắm.",
+  "phonetic": "",
+  "meo": "Dưới MÁI NHÀ (广) treo hai bó gai rối – nhìn đã thấy PHIỀN. 麻烦 = phiền phức.",
+  "story": "Bà treo hai bó sợi gai dưới mái hiên (广) để phơi. Gió thổi, sợi rối tung, gỡ mãi không ra – thật là 麻烦! Ngồi gỡ lâu quá, tay chân cũng tê (麻) luôn."
+ },
+ "烦": {
+  "py": "fán",
+  "hv": "phiền",
+  "strokes": 10,
+  "radical": {
+   "p": "火",
+   "name": "hỏa",
+   "vi": "lửa"
+  },
+  "parts": [
+   {
+    "p": "火",
+    "name": "bộ hỏa",
+    "vi": "lửa"
+   },
+   {
+    "p": "页",
+    "name": "bộ hiệt",
+    "vi": "cái đầu"
+   }
+  ],
+  "type": "Hội ý",
+  "origin": "Phồn thể 煩: lửa (火) bốc lên đầu (頁), chỉ đầu nóng sốt, bực bội; nghĩa là phiền muộn.",
+  "phonetic": "",
+  "meo": "LỬA (火) bốc lên ĐẦU (页) – nóng đầu, PHIỀN não. 麻烦 = phiền phức.",
+  "story": "Sáng nay việc dồn dập, đầu (页) như có lửa (火) đốt. Ai hỏi gì cũng thấy bực, PHIỀN quá đi! Nhớ: lửa cạnh cái đầu là 烦."
+ },
+ "慢": {
+  "py": "màn",
+  "hv": "mạn",
+  "strokes": 14,
+  "radical": {
+   "p": "忄",
+   "name": "tâm đứng",
+   "vi": "lòng, tâm trạng"
+  },
+  "parts": [
+   {
+    "p": "忄",
+    "name": "bộ tâm đứng",
+    "vi": "lòng"
+   },
+   {
+    "p": "曼",
+    "name": "chữ mạn",
+    "vi": "dài, kéo dài"
+   }
+  ],
+  "type": "Hình thanh",
+  "origin": "Gồm 忄 (lòng) chỉ nghĩa và 曼 (màn) chỉ âm; nghĩa gốc là lòng lơ là, chậm trễ.",
+  "phonetic": "曼 (màn) gợi âm màn",
+  "meo": "LÒNG (忄) cứ KÉO DÀI (曼) mãi thì thành CHẬM. 慢走 = đi thong thả nhé (lời tiễn khách).",
+  "story": "Anh chàng lòng (忄) thong dong, việc gì cũng kéo dài (曼) ra – ăn chậm, đi chậm, nói chậm. Chủ nhà tiễn khách cũng dặn: 慢走 – đi chậm thôi nhé!"
+ },
+ "走": {
+  "py": "zǒu",
+  "hv": "tẩu",
+  "strokes": 7,
+  "radical": {
+   "p": "走",
+   "name": "tẩu",
+   "vi": "chạy, đi"
+  },
+  "parts": [
+   {
+    "p": "土",
+    "name": "bộ thổ (vốn là 夭 – người vung tay)",
+    "vi": "người đang chạy"
+   },
+   {
+    "p": "止",
+    "name": "bộ chỉ (biến thể)",
+    "vi": "bàn chân"
+   }
+  ],
+  "type": "Hội ý",
+  "origin": "Kim văn vẽ người vung tay chạy (夭) phía trên bàn chân (止); nghĩa gốc là chạy, tiếng Hán hiện đại là đi.",
+  "phonetic": "",
+  "meo": "Trên là người vung tay, dưới là BÀN CHÂN – bước ĐI. 走 = đi; 慢走 = đi thong thả.",
+  "story": "Nhìn chữ 走 như một người bước trên mặt đất (土), bàn chân (止 biến thể) xoạc ra phía dưới. Ngày xưa là chạy, nay chỉ còn là đi bộ thôi – người hiện đại lười hơn rồi!"
+ },
+ "心": {
+  "py": "xīn",
+  "hv": "tâm",
+  "strokes": 4,
+  "radical": {
+   "p": "心",
+   "name": "tâm",
+   "vi": "trái tim"
+  },
+  "parts": [
+   {
+    "p": "心",
+    "name": "bộ tâm",
+    "vi": "trái tim"
+   }
+  ],
+  "type": "Tượng hình",
+  "origin": "Hình trái tim với các buồng tim; người xưa cho rằng tim là nơi suy nghĩ, nên 心 còn chỉ lòng, tâm trí.",
+  "phonetic": "",
+  "meo": "Một nét cong như đáy tim, ba chấm như nhịp đập – TÂM. 小心 = cẩn thận.",
+  "story": "Nét móc cong là chiếc bát đựng, ba chấm là ba giọt máu nóng nhảy lên theo nhịp đập. Đó là trái TIM, cũng là tấm lòng của mỗi người."
+ },
+ "招": {
+  "py": "zhāo",
+  "hv": "chiêu",
+  "strokes": 8,
+  "radical": {
+   "p": "扌",
+   "name": "thủ",
+   "vi": "tay"
+  },
+  "parts": [
+   {
+    "p": "扌",
+    "name": "bộ thủ",
+    "vi": "tay"
+   },
+   {
+    "p": "召",
+    "name": "chữ triệu",
+    "vi": "gọi, triệu tập"
+   }
+  ],
+  "type": "Hình thanh",
+  "origin": "Gồm 扌 (tay) chỉ nghĩa và 召 (zhào – gọi) chỉ âm, cũng gợi nghĩa: vẫy tay gọi người lại.",
+  "phonetic": "召 (zhào) gợi âm zhāo",
+  "meo": "Dùng TAY (扌) để GỌI (召) – vẫy tay CHIÊU mời. 招待 = tiếp đãi.",
+  "story": "Thấy khách từ xa, chủ quán giơ tay (扌) vẫy rối rít, miệng gọi (召): mời vào, mời vào! Vẫy tay mời gọi chính là CHIÊU đãi khách."
+ },
+ "待": {
+  "py": "dài",
+  "hv": "đãi",
+  "strokes": 9,
+  "radical": {
+   "p": "彳",
+   "name": "xích",
+   "vi": "bước chân trái"
+  },
+  "parts": [
+   {
+    "p": "彳",
+    "name": "bộ xích",
+    "vi": "bước đi"
+   },
+   {
+    "p": "寺",
+    "name": "chữ tự",
+    "vi": "chùa"
+   }
+  ],
+  "type": "Hình thanh",
+  "origin": "Gồm 彳 (đi lại) chỉ nghĩa và 寺 chỉ âm; nghĩa gốc là chờ đợi, sau thêm nghĩa đối đãi.",
+  "phonetic": "寺 (sì) gợi âm dài",
+  "meo": "BƯỚC (彳) đến CHÙA (寺) rồi đứng ĐỢI. 等待 = chờ đợi; 招待 = tiếp đãi.",
+  "story": "Bạn rủ đi chùa (寺), mình bước (彳) tới cổng trước rồi đứng chờ mãi. Sư thầy thấy vậy mời vào uống trà, đối ĐÃI rất chu đáo."
+ },
+ "越": {
+  "py": "yuè",
+  "hv": "việt",
+  "strokes": 12,
+  "radical": {
+   "p": "走",
+   "name": "tẩu",
+   "vi": "chạy, đi"
+  },
+  "parts": [
+   {
+    "p": "走",
+    "name": "bộ tẩu",
+    "vi": "chạy"
+   },
+   {
+    "p": "戉",
+    "name": "chữ việt",
+    "vi": "cái rìu lớn"
+   }
+  ],
+  "type": "Hình thanh",
+  "origin": "Gồm 走 (chạy) chỉ nghĩa và 戉 (yuè – cái rìu) chỉ âm; nghĩa gốc là vượt qua.",
+  "phonetic": "戉 (yuè) gợi âm yuè",
+  "meo": "CHẠY (走) vác RÌU (戉) VƯỢT qua núi rừng. 越南 = Việt Nam; 越来越 = càng ngày càng.",
+  "story": "Chàng trai vác chiếc rìu lớn (戉) chạy (走) băng rừng, vượt núi, vượt sông. Vượt qua tất cả để về phương Nam – 越南, Việt Nam!"
+ },
+ "南": {
+  "py": "nán",
+  "hv": "nam",
+  "strokes": 9,
+  "radical": {
+   "p": "十",
+   "name": "thập",
+   "vi": "số mười"
+  },
+  "parts": [
+   {
+    "p": "十",
+    "name": "bộ thập",
+    "vi": "số mười"
+   },
+   {
+    "p": "冂",
+    "name": "bộ quynh",
+    "vi": "khung"
+   },
+   {
+    "p": "丷",
+    "name": "hai chấm",
+    "vi": "hai chấm"
+   },
+   {
+    "p": "干",
+    "name": "chữ can",
+    "vi": "cái khiên"
+   }
+  ],
+  "type": "Tượng hình",
+  "origin": "Giáp cốt văn được cho là hình một loại nhạc cụ treo (như chuông/trống); về sau được mượn để chỉ phương Nam.",
+  "phonetic": "",
+  "meo": "Chữ thập (十) trên chiếc khung (冂) có hình mặt người cười (丷干) – hướng NAM ấm áp. 越南 = Việt Nam.",
+  "story": "Trên đỉnh có dấu thập (十) như chiếc la bàn. Bên dưới là cánh cổng (冂), trong cổng có người đang mỉm cười (丷) cầm khiên (干) – đó là cửa ngõ phương NAM."
+ },
+ "从": {
+  "py": "cóng",
+  "hv": "tùng",
+  "strokes": 4,
+  "radical": {
+   "p": "人",
+   "name": "nhân",
+   "vi": "người"
+  },
+  "parts": [
+   {
+    "p": "人",
+    "name": "bộ nhân",
+    "vi": "người"
+   },
+   {
+    "p": "人",
+    "name": "bộ nhân",
+    "vi": "người"
+   }
+  ],
+  "type": "Hội ý",
+  "origin": "Hai người (人) nối đuôi nhau: người sau đi theo người trước. 从 là dạng cổ; phồn thể là 從, giản thể dùng lại dạng cổ.",
+  "phonetic": "",
+  "meo": "Hai NGƯỜI nối đuôi – người sau đi THEO người trước. 从 = từ (从…到… = từ… đến…).",
+  "story": "Một người đi trước, một người lẽo đẽo theo sau – y hệt em út bám đuôi anh cả. Đi theo nhau TỪ nhà đến trường: 从家到学校."
+ },
+ "岁": {
+  "py": "suì",
+  "hv": "tuế",
+  "strokes": 6,
+  "radical": {
+   "p": "山",
+   "name": "sơn",
+   "vi": "núi"
+  },
+  "parts": [
+   {
+    "p": "山",
+    "name": "bộ sơn",
+    "vi": "núi"
+   },
+   {
+    "p": "夕",
+    "name": "bộ tịch",
+    "vi": "buổi tối"
+   }
+  ],
+  "type": "Giản thể quy ước",
+  "origin": "Giản thể của 歲 (năm, tuổi); hình 山 + 夕 là dạng viết gọn theo quy ước, không phản ánh nghĩa gốc.",
+  "phonetic": "",
+  "meo": "Bao nhiêu chiều tối (夕) trôi qua sau núi (山) thì thêm một TUỔI. 你几岁？= Em mấy tuổi?",
+  "story": "Mỗi buổi chiều (夕), mặt trời lặn sau núi (山). Ngắm đủ 365 buổi hoàng hôn như thế, bạn lại già thêm một TUỔI."
+ },
+ "专": {
+  "py": "zhuān",
+  "hv": "chuyên",
+  "strokes": 4,
+  "radical": {
+   "p": "一",
+   "name": "nhất",
+   "vi": "số một"
+  },
+  "parts": [
+   {
+    "p": "专",
+    "name": "chữ chuyên",
+    "vi": "giản hoá nguyên khối từ 專"
+   }
+  ],
+  "type": "Giản thể quy ước",
+  "origin": "Giản thể của 專 (thảo thư hoá); nghĩa là chuyên, tập trung vào một việc.",
+  "phonetic": "",
+  "meo": "Chỉ có 4 nét, gọn như người CHUYÊN tâm làm một việc. 专业 = chuyên ngành.",
+  "story": "Nhìn 专 như một cái móc câu được gập gọn: người câu cá chuyên nghiệp chỉ cần một chiếc móc và sự tập trung. CHUYÊN tâm thì việc gì cũng thành."
+ },
+ "结": {
+  "py": "jié",
+  "hv": "kết",
+  "strokes": 9,
+  "radical": {
+   "p": "纟",
+   "name": "mịch",
+   "vi": "sợi tơ"
+  },
+  "parts": [
+   {
+    "p": "纟",
+    "name": "bộ mịch",
+    "vi": "sợi tơ"
+   },
+   {
+    "p": "吉",
+    "name": "chữ cát",
+    "vi": "tốt lành"
+   }
+  ],
+  "type": "Hình thanh",
+  "origin": "Phồn thể 結: 糸 (sợi) chỉ nghĩa, 吉 (jí) chỉ âm; nghĩa gốc là thắt nút.",
+  "phonetic": "吉 (jí) gợi âm jié",
+  "meo": "Thắt SỢI TƠ (纟) thành nút để cầu điều TỐT LÀNH (吉) – KẾT. 结婚 = kết hôn.",
+  "story": "Ngày cưới, cô dâu chú rể buộc chung một sợi chỉ đỏ (纟), thắt nút thật chặt để cầu cát tường (吉). Nút thắt ấy là KẾT – kết duyên, 结婚."
+ },
+ "婚": {
+  "py": "hūn",
+  "hv": "hôn",
+  "strokes": 11,
+  "radical": {
+   "p": "女",
+   "name": "nữ",
+   "vi": "phụ nữ"
+  },
+  "parts": [
+   {
+    "p": "女",
+    "name": "bộ nữ",
+    "vi": "phụ nữ"
+   },
+   {
+    "p": "昏",
+    "name": "chữ hôn",
+    "vi": "hoàng hôn"
+   }
+  ],
+  "type": "Hình thanh",
+  "origin": "Gồm 女 chỉ nghĩa và 昏 (hūn – hoàng hôn) chỉ âm; theo lễ xưa, việc rước dâu diễn ra lúc hoàng hôn.",
+  "phonetic": "昏 (hūn) gợi âm hūn",
+  "meo": "Đón CÔ GÁI (女) lúc HOÀNG HÔN (昏) – lễ HÔN nhân. 结婚 = kết hôn.",
+  "story": "Thời xưa, chàng trai đi rước cô gái (女) về nhà khi mặt trời vừa lặn (昏). Hoàng hôn đỏ rực, đám cưới bắt đầu – đó là HÔN lễ."
+ },
+ "现": {
+  "py": "xiàn",
+  "hv": "hiện",
+  "strokes": 8,
+  "radical": {
+   "p": "王",
+   "name": "ngọc",
+   "vi": "ngọc (玉)"
+  },
+  "parts": [
+   {
+    "p": "王",
+    "name": "bộ ngọc",
+    "vi": "viên ngọc"
+   },
+   {
+    "p": "见",
+    "name": "bộ kiến",
+    "vi": "nhìn thấy"
+   }
+  ],
+  "type": "Hình thanh",
+  "origin": "Phồn thể 現: 玉 (ngọc) chỉ nghĩa, 見 (jiàn – thấy) chỉ âm và gợi nghĩa; ánh ngọc hiện ra trước mắt.",
+  "phonetic": "见 (jiàn) gợi âm xiàn",
+  "meo": "Viên NGỌC (王) lộ ra cho mọi người THẤY (见) – xuất HIỆN. 现在 = hiện tại, bây giờ.",
+  "story": "Người thợ mài đá, bỗng một viên ngọc (王) lấp lánh hiện ra, ai cũng nhìn thấy (见). Khoảnh khắc ngọc HIỆN ra ấy chính là 现在 – ngay bây giờ!"
+ },
+ "半": {
+  "py": "bàn",
+  "hv": "bán",
+  "strokes": 5,
+  "radical": {
+   "p": "十",
+   "name": "thập",
+   "vi": "số mười"
+  },
+  "parts": [
+   {
+    "p": "丷",
+    "name": "chữ bát (八)",
+    "vi": "chia ra"
+   },
+   {
+    "p": "二",
+    "name": "hai nét ngang",
+    "vi": "hai nét"
+   },
+   {
+    "p": "丨",
+    "name": "bộ cổn",
+    "vi": "nét sổ"
+   }
+  ],
+  "type": "Hội ý",
+  "origin": "Tiểu triện gồm 八 (chia) và 牛 (con bò): xẻ đôi con bò, nghĩa là một nửa.",
+  "phonetic": "",
+  "meo": "Một nét sổ (丨) chia đôi mọi thứ thành hai NỬA bằng nhau. 一点半 = một giờ rưỡi.",
+  "story": "Đồ tể xưa chia (八) con bò (牛) làm đôi bằng một nhát dao thẳng. Nét sổ dọc ở giữa chữ 半 chính là đường dao chia MỘT NỬA."
+ },
+ "差": {
+  "py": "chà",
+  "hv": "sai",
+  "strokes": 9,
+  "radical": {
+   "p": "工",
+   "name": "công",
+   "vi": "người thợ, công việc"
+  },
+  "parts": [
+   {
+    "p": "𦍌",
+    "name": "chữ dương (biến thể 羊)",
+    "vi": "con dê"
+   },
+   {
+    "p": "工",
+    "name": "bộ công",
+    "vi": "công việc"
+   }
+  ],
+  "type": "Hội ý",
+  "origin": "",
+  "phonetic": "",
+  "meo": "Con DÊ (𦍌) đi làm CÔNG (工) – kiểu gì cũng SAI, kém. 差 = kém, thiếu; 差不多 = gần như.",
+  "story": "Ông chủ thuê một con dê (𦍌) làm thợ (工). Dê đóng bàn thì lệch, xây tường thì nghiêng – làm gì cũng SAI một chút, kém một chút. 差不多 – cũng tàm tạm!"
+ },
+ "月": {
+  "py": "yuè",
+  "hv": "nguyệt",
+  "strokes": 4,
+  "radical": {
+   "p": "月",
+   "name": "nguyệt",
+   "vi": "mặt trăng"
+  },
+  "parts": [
+   {
+    "p": "月",
+    "name": "bộ nguyệt",
+    "vi": "mặt trăng"
+   }
+  ],
+  "type": "Tượng hình",
+  "origin": "Hình vầng trăng khuyết; vì trăng tròn khuyết theo chu kỳ nên còn có nghĩa là tháng.",
+  "phonetic": "",
+  "meo": "Vầng TRĂNG khuyết có hai vệt mây bên trong. 一月 = tháng Một.",
+  "story": "Trăng tròn thì khó vẽ, người xưa vẽ trăng khuyết cho dễ nhận. Mỗi lần trăng khuyết rồi lại tròn là qua một THÁNG."
+ },
+ "时": {
+  "py": "shí",
+  "hv": "thời",
+  "strokes": 7,
+  "radical": {
+   "p": "日",
+   "name": "nhật",
+   "vi": "mặt trời"
+  },
+  "parts": [
+   {
+    "p": "日",
+    "name": "bộ nhật",
+    "vi": "mặt trời"
+   },
+   {
+    "p": "寸",
+    "name": "bộ thốn",
+    "vi": "tấc, đơn vị đo"
+   }
+  ],
+  "type": "Hình thanh",
+  "origin": "Phồn thể 時: 日 chỉ nghĩa, 寺 (sì) chỉ âm; giản thể rút 寺 còn 寸.",
+  "phonetic": "寺 (sì) gợi âm shí (giản thể còn 寸)",
+  "meo": "Đo bóng MẶT TRỜI (日) từng TẤC (寸) để biết THỜI gian. 时候 = lúc, khi.",
+  "story": "Người xưa cắm cây gậy, nhìn bóng mặt trời (日) dịch chuyển từng tấc (寸) để biết giờ. Mỗi tấc bóng là một khắc THỜI gian trôi qua."
+ },
+ "候": {
+  "py": "hòu",
+  "hv": "hậu",
+  "strokes": 10,
+  "radical": {
+   "p": "亻",
+   "name": "nhân đứng",
+   "vi": "người"
+  },
+  "parts": [
+   {
+    "p": "亻",
+    "name": "bộ nhân đứng",
+    "vi": "người"
+   },
+   {
+    "p": "丨",
+    "name": "nét sổ",
+    "vi": "cây cột"
+   },
+   {
+    "p": "⺈",
+    "name": "nét đầu",
+    "vi": "mũ"
+   },
+   {
+    "p": "矢",
+    "name": "bộ thỉ",
+    "vi": "mũi tên"
+   }
+  ],
+  "type": "Hình thanh",
+  "origin": "Gồm 亻 chỉ nghĩa và 侯 (hóu) chỉ âm (thêm một nét sổ); nghĩa gốc là trinh sát, chờ đợi, sau chỉ thời tiết, lúc.",
+  "phonetic": "侯 (hóu) gợi âm hòu",
+  "meo": "NGƯỜI (亻) đứng sau CỘT (丨) cầm MŨI TÊN (矢) chờ đợi – HẬU (chờ, lúc). 时候 = lúc, khi.",
+  "story": "Người lính gác (亻) nấp sau cây cột (丨), tay cầm mũi tên (矢), chờ thời cơ. Đợi đúng LÚC địch lộ diện mới bắn – 什么时候？Khi nào?"
+ },
+ "空": {
+  "py": "kōng",
+  "hv": "không",
+  "strokes": 8,
+  "radical": {
+   "p": "穴",
+   "name": "huyệt",
+   "vi": "hang, lỗ"
+  },
+  "parts": [
+   {
+    "p": "穴",
+    "name": "bộ huyệt",
+    "vi": "hang động"
+   },
+   {
+    "p": "工",
+    "name": "bộ công",
+    "vi": "công việc"
+   }
+  ],
+  "type": "Hình thanh",
+  "origin": "Gồm 穴 (hang) chỉ nghĩa và 工 (gōng) chỉ âm; nghĩa gốc là chỗ trống, rỗng.",
+  "phonetic": "工 (gōng) gợi âm kōng",
+  "meo": "Đào xong HANG (穴) mà không có CÔNG việc (工) gì làm – trống KHÔNG, rảnh rỗi. 有空 = rảnh.",
+  "story": "Người thợ (工) đào một cái hang (穴) to, đào xong bên trong trống rỗng. Anh ngồi trong hang chẳng có việc gì làm – đang 有空, rảnh rang!"
+ },
+ "周": {
+  "py": "zhōu",
+  "hv": "chu",
+  "strokes": 8,
+  "radical": {
+   "p": "口",
+   "name": "khẩu",
+   "vi": "cái miệng"
+  },
+  "parts": [
+   {
+    "p": "冂",
+    "name": "bộ quynh",
+    "vi": "khung bao"
+   },
+   {
+    "p": "土",
+    "name": "bộ thổ",
+    "vi": "đất"
+   },
+   {
+    "p": "口",
+    "name": "bộ khẩu",
+    "vi": "cái miệng"
+   }
+  ],
+  "type": "Tượng hình",
+  "origin": "Giáp cốt văn là hình thửa ruộng được trồng kín đều (có chấm bên trong), gợi nghĩa kín khắp, chu toàn; sau thêm 口.",
+  "phonetic": "",
+  "meo": "Hàng RÀO (冂) bao quanh ĐẤT (土) và MIỆNG ăn (口) – vòng quanh CHU toàn. 周末 = cuối tuần.",
+  "story": "Nhà nông dựng hàng rào (冂) vây quanh mảnh đất (土) và cả nhà (口). Đi một vòng quanh rào hết bảy ngày – đúng một TUẦN (周)."
+ },
+ "末": {
+  "py": "mò",
+  "hv": "mạt",
+  "strokes": 5,
+  "radical": {
+   "p": "木",
+   "name": "mộc",
+   "vi": "cây"
+  },
+  "parts": [
+   {
+    "p": "木",
+    "name": "bộ mộc",
+    "vi": "cây"
+   },
+   {
+    "p": "一",
+    "name": "nét ngang",
+    "vi": "vạch chỉ ngọn"
+   }
+  ],
+  "type": "Chỉ sự",
+  "origin": "Thêm một vạch dài ở ngọn cây (木) để chỉ phần ngọn, đầu mút; nghĩa là cuối. Đối lập với 本 (gốc).",
+  "phonetic": "",
+  "meo": "Vạch DÀI trên NGỌN cây (木) – phần CUỐI. 周末 = cuối tuần. (Phân biệt 未: vạch trên ngắn.)",
+  "story": "Cái cây (木) được đánh dấu một vạch dài ở tận ngọn: đó là điểm CUỐI cùng. Leo đến ngọn cây là hết đường – 周末 đến rồi, nghỉ thôi!"
+ },
+ "散": {
+  "py": "sàn",
+  "hv": "tán",
+  "strokes": 12,
+  "radical": {
+   "p": "攵",
+   "name": "phộc",
+   "vi": "đánh nhẹ"
+  },
+  "parts": [
+   {
+    "p": "龷",
+    "name": "phần trên (như 艹)",
+    "vi": "cành lá"
+   },
+   {
+    "p": "月",
+    "name": "bộ nguyệt (肉)",
+    "vi": "thịt"
+   },
+   {
+    "p": "攵",
+    "name": "bộ phộc",
+    "vi": "tay cầm gậy đánh"
+   }
+  ],
+  "type": "Hội ý",
+  "origin": "Gồm 𣏟 (sợi gai), 月 (thịt) và 攵 (đập): đập cho tơi ra, nghĩa là tản ra, rời rạc.",
+  "phonetic": "",
+  "meo": "Cầm gậy (攵) đập bó cỏ (龷) và miếng thịt (月) – tất cả TẢN mát. 散步 = đi dạo.",
+  "story": "Chú mèo ăn vụng thịt (月) trong đống cỏ (龷), bị bà cầm gậy (攵) đuổi. Mèo chạy tán loạn, cỏ bay tứ tung – mọi thứ 散 hết. Mèo đành đi dạo (散步) cho đỡ sợ."
+ },
+ "准": {
+  "py": "zhǔn",
+  "hv": "chuẩn",
+  "strokes": 10,
+  "radical": {
+   "p": "冫",
+   "name": "băng",
+   "vi": "nước đá"
+  },
+  "parts": [
+   {
+    "p": "冫",
+    "name": "bộ băng",
+    "vi": "nước đá"
+   },
+   {
+    "p": "隹",
+    "name": "bộ chuy",
+    "vi": "chim đuôi ngắn"
+   }
+  ],
+  "type": "Hình thanh",
+  "origin": "准 vốn là dạng tục của 準 (mặt nước phẳng, chuẩn mực; 氵 + 隼 chỉ âm); giản thể gộp 準 vào 准.",
+  "phonetic": "隹 (zhuī) gợi âm zhǔn",
+  "meo": "Con CHIM (隹) đáp trên mặt BĂNG (冫) phải thật CHUẨN để không trượt. 准备 = chuẩn bị.",
+  "story": "Chú chim (隹) muốn đậu xuống mặt hồ đóng băng (冫). Nó phải chuẩn bị kỹ, ngắm thật CHUẨN, không là trượt chân ngã sấp mặt!"
+ },
+ "务": {
+  "py": "wù",
+  "hv": "vụ",
+  "strokes": 5,
+  "radical": {
+   "p": "力",
+   "name": "lực",
+   "vi": "sức mạnh"
+  },
+  "parts": [
+   {
+    "p": "夂",
+    "name": "bộ truy",
+    "vi": "bước chân đi tới"
+   },
+   {
+    "p": "力",
+    "name": "bộ lực",
+    "vi": "sức lực"
+   }
+  ],
+  "type": "Giản thể quy ước",
+  "origin": "Giản thể của 務 (gắng sức làm việc; 力 chỉ nghĩa, 敄 chỉ âm), bỏ phần 矛.",
+  "phonetic": "",
+  "meo": "BƯỚC tới (夂) và dùng SỨC (力) – làm nhiệm VỤ. 服务员 = nhân viên phục vụ.",
+  "story": "Anh phục vụ bước (夂) nhanh tới bàn, dồn hết sức (力) bưng mâm đồ ăn. Đó là nhiệm VỤ của anh – 服务, phục vụ khách."
+ },
+ "光": {
+  "py": "guāng",
+  "hv": "quang",
+  "strokes": 6,
+  "radical": {
+   "p": "儿",
+   "name": "nhân đi",
+   "vi": "người (chân người)"
+  },
+  "parts": [
+   {
+    "p": "⺌",
+    "name": "phần trên (lửa)",
+    "vi": "ngọn lửa"
+   },
+   {
+    "p": "一",
+    "name": "nét ngang",
+    "vi": "nét ngang"
+   },
+   {
+    "p": "儿",
+    "name": "bộ nhân đi",
+    "vi": "người"
+   }
+  ],
+  "type": "Hội ý",
+  "origin": "Giáp cốt văn là ngọn lửa (火) trên đầu một người (儿): người đội đuốc, tỏa ánh sáng.",
+  "phonetic": "",
+  "meo": "NGƯỜI (儿) đội LỬA trên đầu – tỏa ÁNH SÁNG. 光临 = quang lâm (quý khách ghé thăm).",
+  "story": "Người hầu (儿) đội ngọn đuốc trên đầu đi trước dẫn đường, ánh sáng rực rỡ. Khách quý tới, sáng bừng cả cửa hàng – 欢迎光临!"
+ },
+ "临": {
+  "py": "lín",
+  "hv": "lâm",
+  "strokes": 9,
+  "radical": {
+   "p": "丨",
+   "name": "cổn",
+   "vi": "nét sổ"
+  },
+  "parts": [
+   {
+    "p": "〢",
+    "name": "hai nét sổ (giản hoá từ 臣)",
+    "vi": "con mắt"
+   },
+   {
+    "p": "𠂉",
+    "name": "nét đầu người",
+    "vi": "người cúi xuống"
+   },
+   {
+    "p": "丶",
+    "name": "chấm",
+    "vi": "chấm"
+   },
+   {
+    "p": "罒",
+    "name": "phần dưới (giản hoá từ 品)",
+    "vi": "các đồ vật"
+   }
+  ],
+  "type": "Giản thể quy ước",
+  "origin": "Phồn thể 臨: người (人) mở to mắt (臣) cúi nhìn xuống các vật (品), nghĩa là từ trên nhìn xuống, đến gần; giản thể viết gọn.",
+  "phonetic": "",
+  "meo": "Người cúi xuống NHÌN đồ vật phía dưới – đến gần, LÂM tới. 光临 = ghé thăm; 临时 = tạm thời.",
+  "story": "Vị khách quý cúi người (𠂉) nhìn kỹ những món hàng (罒) bày trên quầy. Ông đã ghé đến tận nơi – 光临, quang LÂM cửa hàng!"
+ },
+ "菜": {
+  "py": "cài",
+  "hv": "thái",
+  "strokes": 11,
+  "radical": {
+   "p": "艹",
+   "name": "thảo",
+   "vi": "cỏ"
+  },
+  "parts": [
+   {
+    "p": "艹",
+    "name": "bộ thảo",
+    "vi": "cỏ, rau"
+   },
+   {
+    "p": "采",
+    "name": "chữ thái",
+    "vi": "hái"
+   }
+  ],
+  "type": "Hình thanh",
+  "origin": "Gồm 艹 (cỏ) chỉ nghĩa và 采 (cǎi – hái) chỉ âm, cũng gợi nghĩa: cây cỏ hái về ăn, tức rau.",
+  "phonetic": "采 (cǎi) gợi âm cài",
+  "meo": "Tay (爫) HÁI (采) CỎ (艹) trên CÂY (木) về làm RAU, món ăn. 菜单 = thực đơn.",
+  "story": "Bà đưa tay (爫) hái lá non trên cây (木), bỏ vào rổ đầy rau xanh (艹). Về nhà xào thành MÓN ĂN ngon – ghi ngay vào 菜单, thực đơn!"
+ },
+ "单": {
+  "py": "dān",
+  "hv": "đơn",
+  "strokes": 8,
+  "radical": {
+   "p": "十",
+   "name": "thập",
+   "vi": "số mười"
+  },
+  "parts": [
+   {
+    "p": "丷",
+    "name": "hai chấm",
+    "vi": "hai chấm"
+   },
+   {
+    "p": "甲",
+    "name": "chữ giáp",
+    "vi": "áo giáp"
+   },
+   {
+    "p": "一",
+    "name": "nét ngang",
+    "vi": "nét ngang"
+   }
+  ],
+  "type": "Giản thể quy ước",
+  "origin": "Giản thể của 單 (hai chữ 口 phía trên viết thành 丷). 單 vốn là hình một loại vũ khí/công cụ săn bắt; nghĩa đơn, chiếc là nghĩa mượn.",
+  "phonetic": "",
+  "meo": "Hai chấm (丷) trên tấm GIÁP (甲) đứng một mình – ĐƠN độc. 菜单 = thực đơn; 简单 = đơn giản.",
+  "story": "Một chiến binh cô ĐƠN khoác áo giáp (甲), trên đầu cắm hai chiếc lông (丷), đứng trên mặt đất (一). Chỉ có một người, một tấm giáp – thật đơn giản!"
+ },
+ "辣": {
+  "py": "là",
+  "hv": "lạt",
+  "strokes": 14,
+  "radical": {
+   "p": "辛",
+   "name": "tân",
+   "vi": "cay"
+  },
+  "parts": [
+   {
+    "p": "辛",
+    "name": "bộ tân",
+    "vi": "cay, đắng"
+   },
+   {
+    "p": "束",
+    "name": "chữ thúc",
+    "vi": "bó"
+   }
+  ],
+  "type": "Hình thanh",
+  "origin": "Gồm 辛 (vị cay) chỉ nghĩa; phần 束 vốn là 剌 (là) chỉ âm viết lược.",
+  "phonetic": "剌 (là) gợi âm là, viết gọn thành 束",
+  "meo": "Cả một BÓ (束) ớt CAY (辛) – CAY xé lưỡi! 辣 = cay; 不辣 = không cay.",
+  "story": "Đầu bếp Tứ Xuyên ném nguyên một bó (束) ớt vào nồi, vị cay (辛) bốc lên tận mũi. Khách ăn một miếng, nước mắt chảy ròng: 太辣了!"
+ },
+ "放": {
+  "py": "fàng",
+  "hv": "phóng",
+  "strokes": 8,
+  "radical": {
+   "p": "攵",
+   "name": "phộc",
+   "vi": "đánh nhẹ"
+  },
+  "parts": [
+   {
+    "p": "方",
+    "name": "bộ phương",
+    "vi": "phương hướng"
+   },
+   {
+    "p": "攵",
+    "name": "bộ phộc",
+    "vi": "tay cầm gậy"
+   }
+  ],
+  "type": "Hình thanh",
+  "origin": "Gồm 攵 (đánh, xua) chỉ nghĩa và 方 (fāng) chỉ âm; nghĩa gốc là đuổi đi, thả ra.",
+  "phonetic": "方 (fāng) gợi âm fàng",
+  "meo": "Cầm gậy (攵) xua đi bốn PHƯƠNG (方) – THẢ, PHÓNG ra. 放 = đặt, để, thả; 放假 = nghỉ lễ.",
+  "story": "Cậu bé chăn trâu cầm roi (攵) xua đàn trâu ra bốn phương (方) đồng cỏ, thả chúng tự do. Thả ra, buông ra – đó là 放."
+ },
+ "香": {
+  "py": "xiāng",
+  "hv": "hương",
+  "strokes": 9,
+  "radical": {
+   "p": "香",
+   "name": "hương",
+   "vi": "mùi thơm"
+  },
+  "parts": [
+   {
+    "p": "禾",
+    "name": "bộ hòa",
+    "vi": "cây lúa"
+   },
+   {
+    "p": "日",
+    "name": "bộ nhật (vốn là 甘)",
+    "vi": "ngọt"
+   }
+  ],
+  "type": "Hội ý",
+  "origin": "Tiểu triện gồm 黍 (lúa nếp) và 甘 (ngọt): mùi thơm ngọt của lúa chín; về sau viết thành 禾 + 日.",
+  "phonetic": "",
+  "meo": "LÚA (禾) phơi dưới MẶT TRỜI (日) tỏa mùi THƠM. 香 = thơm; 香港 = Hồng Kông.",
+  "story": "Mùa gặt, lúa (禾) phơi đầy sân dưới nắng (日). Mùi lúa mới thơm lừng cả xóm – đó là HƯƠNG của quê nhà."
+ },
+ "瓶": {
+  "py": "píng",
+  "hv": "bình",
+  "strokes": 10,
+  "radical": {
+   "p": "瓦",
+   "name": "ngõa",
+   "vi": "đồ gốm"
+  },
+  "parts": [
+   {
+    "p": "并",
+    "name": "chữ tịnh",
+    "vi": "cùng nhau, gộp"
+   },
+   {
+    "p": "瓦",
+    "name": "bộ ngõa",
+    "vi": "đồ gốm, ngói"
+   }
+  ],
+  "type": "Hình thanh",
+  "origin": "Gồm 瓦 (đồ gốm) chỉ nghĩa và 并 (bìng) chỉ âm; nghĩa là cái bình, cái lọ.",
+  "phonetic": "并 (bìng) gợi âm píng",
+  "meo": "Đồ GỐM (瓦) đặt CẠNH NHAU (并) thành hàng – những cái BÌNH. 一瓶啤酒 = một chai bia.",
+  "story": "Ông thợ gốm nặn xong, xếp những chiếc bình đất nung (瓦) sát cạnh nhau (并) trên kệ. Bình nào cũng tròn trịa – 瓶 dùng đếm chai, lọ: 两瓶水."
+ },
+ "打": {
+  "py": "dǎ",
+  "hv": "đả",
+  "strokes": 5,
+  "radical": {
+   "p": "扌",
+   "name": "thủ",
+   "vi": "tay"
+  },
+  "parts": [
+   {
+    "p": "扌",
+    "name": "bộ thủ",
+    "vi": "tay"
+   },
+   {
+    "p": "丁",
+    "name": "chữ đinh",
+    "vi": "cái đinh"
+   }
+  ],
+  "type": "Hình thanh",
+  "origin": "Gồm 扌 (tay) chỉ nghĩa và 丁 (dīng) chỉ âm; nghĩa gốc là đánh, gõ.",
+  "phonetic": "丁 (dīng) gợi âm dǎ",
+  "meo": "TAY (扌) cầm búa ĐÓNG ĐINH (丁) – ĐÁNH. 打 = đánh, gọi (打电话), đánh (打折 = giảm giá).",
+  "story": "Bác thợ mộc một tay (扌) giữ cây đinh (丁), tay kia cầm búa đánh cộp cộp. Từ đánh đinh mà ra đủ thứ việc: 打电话 gọi điện, 打车 bắt taxi, 打折 giảm giá."
+ },
+ "维": {
+  "py": "wéi",
+  "hv": "duy",
+  "strokes": 11,
+  "radical": {
+   "p": "纟",
+   "name": "mịch",
+   "vi": "sợi tơ"
+  },
+  "parts": [
+   {
+    "p": "纟",
+    "name": "bộ mịch",
+    "vi": "sợi tơ"
+   },
+   {
+    "p": "隹",
+    "name": "bộ chuy",
+    "vi": "chim đuôi ngắn"
+   }
+  ],
+  "type": "Hình thanh",
+  "origin": "Phồn thể 維: 糸 (dây) chỉ nghĩa, 隹 (zhuī) chỉ âm; nghĩa gốc là dây buộc, giữ gìn.",
+  "phonetic": "隹 (zhuī) gợi âm wéi",
+  "meo": "Lấy DÂY (纟) buộc giữ con CHIM (隹) – DUY trì, giữ. 维修 = sửa chữa; 维生素 = vitamin.",
+  "story": "Cậu bé buộc một sợi dây (纟) nhỏ vào chân chú chim (隹) để nó không bay mất. Ngày ngày chăm sóc, DUY trì tình bạn với chim."
+ },
+ "折": {
+  "py": "zhé",
+  "hv": "chiết",
+  "strokes": 7,
+  "radical": {
+   "p": "扌",
+   "name": "thủ",
+   "vi": "tay"
+  },
+  "parts": [
+   {
+    "p": "扌",
+    "name": "bộ thủ",
+    "vi": "tay"
+   },
+   {
+    "p": "斤",
+    "name": "bộ cân",
+    "vi": "cái rìu"
+   }
+  ],
+  "type": "Hội ý",
+  "origin": "Giáp cốt văn là cái rìu (斤) chặt đứt đôi cây cỏ; phần cây đứt về sau biến thành 扌. Nghĩa là bẻ gãy.",
+  "phonetic": "",
+  "meo": "TAY (扌) cầm RÌU (斤) chặt GÃY đôi. 打折 = giảm giá; 打八折 = giảm 20%.",
+  "story": "Bác tiều phu cầm rìu (斤) bằng tay (扌) chặt cây gãy làm đôi. Ở cửa hàng, giá cũng bị chặt gãy như vậy – 打折, giảm giá!"
+ },
+ "试": {
+  "py": "shì",
+  "hv": "thí",
+  "strokes": 8,
+  "radical": {
+   "p": "讠",
+   "name": "ngôn",
+   "vi": "lời nói"
+  },
+  "parts": [
+   {
+    "p": "讠",
+    "name": "bộ ngôn",
+    "vi": "lời nói"
+   },
+   {
+    "p": "式",
+    "name": "chữ thức",
+    "vi": "kiểu, cách thức"
+   }
+  ],
+  "type": "Hình thanh",
+  "origin": "Phồn thể 試: 言 chỉ nghĩa, 式 (shì) chỉ âm và gợi nghĩa (khuôn phép); nghĩa là dùng thử, kiểm tra.",
+  "phonetic": "式 (shì) gợi âm shì",
+  "meo": "Dùng LỜI (讠) hỏi theo CÁCH THỨC (式) – THI, THỬ. 试试 = thử xem; 考试 = thi.",
+  "story": "Thầy giáo nói (讠) đúng theo khuôn mẫu (式): Mời em trả lời! Đó là kỳ THI. Còn ở tiệm quần áo, cô bán hàng nói: 试试吧 – mặc THỬ đi!"
+ },
+ "合": {
+  "py": "hé",
+  "hv": "hợp",
+  "strokes": 6,
+  "radical": {
+   "p": "口",
+   "name": "khẩu",
+   "vi": "cái miệng"
+  },
+  "parts": [
+   {
+    "p": "人",
+    "name": "nắp (亼)",
+    "vi": "cái nắp"
+   },
+   {
+    "p": "一",
+    "name": "nét ngang",
+    "vi": "mép nắp"
+   },
+   {
+    "p": "口",
+    "name": "bộ khẩu",
+    "vi": "miệng hộp"
+   }
+  ],
+  "type": "Tượng hình",
+  "origin": "Giáp cốt văn là cái nắp (亼) đậy khớp lên miệng đồ đựng (口); nghĩa là khép lại, hợp lại.",
+  "phonetic": "",
+  "meo": "NẮP đậy vừa khít MIỆNG hộp (口) – HỢP. 合适 = vừa vặn, phù hợp.",
+  "story": "Bạn tìm mãi mới thấy chiếc nắp (亼) đậy vừa khít miệng hộp (口). Khớp hoàn hảo! Nắp và hộp HỢP nhau như quần áo vừa người – 合适."
+ },
+ "适": {
+  "py": "shì",
+  "hv": "thích",
+  "strokes": 9,
+  "radical": {
+   "p": "辶",
+   "name": "sước",
+   "vi": "bước đi"
+  },
+  "parts": [
+   {
+    "p": "舌",
+    "name": "bộ thiệt",
+    "vi": "cái lưỡi"
+   },
+   {
+    "p": "辶",
+    "name": "bộ sước",
+    "vi": "bước đi"
+   }
+  ],
+  "type": "Giản thể quy ước",
+  "origin": "Giản thể của 適 (đi đến; 辵 chỉ nghĩa, 啇 chỉ âm); phần 啇 được thay bằng 舌 có hình gần giống.",
+  "phonetic": "",
+  "meo": "LƯỠI (舌) nếm từng món trên ĐƯỜNG đi (辶) để chọn món THÍCH hợp. 合适 = vừa vặn; 舒适 = dễ chịu.",
+  "story": "Một người sành ăn đi (辶) dọc phố ẩm thực, lưỡi (舌) nếm thử từng món. Món nào vừa miệng, THÍCH hợp nhất thì dừng lại – 合适!"
+ },
+ "金": {
+  "py": "jīn",
+  "hv": "kim",
+  "strokes": 8,
+  "radical": {
+   "p": "金",
+   "name": "kim",
+   "vi": "kim loại, vàng"
+  },
+  "parts": [
+   {
+    "p": "人",
+    "name": "mái (今 tỉnh lược)",
+    "vi": "mái che"
+   },
+   {
+    "p": "王",
+    "name": "phần như 王 (土)",
+    "vi": "đất, khối kim loại"
+   },
+   {
+    "p": "丷",
+    "name": "hai chấm",
+    "vi": "thỏi kim loại trong đất"
+   }
+  ],
+  "type": "Hình thanh",
+  "origin": "Kim văn có các chấm tượng trưng thỏi kim loại; nghĩa gốc là kim loại (đồng), sau chỉ vàng.",
+  "phonetic": "Theo Thuyết văn, phần trên 今 (jīn) gợi âm jīn",
+  "meo": "Dưới MÁI (人) là đất chứa hai hạt VÀNG lấp lánh – KIM. 金 = vàng; 现金 = tiền mặt.",
+  "story": "Dưới mái lều (人) của người thợ mỏ, trong lòng đất (土) lấp lánh hai hạt vàng (丷). Ông reo lên: KIM loại quý đây rồi! 金子 – vàng."
+ },
+ "微": {
+  "py": "wēi",
+  "hv": "vi",
+  "strokes": 13,
+  "radical": {
+   "p": "彳",
+   "name": "xích",
+   "vi": "bước chân"
+  },
+  "parts": [
+   {
+    "p": "彳",
+    "name": "bộ xích",
+    "vi": "bước đi"
+   },
+   {
+    "p": "山",
+    "name": "bộ sơn",
+    "vi": "núi"
+   },
+   {
+    "p": "一",
+    "name": "nét ngang",
+    "vi": "nét ngang"
+   },
+   {
+    "p": "几",
+    "name": "bộ kỷ",
+    "vi": "cái ghế nhỏ"
+   },
+   {
+    "p": "攵",
+    "name": "bộ phộc",
+    "vi": "đánh nhẹ"
+   }
+  ],
+  "type": "Hình thanh",
+  "origin": "Gồm 彳 (đi) chỉ nghĩa và 𢼸 (wēi) chỉ âm; nghĩa gốc là đi lén, kín đáo, sau là nhỏ bé.",
+  "phonetic": "𢼸 (wēi) gợi âm wēi",
+  "meo": "BƯỚC (彳) lén qua NÚI (山), ngồi GHẾ nhỏ (几), gõ nhẹ (攵) – mọi thứ đều VI tế, nhỏ bé. 微信 = WeChat.",
+  "story": "Một ninja bước (彳) rón rén qua núi (山), ngồi xuống chiếc ghế nhỏ (几), gõ cửa thật khẽ (攵). Động tác nhỏ xíu, VI tế – như tin nhắn 微信 gửi đi trong im lặng."
+ },
+ "付": {
+  "py": "fù",
+  "hv": "phó",
+  "strokes": 5,
+  "radical": {
+   "p": "亻",
+   "name": "nhân đứng",
+   "vi": "người"
+  },
+  "parts": [
+   {
+    "p": "亻",
+    "name": "bộ nhân đứng",
+    "vi": "người"
+   },
+   {
+    "p": "寸",
+    "name": "bộ thốn",
+    "vi": "bàn tay"
+   }
+  ],
+  "type": "Hội ý",
+  "origin": "Tay (寸) đưa vật cho người (亻): nghĩa là trao cho, giao phó, chi trả.",
+  "phonetic": "",
+  "meo": "Đưa TAY (寸) trao cho NGƯỜI (亻) – TRẢ tiền. 付钱 = trả tiền; 支付宝 = Alipay.",
+  "story": "Ăn xong, khách chìa tay (寸) đưa tiền cho người (亻) bán hàng. Trao tiền tận tay – đó là 付, trả tiền."
+ },
+ "宝": {
+  "py": "bǎo",
+  "hv": "bảo",
+  "strokes": 8,
+  "radical": {
+   "p": "宀",
+   "name": "miên",
+   "vi": "mái nhà"
+  },
+  "parts": [
+   {
+    "p": "宀",
+    "name": "bộ miên",
+    "vi": "mái nhà"
+   },
+   {
+    "p": "玉",
+    "name": "bộ ngọc",
+    "vi": "ngọc"
+   }
+  ],
+  "type": "Hội ý",
+  "origin": "Phồn thể 寶: trong nhà (宀) có ngọc (玉), vỏ sò/tiền (貝) và 缶 (fǒu, chỉ âm); giản thể chỉ giữ 宀 + 玉.",
+  "phonetic": "",
+  "meo": "NGỌC (玉) cất trong NHÀ (宀) – BẢO vật. 宝宝 = em bé cưng; 支付宝 = Alipay.",
+  "story": "Bà cất viên ngọc (玉) quý nhất dưới mái nhà (宀), giữ như BẢO vật. Nhưng với bà, bảo vật lớn nhất trong nhà chính là cháu – 宝宝!"
+ },
+ "扫": {
+  "py": "sǎo",
+  "hv": "tảo",
+  "strokes": 6,
+  "radical": {
+   "p": "扌",
+   "name": "thủ",
+   "vi": "tay"
+  },
+  "parts": [
+   {
+    "p": "扌",
+    "name": "bộ thủ",
+    "vi": "tay"
+   },
+   {
+    "p": "彐",
+    "name": "bộ kệ",
+    "vi": "bàn tay / đầu chổi"
+   }
+  ],
+  "type": "Giản thể quy ước",
+  "origin": "Giản thể của 掃 (tay 扌 cầm chổi 帚); giản thể chỉ giữ phần 彐 của chổi.",
+  "phonetic": "",
+  "meo": "TAY (扌) cầm CHỔI (彐) QUÉT. 扫地 = quét nhà; 扫码 = quét mã QR.",
+  "story": "Ngày xưa tay (扌) cầm chổi (彐) quét sân. Ngày nay tay cầm điện thoại quét mã QR – vẫn là 扫, chỉ khác là quét bằng camera!"
+ },
+ "路": {
+  "py": "lù",
+  "hv": "lộ",
+  "strokes": 13,
+  "radical": {
+   "p": "足",
+   "name": "túc",
+   "vi": "chân"
+  },
+  "parts": [
+   {
+    "p": "𧾷",
+    "name": "bộ túc",
+    "vi": "bàn chân"
+   },
+   {
+    "p": "各",
+    "name": "chữ các",
+    "vi": "mỗi, các"
+   }
+  ],
+  "type": "Hình thanh",
+  "origin": "Gồm 足 (chân) chỉ nghĩa và 各 (gè) chỉ âm; nghĩa là con đường.",
+  "phonetic": "各 (gè) gợi âm lù",
+  "meo": "Nơi BÀN CHÂN (𧾷) của MỖI người (各) đi qua – CON ĐƯỜNG. 马路 = đường cái.",
+  "story": "Lúc đầu chỉ là bãi cỏ. Nhưng mỗi người (各) đi qua để lại một dấu chân (𧾷), lâu dần thành con ĐƯỜNG – 路."
+ },
+ "地": {
+  "py": "dì",
+  "hv": "địa",
+  "strokes": 6,
+  "radical": {
+   "p": "土",
+   "name": "thổ",
+   "vi": "đất"
+  },
+  "parts": [
+   {
+    "p": "土",
+    "name": "bộ thổ",
+    "vi": "đất"
+   },
+   {
+    "p": "也",
+    "name": "chữ dã",
+    "vi": "cũng"
+   }
+  ],
+  "type": "Hình thanh",
+  "origin": "Gồm 土 (đất) chỉ nghĩa và 也 chỉ âm; nghĩa là mặt đất.",
+  "phonetic": "也 (yě) gợi âm dì",
+  "meo": "ĐẤT (土) ở đâu CŨNG (也) có – ĐỊA. 地铁 = tàu điện ngầm; 地方 = nơi chốn.",
+  "story": "Đi khắp nơi, ở đâu cũng (也) thấy đất (土) dưới chân. Đất là nền của muôn vật – ĐỊA. Tàu chạy dưới lòng đất là 地铁."
+ },
+ "铁": {
+  "py": "tiě",
+  "hv": "thiết",
+  "strokes": 10,
+  "radical": {
+   "p": "钅",
+   "name": "kim",
+   "vi": "kim loại"
+  },
+  "parts": [
+   {
+    "p": "钅",
+    "name": "bộ kim",
+    "vi": "kim loại"
+   },
+   {
+    "p": "失",
+    "name": "chữ thất",
+    "vi": "mất"
+   }
+  ],
+  "type": "Hình thanh",
+  "origin": "Phồn thể 鐵 (金 + 戴 chỉ âm); giản thể thay phần phải bằng 失 (shī) gợi âm.",
+  "phonetic": "失 (shī) gợi âm tiě",
+  "meo": "KIM LOẠI (钅) dễ bị MẤT (失) vì gỉ sét – SẮT. 地铁 = tàu điện ngầm; 高铁 = tàu cao tốc.",
+  "story": "Thanh kim loại (钅) để ngoài mưa lâu ngày bị gỉ, mất (失) dần đi – đó là SẮT. Nhưng tàu điện ngầm 地铁 làm bằng sắt thép tốt, chẳng mất đi đâu được!"
+ },
+ "站": {
+  "py": "zhàn",
+  "hv": "trạm",
+  "strokes": 10,
+  "radical": {
+   "p": "立",
+   "name": "lập",
+   "vi": "đứng"
+  },
+  "parts": [
+   {
+    "p": "立",
+    "name": "bộ lập",
+    "vi": "đứng"
+   },
+   {
+    "p": "占",
+    "name": "chữ chiếm",
+    "vi": "chiếm giữ"
+   }
+  ],
+  "type": "Hình thanh",
+  "origin": "Gồm 立 (đứng) chỉ nghĩa và 占 (zhàn) chỉ âm; nghĩa là đứng, sau thêm nghĩa trạm dừng.",
+  "phonetic": "占 (zhàn) gợi âm zhàn",
+  "meo": "ĐỨNG (立) CHIẾM (占) chỗ chờ xe – TRẠM. 站 = đứng; 地铁站 = ga tàu điện ngầm.",
+  "story": "Giờ cao điểm, ai cũng đứng (立) chen chiếm (占) chỗ ở sân ga. Đứng chiếm chỗ chờ tàu – đó là TRẠM, 车站."
+ },
+ "直": {
+  "py": "zhí",
+  "hv": "trực",
+  "strokes": 8,
+  "radical": {
+   "p": "目",
+   "name": "mục",
+   "vi": "con mắt"
+  },
+  "parts": [
+   {
+    "p": "十",
+    "name": "bộ thập",
+    "vi": "số mười"
+   },
+   {
+    "p": "目",
+    "name": "bộ mục",
+    "vi": "con mắt"
+   },
+   {
+    "p": "一",
+    "name": "nét gãy đáy (𠃊)",
+    "vi": "đường thẳng"
+   }
+  ],
+  "type": "Hội ý",
+  "origin": "Giáp cốt văn là con mắt (目) với một nét thẳng phía trên: nhìn thẳng; nghĩa là thẳng.",
+  "phonetic": "",
+  "meo": "MƯỜI (十) con MẮT (目) cùng nhìn THẲNG một hướng. 一直走 = cứ đi thẳng.",
+  "story": "Thầy giáo dặn cả lớp: mười (十) đôi mắt (目) nhìn thẳng lên bảng! Đứng trên một đường kẻ thẳng tắp – TRỰC. Hỏi đường thì nghe: 一直走 – cứ đi thẳng."
+ },
+ "往": {
+  "py": "wǎng",
+  "hv": "vãng",
+  "strokes": 8,
+  "radical": {
+   "p": "彳",
+   "name": "xích",
+   "vi": "bước đi"
+  },
+  "parts": [
+   {
+    "p": "彳",
+    "name": "bộ xích",
+    "vi": "bước đi"
+   },
+   {
+    "p": "主",
+    "name": "chữ chủ",
+    "vi": "chủ nhân"
+   }
+  ],
+  "type": "Hình thanh",
+  "origin": "Gồm 彳 (đi) chỉ nghĩa; phần bên phải trông như 主 vốn là 㞷 (wǎng) chỉ âm. Nghĩa là đi đến, hướng về.",
+  "phonetic": "㞷 (wǎng) gợi âm wǎng, nay viết giống 主",
+  "meo": "BƯỚC (彳) đi theo hướng ông CHỦ (主) chỉ – đi VỀ PHÍA. 往前走 = đi về phía trước.",
+  "story": "Người hầu nghe chủ (主) chỉ tay: hướng kia! Thế là cậu bước (彳) đi về phía đó. 往左拐 – rẽ về bên trái, 往前走 – đi về phía trước."
+ },
+ "拐": {
+  "py": "guǎi",
+  "hv": "quải",
+  "strokes": 8,
+  "radical": {
+   "p": "扌",
+   "name": "thủ",
+   "vi": "tay"
+  },
+  "parts": [
+   {
+    "p": "扌",
+    "name": "bộ thủ",
+    "vi": "tay"
+   },
+   {
+    "p": "另",
+    "name": "chữ lánh",
+    "vi": "khác"
+   }
+  ],
+  "type": "Hình thanh",
+  "origin": "",
+  "phonetic": "",
+  "meo": "TAY (扌) chỉ sang hướng KHÁC (另) – RẼ. 往右拐 = rẽ phải.",
+  "story": "Đến ngã tư, anh xe ôm giơ tay (扌) chỉ sang đường khác (另): rẽ đây! Rẽ sang hướng khác chính là 拐. Ngoài ra 拐 còn là cây gậy chống – cũng cong như khúc rẽ."
+ },
+ "左": {
+  "py": "zuǒ",
+  "hv": "tả",
+  "strokes": 5,
+  "radical": {
+   "p": "工",
+   "name": "công",
+   "vi": "người thợ"
+  },
+  "parts": [
+   {
+    "p": "𠂇",
+    "name": "tay (biến thể của 又)",
+    "vi": "bàn tay"
+   },
+   {
+    "p": "工",
+    "name": "bộ công",
+    "vi": "thước thợ"
+   }
+  ],
+  "type": "Hội ý",
+  "origin": "Giáp cốt văn vẽ bàn tay trái (𠂇); sau thêm 工 (dụng cụ): tay trái cầm thước phụ giúp. Nghĩa gốc là giúp, sau là bên trái.",
+  "phonetic": "",
+  "meo": "TAY trái cầm THƯỚC thợ (工) – bên TRÁI. 左 = trái; 左边 = bên trái. (右 có 口 là bên phải.)",
+  "story": "Người thợ tay phải cầm búa, tay trái cầm thước (工) giữ cho thẳng. Thấy 工 là nhớ: tay trái làm công – TẢ."
+ },
+ "右": {
+  "py": "yòu",
+  "hv": "hữu",
+  "strokes": 5,
+  "radical": {
+   "p": "口",
+   "name": "khẩu",
+   "vi": "cái miệng"
+  },
+  "parts": [
+   {
+    "p": "𠂇",
+    "name": "tay (biến thể của 又)",
+    "vi": "bàn tay"
+   },
+   {
+    "p": "口",
+    "name": "bộ khẩu",
+    "vi": "cái miệng"
+   }
+  ],
+  "type": "Hội ý",
+  "origin": "Giáp cốt văn vẽ bàn tay phải (又); sau thêm 口. Nghĩa gốc là giúp đỡ (佑), sau là bên phải.",
+  "phonetic": "",
+  "meo": "TAY phải đưa cơm vào MIỆNG (口) – bên PHẢI. 右边 = bên phải.",
+  "story": "Bạn cầm đũa bằng tay nào để đưa cơm vào miệng (口)? Tay phải! Nhớ: tay + miệng = HỮU, bên phải. Còn tay + thước (工) = bên trái."
+ },
+ "绿": {
+  "py": "lǜ",
+  "hv": "lục",
+  "strokes": 11,
+  "radical": {
+   "p": "纟",
+   "name": "mịch",
+   "vi": "sợi tơ"
+  },
+  "parts": [
+   {
+    "p": "纟",
+    "name": "bộ mịch",
+    "vi": "sợi tơ"
+   },
+   {
+    "p": "录",
+    "name": "chữ lục",
+    "vi": "ghi chép"
+   }
+  ],
+  "type": "Hình thanh",
+  "origin": "Phồn thể 綠: 糸 (tơ lụa) chỉ nghĩa, 彔 (lù) chỉ âm; nghĩa là màu xanh lục của vải nhuộm.",
+  "phonetic": "录 (lù) gợi âm lǜ",
+  "meo": "Sợi TƠ (纟) nhuộm màu XANH LÁ cây, được GHI lại (录). 绿灯 = đèn xanh; 绿茶 = trà xanh.",
+  "story": "Thợ nhuộm ngâm sợi tơ (纟) vào nước lá cây, cẩn thận ghi chép (录) công thức. Sợi tơ hóa thành màu XANH LỤC tươi mát như trà xanh 绿茶."
+ },
+ "灯": {
+  "py": "dēng",
+  "hv": "đăng",
+  "strokes": 6,
+  "radical": {
+   "p": "火",
+   "name": "hỏa",
+   "vi": "lửa"
+  },
+  "parts": [
+   {
+    "p": "火",
+    "name": "bộ hỏa",
+    "vi": "lửa"
+   },
+   {
+    "p": "丁",
+    "name": "chữ đinh",
+    "vi": "cái đinh"
+   }
+  ],
+  "type": "Hình thanh",
+  "origin": "Phồn thể 燈 (火 + 登 chỉ âm); giản thể thay 登 bằng 丁 (dīng) gợi âm.",
+  "phonetic": "丁 (dīng) gợi âm dēng",
+  "meo": "Ngọn LỬA (火) treo trên cây ĐINH (丁) – cái ĐÈN. 红绿灯 = đèn giao thông.",
+  "story": "Ngày xưa người ta đóng một cây đinh (丁) lên tường để treo đèn dầu có ngọn lửa (火). Lửa + đinh = ĐÈN. Nay thì có đèn xanh đèn đỏ 红绿灯."
+ },
+ "离": {
+  "py": "lí",
+  "hv": "ly",
+  "strokes": 10,
+  "radical": {
+   "p": "禸",
+   "name": "nhựu",
+   "vi": "vết chân thú"
+  },
+  "parts": [
+   {
+    "p": "亠",
+    "name": "bộ đầu",
+    "vi": "nắp"
+   },
+   {
+    "p": "㐫",
+    "name": "chữ hung (凶 có 乂)",
+    "vi": "hung dữ"
+   },
+   {
+    "p": "禸",
+    "name": "bộ nhựu",
+    "vi": "vết chân thú"
+   }
+  ],
+  "type": "Giản thể quy ước",
+  "origin": "Dùng làm giản thể cho 離 (rời xa); 离 vốn là một chữ cổ riêng, bộ 隹 bị bỏ đi khi giản hoá.",
+  "phonetic": "",
+  "meo": "Thấy dấu CHÂN THÚ (禸) HUNG DỮ (凶) là phải tránh LY xa. 离 = cách; 离这儿远吗？= cách đây có xa không?",
+  "story": "Trên đường rừng có dấu chân (禸) của một con thú hung dữ (凶). Ai cũng sợ, chạy RỜI xa ngay. Nhớ: 离 = cách xa, rời khỏi."
+ },
+ "远": {
+  "py": "yuǎn",
+  "hv": "viễn",
+  "strokes": 7,
+  "radical": {
+   "p": "辶",
+   "name": "sước",
+   "vi": "bước đi"
+  },
+  "parts": [
+   {
+    "p": "元",
+    "name": "chữ nguyên",
+    "vi": "ban đầu, đồng tiền"
+   },
+   {
+    "p": "辶",
+    "name": "bộ sước",
+    "vi": "bước đi"
+   }
+  ],
+  "type": "Hình thanh",
+  "origin": "Phồn thể 遠 (辵 + 袁 chỉ âm); giản thể thay 袁 bằng 元 (yuán) gợi âm.",
+  "phonetic": "元 (yuán) gợi âm yuǎn",
+  "meo": "ĐI (辶) từ chỗ BAN ĐẦU (元) mãi không tới – XA. 远 = xa; 不远 = không xa.",
+  "story": "Từ điểm xuất phát (元), anh bước đi (辶) mãi, đi mãi mà vẫn chưa tới nơi. Đường XA quá! Bắt xe đi cho rồi – mất thêm vài 元 thôi."
+ },
+ "附": {
+  "py": "fù",
+  "hv": "phụ",
+  "strokes": 7,
+  "radical": {
+   "p": "阝",
+   "name": "phụ",
+   "vi": "gò đất (bên trái)"
+  },
+  "parts": [
+   {
+    "p": "阝",
+    "name": "bộ phụ",
+    "vi": "gò đất"
+   },
+   {
+    "p": "付",
+    "name": "chữ phó",
+    "vi": "giao, trả"
+   }
+  ],
+  "type": "Hình thanh",
+  "origin": "Gồm 阝 (gò đất) chỉ nghĩa và 付 (fù) chỉ âm; nghĩa gốc là gò đất nhỏ, sau là bám vào, ở gần.",
+  "phonetic": "付 (fù) gợi âm fù",
+  "meo": "Gò ĐẤT nhỏ (阝) nằm sát cạnh, được GIAO (付) cho trông – PHỤ cận. 附近 = gần đây, lân cận.",
+  "story": "Bên cạnh ngọn đồi lớn có một gò đất nhỏ (阝) nép sát vào. Người ta giao (付) cho nó canh giữ vùng PHỤ cận. Hỏi gần đây có gì: 附近有什么？"
+ },
+ "旁": {
+  "py": "páng",
+  "hv": "bàng",
+  "strokes": 10,
+  "radical": {
+   "p": "方",
+   "name": "phương",
+   "vi": "phương hướng"
+  },
+  "parts": [
+   {
+    "p": "亠",
+    "name": "bộ đầu",
+    "vi": "nắp"
+   },
+   {
+    "p": "丷",
+    "name": "hai chấm",
+    "vi": "hai chấm"
+   },
+   {
+    "p": "冖",
+    "name": "bộ mịch (mái)",
+    "vi": "khăn trùm"
+   },
+   {
+    "p": "方",
+    "name": "bộ phương",
+    "vi": "phương hướng"
+   }
+  ],
+  "type": "Hình thanh",
+  "origin": "Gồm 方 (fāng) chỉ âm; nghĩa gốc là khắp, rộng, sau là bên cạnh.",
+  "phonetic": "方 (fāng) gợi âm páng",
+  "meo": "Dưới MÁI (亠丷冖) có cả bốn PHƯƠNG (方) bên cạnh – BÀNG. 旁边 = bên cạnh.",
+  "story": "Ngồi dưới chiếc lều (亠丷冖), nhìn ra bốn phương (方) đều thấy hàng xóm ngay BÊN CẠNH. 我家旁边有超市 – cạnh nhà tôi có siêu thị."
+ },
+ "边": {
+  "py": "biān",
+  "hv": "biên",
+  "strokes": 5,
+  "radical": {
+   "p": "辶",
+   "name": "sước",
+   "vi": "bước đi"
+  },
+  "parts": [
+   {
+    "p": "力",
+    "name": "bộ lực",
+    "vi": "sức lực"
+   },
+   {
+    "p": "辶",
+    "name": "bộ sước",
+    "vi": "bước đi"
+   }
+  ],
+  "type": "Giản thể quy ước",
+  "origin": "Giản thể của 邊 (辵 + 臱 chỉ âm); phần 臱 được thay bằng 力 theo quy ước.",
+  "phonetic": "",
+  "meo": "Dùng SỨC (力) BƯỚC ĐI (辶) đến tận BIÊN giới, bên rìa. 旁边 = bên cạnh; 左边 = bên trái.",
+  "story": "Người lính dồn hết sức (力) hành quân (辶) ngày đêm, đến tận vùng BIÊN cương. Đứng ở mép biên giới, bên kia là nước bạn – 那边."
+ },
+ "傅": {
+  "py": "fù",
+  "hv": "phó",
+  "strokes": 12,
+  "radical": {
+   "p": "亻",
+   "name": "nhân đứng",
+   "vi": "người"
+  },
+  "parts": [
+   {
+    "p": "亻",
+    "name": "bộ nhân đứng",
+    "vi": "người"
+   },
+   {
+    "p": "尃",
+    "name": "chữ phu",
+    "vi": "trải rộng"
+   }
+  ],
+  "type": "Hình thanh",
+  "origin": "Gồm 亻 chỉ nghĩa và 尃 (fū) chỉ âm; nghĩa gốc là người phò tá, dạy dỗ (sư phó).",
+  "phonetic": "尃 (fū) gợi âm fù",
+  "meo": "NGƯỜI (亻) TRUYỀN rộng (尃) tay nghề – thầy, bác thợ. 师傅 = bác tài, thầy, người lành nghề.",
+  "story": "Bác tài (亻) lái taxi lâu năm, kinh nghiệm trải rộng (尃) khắp thành phố. Lên xe chỉ cần gọi: 师傅，去火车站！– Bác ơi, ra ga tàu!"
+ },
+ "交": {
+  "py": "jiāo",
+  "hv": "giao",
+  "strokes": 6,
+  "radical": {
+   "p": "亠",
+   "name": "đầu",
+   "vi": "nắp"
+  },
+  "parts": [
+   {
+    "p": "亠",
+    "name": "bộ đầu",
+    "vi": "cái đầu"
+   },
+   {
+    "p": "父",
+    "name": "phần dưới (như 父)",
+    "vi": "hai chân bắt chéo"
+   }
+  ],
+  "type": "Tượng hình",
+  "origin": "Giáp cốt văn là hình người đứng bắt chéo hai chân; nghĩa là giao nhau, đan chéo.",
+  "phonetic": "",
+  "meo": "Người đứng hai CHÂN BẮT CHÉO – GIAO nhau. 交通 = giao thông; 交朋友 = kết bạn.",
+  "story": "Một anh chàng đứng chờ đèn đỏ, chân bắt chéo vào nhau như hình chữ X. Hai chân giao nhau như hai con đường GIAO nhau ở ngã tư – 交通."
+ },
+ "通": {
+  "py": "tōng",
+  "hv": "thông",
+  "strokes": 10,
+  "radical": {
+   "p": "辶",
+   "name": "sước",
+   "vi": "bước đi"
+  },
+  "parts": [
+   {
+    "p": "甬",
+    "name": "chữ dũng",
+    "vi": "đường hẻm có tường"
+   },
+   {
+    "p": "辶",
+    "name": "bộ sước",
+    "vi": "bước đi"
+   }
+  ],
+  "type": "Hình thanh",
+  "origin": "Gồm 辶 (đi) chỉ nghĩa và 甬 (yǒng) chỉ âm; nghĩa là đi suốt qua, thông suốt.",
+  "phonetic": "甬 (yǒng) gợi âm tōng",
+  "meo": "ĐI (辶) qua con HẺM (甬) thông suốt – THÔNG. 交通 = giao thông; 通知 = thông báo.",
+  "story": "Con hẻm (甬) nhỏ quanh co nhưng đi (辶) một mạch là ra đường lớn, không bị tắc. Đường THÔNG hè thoáng – giao thông 交通 lý tưởng!"
+ },
+ "乘": {
+  "py": "chéng",
+  "hv": "thừa",
+  "strokes": 10,
+  "radical": {
+   "p": "丿",
+   "name": "phiệt",
+   "vi": "nét phẩy"
+  },
+  "parts": [
+   {
+    "p": "禾",
+    "name": "phần như 禾",
+    "vi": "cây"
+   },
+   {
+    "p": "北",
+    "name": "phần như 北",
+    "vi": "hai chân người"
+   }
+  ],
+  "type": "Hội ý",
+  "origin": "Giáp cốt văn là hình người (大) đứng trên ngọn cây (木): leo lên, cưỡi lên; nghĩa là đi (xe), cưỡi.",
+  "phonetic": "",
+  "meo": "Người dang hai chân trèo lên CÂY – CƯỠI, ĐI xe. 乘坐 = đi (tàu, xe); 乘客 = hành khách.",
+  "story": "Cậu bé trèo lên ngọn cây (禾), hai chân dạng ra hai bên (北) như cưỡi ngựa. Ngồi trên cao như ngồi trên xe – 乘车, đi xe!"
+ },
+ "火": {
+  "py": "huǒ",
+  "hv": "hỏa",
+  "strokes": 4,
+  "radical": {
+   "p": "火",
+   "name": "hỏa",
+   "vi": "lửa"
+  },
+  "parts": [
+   {
+    "p": "火",
+    "name": "bộ hỏa",
+    "vi": "lửa"
+   }
+  ],
+  "type": "Tượng hình",
+  "origin": "Hình ngọn lửa bốc lên với các tia lửa hai bên.",
+  "phonetic": "",
+  "meo": "Ngọn LỬA bùng lên, hai tia lửa bắn ra hai bên. 火车 = tàu hỏa.",
+  "story": "Nhìn chữ 火 như một đống lửa trại: thân lửa ở giữa, hai đốm lửa văng ra hai bên. Tàu chạy bằng lửa than ngày xưa gọi là 火车 – tàu HỎA."
+ },
+ "票": {
+  "py": "piào",
+  "hv": "phiếu",
+  "strokes": 11,
+  "radical": {
+   "p": "示",
+   "name": "thị",
+   "vi": "bày tỏ, thần linh"
+  },
+  "parts": [
+   {
+    "p": "覀",
+    "name": "bộ á",
+    "vi": "che phủ"
+   },
+   {
+    "p": "示",
+    "name": "bộ thị",
+    "vi": "bày ra, cho xem"
+   }
+  ],
+  "type": "Hội ý",
+  "origin": "",
+  "phonetic": "",
+  "meo": "Tờ giấy được CHE (覀) cẩn thận rồi đưa ra CHO XEM (示) – tấm VÉ. 车票 = vé xe; 门票 = vé vào cửa.",
+  "story": "Lên tàu, bạn lấy tấm vé được cất kỹ trong ví (覀), rồi đưa ra cho nhân viên xem (示). Đưa cho xem = PHIẾU, vé!"
+ },
+ "堵": {
+  "py": "dǔ",
+  "hv": "đổ",
+  "strokes": 11,
+  "radical": {
+   "p": "土",
+   "name": "thổ",
+   "vi": "đất"
+  },
+  "parts": [
+   {
+    "p": "土",
+    "name": "bộ thổ",
+    "vi": "đất"
+   },
+   {
+    "p": "者",
+    "name": "chữ giả",
+    "vi": "người, kẻ"
+   }
+  ],
+  "type": "Hình thanh",
+  "origin": "Gồm 土 (đất) chỉ nghĩa và 者 chỉ âm; nghĩa gốc là bức tường, sau là chặn, tắc.",
+  "phonetic": "者 (zhě) gợi âm dǔ",
+  "meo": "ĐẤT (土) chất đống và đầy NGƯỜI (者) – TẮC đường. 堵车 = kẹt xe.",
+  "story": "Công trình đổ đất (土) giữa đường, lại thêm bao nhiêu người (者) chen chúc. Thế là cả con phố bị chặn đứng – 堵车, kẹt xe!"
+ },
+ "停": {
+  "py": "tíng",
+  "hv": "đình",
+  "strokes": 11,
+  "radical": {
+   "p": "亻",
+   "name": "nhân đứng",
+   "vi": "người"
+  },
+  "parts": [
+   {
+    "p": "亻",
+    "name": "bộ nhân đứng",
+    "vi": "người"
+   },
+   {
+    "p": "亭",
+    "name": "chữ đình",
+    "vi": "cái đình, chòi nghỉ"
+   }
+  ],
+  "type": "Hình thanh",
+  "origin": "Gồm 亻 chỉ nghĩa và 亭 (tíng – đình, chòi nghỉ) chỉ âm, cũng gợi nghĩa: người dừng chân nghỉ ở đình.",
+  "phonetic": "亭 (tíng) gợi âm tíng",
+  "meo": "NGƯỜI (亻) DỪNG lại nghỉ ở cái ĐÌNH (亭). 停 = dừng; 停车 = đỗ xe.",
+  "story": "Lữ khách (亻) đi đường xa, thấy cái đình (亭) bên đường liền dừng chân nghỉ mát. Người + đình = DỪNG. Bác tài cũng 停车 ở đó."
+ },
+ "线": {
+  "py": "xiàn",
+  "hv": "tuyến",
+  "strokes": 8,
+  "radical": {
+   "p": "纟",
+   "name": "mịch",
+   "vi": "sợi tơ"
+  },
+  "parts": [
+   {
+    "p": "纟",
+    "name": "bộ mịch",
+    "vi": "sợi tơ"
+   },
+   {
+    "p": "戋",
+    "name": "chữ tiên",
+    "vi": "nhỏ, mỏng"
+   }
+  ],
+  "type": "Hình thanh",
+  "origin": "Phồn thể 綫 (糸 + 戔 chỉ âm), dạng khác là 線; nghĩa là sợi chỉ, đường.",
+  "phonetic": "戋 (jiān) gợi âm xiàn",
+  "meo": "SỢI TƠ (纟) NHỎ MẢNH (戋) – sợi CHỈ, đường TUYẾN. 地铁二号线 = tuyến tàu điện ngầm số 2.",
+  "story": "Sợi tơ (纟) mảnh mai (戋) kéo dài thành sợi chỉ. Trên bản đồ, mỗi tuyến tàu điện ngầm cũng như một sợi chỉ màu – 一号线, 二号线."
+ },
+ "带": {
+  "py": "dài",
+  "hv": "đới",
+  "strokes": 9,
+  "radical": {
+   "p": "巾",
+   "name": "cân",
+   "vi": "khăn"
+  },
+  "parts": [
+   {
+    "p": "卅",
+    "name": "phần trên (biến thể)",
+    "vi": "vật đeo ở thắt lưng"
+   },
+   {
+    "p": "冖",
+    "name": "bộ mịch",
+    "vi": "khăn trùm"
+   },
+   {
+    "p": "巾",
+    "name": "bộ cân",
+    "vi": "khăn, vải"
+   }
+  ],
+  "type": "Tượng hình",
+  "origin": "Phồn thể 帶: hình chiếc thắt lưng có treo đồ trang sức, bên dưới là vạt vải (巾); nghĩa là dây đai, mang theo.",
+  "phonetic": "",
+  "meo": "Chiếc ĐAI lưng thắt trên tấm VẢI (巾), đeo đồ theo người – MANG theo. 带 = mang; 带我去 = dẫn tôi đi.",
+  "story": "Trên tấm áo vải (巾), ông quan thắt một chiếc đai (冖) có treo mấy món đồ (卅). Đi đâu cũng mang theo bên mình – 带, mang theo."
+ },
+ "前": {
+  "py": "qián",
+  "hv": "tiền",
+  "strokes": 9,
+  "radical": {
+   "p": "刂",
+   "name": "đao",
+   "vi": "con dao"
+  },
+  "parts": [
+   {
+    "p": "丷",
+    "name": "hai chấm",
+    "vi": "hai chấm"
+   },
+   {
+    "p": "一",
+    "name": "nét ngang",
+    "vi": "nét ngang"
+   },
+   {
+    "p": "月",
+    "name": "bộ nguyệt (vốn là 舟)",
+    "vi": "chiếc thuyền"
+   },
+   {
+    "p": "刂",
+    "name": "bộ đao",
+    "vi": "con dao"
+   }
+  ],
+  "type": "Hội ý",
+  "origin": "Chữ gốc 歬 gồm 止 (bàn chân) trên 舟 (thuyền): ngồi thuyền tiến về phía trước; về sau thêm 刂 và biến hình thành 前.",
+  "phonetic": "",
+  "meo": "Đứng trên THUYỀN (月) cầm DAO (刂) rẽ sóng TIẾN lên phía TRƯỚC. 前面 = phía trước; 以前 = trước đây.",
+  "story": "Hai cái sừng (丷) như mũi thuyền vươn lên, thân thuyền (月) lướt trên mặt nước, mái chèo sắc như dao (刂) rẽ sóng. Thuyền cứ thế tiến về phía TRƯỚC – 往前走!"
+ },
+ "台": {
+  "py": "tái",
+  "hv": "đài",
+  "strokes": 5,
+  "radical": {
+   "p": "口",
+   "name": "khẩu",
+   "vi": "cái miệng"
+  },
+  "parts": [
+   {
+    "p": "厶",
+    "name": "bộ khư",
+    "vi": "riêng tư"
+   },
+   {
+    "p": "口",
+    "name": "bộ khẩu",
+    "vi": "cái miệng"
+   }
+  ],
+  "type": "Giản thể quy ước",
+  "origin": "台 vốn là chữ riêng (yí, tái); giản thể dùng 台 thay cho 臺 (đài cao), 檯 (cái bàn) và 颱 (bão).",
+  "phonetic": "",
+  "meo": "Cái MIỆNG (口) đứng trên BỤC riêng (厶) mà phát biểu – ĐÀI. 前台 = quầy lễ tân; 台湾 = Đài Loan.",
+  "story": "Một người bước lên bục (厶) cao, mở miệng (口) nói to cho cả hội trường nghe. Cái bục ấy là ĐÀI. Ở khách sạn, quầy phía trước là 前台 – lễ tân."
+ },
+ "订": {
+  "py": "dìng",
+  "hv": "đính",
+  "strokes": 4,
+  "radical": {
+   "p": "讠",
+   "name": "ngôn",
+   "vi": "lời nói"
+  },
+  "parts": [
+   {
+    "p": "讠",
+    "name": "bộ ngôn",
+    "vi": "lời nói"
+   },
+   {
+    "p": "丁",
+    "name": "chữ đinh",
+    "vi": "cái đinh"
+   }
+  ],
+  "type": "Hình thanh",
+  "origin": "Phồn thể 訂: 言 chỉ nghĩa, 丁 (dīng) chỉ âm; nghĩa là bàn bạc định ra, đặt trước.",
+  "phonetic": "丁 (dīng) gợi âm dìng",
+  "meo": "LỜI NÓI (讠) đóng chắc như ĐINH (丁) – ĐẶT trước, đã định. 订房间 = đặt phòng.",
+  "story": "Gọi điện đến khách sạn, bạn nói (讠): Tôi đặt một phòng! Lời hứa được đóng chặt như cây đinh (丁), không thay đổi nữa – 订好了, đặt xong rồi."
+ },
+ "标": {
+  "py": "biāo",
+  "hv": "tiêu",
+  "strokes": 9,
+  "radical": {
+   "p": "木",
+   "name": "mộc",
+   "vi": "cây"
+  },
+  "parts": [
+   {
+    "p": "木",
+    "name": "bộ mộc",
+    "vi": "cây gỗ"
+   },
+   {
+    "p": "示",
+    "name": "bộ thị",
+    "vi": "bày ra, chỉ cho thấy"
+   }
+  ],
+  "type": "Hình thanh",
+  "origin": "Phồn thể 標 (木 + 票 chỉ âm), nghĩa gốc là ngọn cây; giản thể thay 票 bằng 示.",
+  "phonetic": "票 (piào) gợi âm biāo, giản thể còn 示",
+  "meo": "Tấm GỖ (木) dựng lên để CHỈ cho thấy (示) – cột TIÊU, biển báo. 标准 = tiêu chuẩn; 标准间 = phòng tiêu chuẩn.",
+  "story": "Bên đường có cắm một cột gỗ (木), trên đó ghi rõ chỉ dẫn (示) cho người đi đường. Đó là cột mốc, biển TIÊU – làm chuẩn cho mọi người: 标准."
+ },
+ "床": {
+  "py": "chuáng",
+  "hv": "sàng",
+  "strokes": 7,
+  "radical": {
+   "p": "广",
+   "name": "nghiễm",
+   "vi": "mái nhà"
+  },
+  "parts": [
+   {
+    "p": "广",
+    "name": "bộ nghiễm",
+    "vi": "mái nhà"
+   },
+   {
+    "p": "木",
+    "name": "bộ mộc",
+    "vi": "gỗ"
+   }
+  ],
+  "type": "Hội ý",
+  "origin": "Là dạng tục của 牀 (爿 – tấm giường, + 木); giản thể dùng 床: đồ gỗ (木) đặt dưới mái nhà (广), tức cái giường.",
+  "phonetic": "",
+  "meo": "Đồ GỖ (木) dưới MÁI NHÀ (广) để ngủ – cái GIƯỜNG. 起床 = thức dậy; 大床房 = phòng giường đôi.",
+  "story": "Dưới mái nhà (广), bác thợ mộc đóng một tấm gỗ (木) thật chắc. Tối đến cả nhà nằm lên ngủ ngon lành – đó là cái GIƯỜNG."
+ },
+ "护": {
+  "py": "hù",
+  "hv": "hộ",
+  "strokes": 7,
+  "radical": {
+   "p": "扌",
+   "name": "thủ",
+   "vi": "tay"
+  },
+  "parts": [
+   {
+    "p": "扌",
+    "name": "bộ thủ",
+    "vi": "tay"
+   },
+   {
+    "p": "户",
+    "name": "bộ hộ",
+    "vi": "cánh cửa"
+   }
+  ],
+  "type": "Hình thanh",
+  "origin": "Phồn thể 護 (言 + 蒦 chỉ âm); giản thể đổi thành 扌 + 户 (hù) gợi âm.",
+  "phonetic": "户 (hù) gợi âm hù",
+  "meo": "Dùng TAY (扌) giữ chặt CÁNH CỬA (户) – bảo HỘ. 护照 = hộ chiếu; 护士 = y tá.",
+  "story": "Đêm bão, người cha dùng tay (扌) giữ chặt cánh cửa (户) để che chở cả nhà. Bảo vệ, che chở – đó là HỘ. Ra nước ngoài thì cần 护照 – hộ chiếu."
+ },
+ "早": {
+  "py": "zǎo",
+  "hv": "tảo",
+  "strokes": 6,
+  "radical": {
+   "p": "日",
+   "name": "nhật",
+   "vi": "mặt trời"
+  },
+  "parts": [
+   {
+    "p": "日",
+    "name": "bộ nhật",
+    "vi": "mặt trời"
+   },
+   {
+    "p": "十",
+    "name": "bộ thập",
+    "vi": "số mười"
+   }
+  ],
+  "type": "Hội ý",
+  "origin": "Mặt trời (日) mới nhô lên; nghĩa là sáng sớm.",
+  "phonetic": "",
+  "meo": "MẶT TRỜI (日) vừa nhô lên khỏi ngọn cây (十) – buổi SỚM. 早上好 = chào buổi sáng; 早餐 = bữa sáng.",
+  "story": "Sáng tinh mơ, mặt trời (日) đỏ ối vừa ló lên trên đầu cây cọc (十) ở rào làng. Gà gáy, mọi người chào nhau: 早！– Sớm thế!"
+ },
+ "餐": {
+  "py": "cān",
+  "hv": "xan",
+  "strokes": 16,
+  "radical": {
+   "p": "食",
+   "name": "thực",
+   "vi": "ăn"
+  },
+  "parts": [
+   {
+    "p": "歺",
+    "name": "bộ ngạt (biến thể)",
+    "vi": "xương tàn"
+   },
+   {
+    "p": "又",
+    "name": "bộ hựu",
+    "vi": "bàn tay"
+   },
+   {
+    "p": "食",
+    "name": "bộ thực",
+    "vi": "thức ăn"
+   }
+  ],
+  "type": "Hình thanh",
+  "origin": "Gồm 食 (ăn) chỉ nghĩa và 𣦼 (cán) chỉ âm; nghĩa là ăn, bữa ăn.",
+  "phonetic": "𣦼 (cán) gợi âm cān",
+  "meo": "TAY (又) gắp miếng xương thịt (歺) ăn cùng ĐỒ ĂN (食) – BỮA ĂN. 早餐 = bữa sáng; 餐厅 = nhà hàng.",
+  "story": "Bữa tiệc thịnh soạn: tay (又) cầm khúc xương sườn (歺), trước mặt là cả mâm thức ăn (食). Một BỮA ĂN no nê – 早餐, 午餐, 晚餐!"
+ },
+ "含": {
+  "py": "hán",
+  "hv": "hàm",
+  "strokes": 7,
+  "radical": {
+   "p": "口",
+   "name": "khẩu",
+   "vi": "cái miệng"
+  },
+  "parts": [
+   {
+    "p": "今",
+    "name": "chữ kim",
+    "vi": "bây giờ"
+   },
+   {
+    "p": "口",
+    "name": "bộ khẩu",
+    "vi": "cái miệng"
+   }
+  ],
+  "type": "Hình thanh",
+  "origin": "Gồm 口 (miệng) chỉ nghĩa và 今 (jīn) chỉ âm; nghĩa là ngậm trong miệng, bao hàm.",
+  "phonetic": "今 (jīn) gợi âm hán",
+  "meo": "BÂY GIỜ (今) đang ngậm trong MIỆNG (口) – NGẬM, bao HÀM. 含早餐 = bao gồm bữa sáng.",
+  "story": "Bây giờ (今) em bé đang ngậm (口) viên kẹo, chưa chịu nuốt. Ngậm trong miệng = HÀM chứa bên trong. Giá phòng 含早餐 – đã bao gồm bữa sáng."
+ },
+ "卡": {
+  "py": "kǎ",
+  "hv": "ca",
+  "strokes": 5,
+  "radical": {
+   "p": "卜",
+   "name": "bốc",
+   "vi": "bói"
+  },
+  "parts": [
+   {
+    "p": "上",
+    "name": "chữ thượng",
+    "vi": "trên"
+   },
+   {
+    "p": "下",
+    "name": "chữ hạ",
+    "vi": "dưới"
+   }
+  ],
+  "type": "Hội ý",
+  "origin": "Chữ hội ý đời sau: 上 + 下 – không lên không xuống được, tức bị kẹt (qiǎ). Âm kǎ dùng để phiên âm từ ngoại lai card.",
+  "phonetic": "",
+  "meo": "Không LÊN (上) không XUỐNG (下) được – bị KẸT; cũng dùng phiên âm card: tấm THẺ. 银行卡 = thẻ ngân hàng; 房卡 = thẻ phòng.",
+  "story": "Tấm thẻ (卡) bị kẹt trong khe máy ATM: kéo lên (上) không được, đẩy xuống (下) cũng không xong! Thẻ kẹt giữa chừng – nhớ ngay chữ 卡."
+ },
+ "退": {
+  "py": "tuì",
+  "hv": "thoái",
+  "strokes": 9,
+  "radical": {
+   "p": "辶",
+   "name": "sước",
+   "vi": "bước đi"
+  },
+  "parts": [
+   {
+    "p": "艮",
+    "name": "chữ cấn",
+    "vi": "dừng, cứng đầu"
+   },
+   {
+    "p": "辶",
+    "name": "bộ sước",
+    "vi": "bước đi"
+   }
+  ],
+  "type": "Hội ý",
+  "origin": "Gồm 辶 (đi) và phần 艮 vốn do 日 + 夊 (bước chân đi chậm) biến thể mà thành; nghĩa là lùi lại.",
+  "phonetic": "",
+  "meo": "Gặp chỗ CỨNG ĐẦU (艮) thì BƯỚC (辶) lùi – THOÁI lui. 退房 = trả phòng; 退钱 = hoàn tiền.",
+  "story": "Anh khách gặp ông chủ khách sạn cứng đầu (艮), cãi mãi không được, đành bước (辶) lùi ra. Thôi thì 退房 – trả phòng, đi chỗ khác!"
+ },
+ "调": {
+  "py": "tiáo",
+  "hv": "điều",
+  "strokes": 10,
+  "radical": {
+   "p": "讠",
+   "name": "ngôn",
+   "vi": "lời nói"
+  },
+  "parts": [
+   {
+    "p": "讠",
+    "name": "bộ ngôn",
+    "vi": "lời nói"
+   },
+   {
+    "p": "周",
+    "name": "chữ chu",
+    "vi": "chu đáo, vòng quanh"
+   }
+  ],
+  "type": "Hình thanh",
+  "origin": "Phồn thể 調: 言 chỉ nghĩa, 周 (zhōu) chỉ âm; nghĩa gốc là hòa hợp, điều hòa. Đọc tiáo (điều chỉnh) và diào (giọng, điều động).",
+  "phonetic": "周 (zhōu) gợi âm tiáo/diào",
+  "meo": "LỜI NÓI (讠) CHU ĐÁO (周) để ĐIỀU hòa mọi người. 空调 = máy điều hòa; 调 (diào) = giọng điệu.",
+  "story": "Hai người cãi nhau, ông trưởng thôn nói (讠) chu đáo (周) với từng bên, ĐIỀU hòa cho êm. Còn trong phòng nóng thì cần 空调 – máy điều hòa!"
+ },
+ "坏": {
+  "py": "huài",
+  "hv": "hoại",
+  "strokes": 7,
+  "radical": {
+   "p": "土",
+   "name": "thổ",
+   "vi": "đất"
+  },
+  "parts": [
+   {
+    "p": "土",
+    "name": "bộ thổ",
+    "vi": "đất"
+   },
+   {
+    "p": "不",
+    "name": "chữ bất",
+    "vi": "không"
+   }
+  ],
+  "type": "Giản thể quy ước",
+  "origin": "Giản thể của 壞 (土 + 褱 chỉ âm, nghĩa là tường đổ); giản thể thay phần phải bằng 不.",
+  "phonetic": "",
+  "meo": "ĐẤT (土) KHÔNG (不) còn vững – sụp đổ, HỎNG. 坏 = hỏng, xấu; 空调坏了 = điều hòa hỏng rồi.",
+  "story": "Bức tường đất (土) lâu năm không (不) ai sửa, mưa xuống là sụp. Thứ gì không được chăm sóc rồi cũng HỎNG – 坏了!"
+ },
+ "巾": {
+  "py": "jīn",
+  "hv": "cân",
+  "strokes": 3,
+  "radical": {
+   "p": "巾",
+   "name": "cân",
+   "vi": "khăn"
+  },
+  "parts": [
+   {
+    "p": "巾",
+    "name": "bộ cân",
+    "vi": "cái khăn"
+   }
+  ],
+  "type": "Tượng hình",
+  "origin": "Hình một tấm khăn vải treo rủ xuống trên cây móc.",
+  "phonetic": "",
+  "meo": "Tấm KHĂN treo trên móc, rủ xuống hai bên. 毛巾 = khăn mặt; 纸巾 = khăn giấy.",
+  "story": "Nhìn 巾 như chiếc khăn tắm vắt trên móc: nét sổ là cái móc, khung 冂 là tấm khăn buông xuống. Khách sạn nào cũng có 毛巾 sạch sẽ."
+ },
+ "密": {
+  "py": "mì",
+  "hv": "mật",
+  "strokes": 11,
+  "radical": {
+   "p": "宀",
+   "name": "miên",
+   "vi": "mái nhà"
+  },
+  "parts": [
+   {
+    "p": "宀",
+    "name": "bộ miên",
+    "vi": "mái nhà"
+   },
+   {
+    "p": "必",
+    "name": "chữ tất",
+    "vi": "nhất định"
+   },
+   {
+    "p": "山",
+    "name": "bộ sơn",
+    "vi": "núi"
+   }
+  ],
+  "type": "Hình thanh",
+  "origin": "Gồm 山 (núi) chỉ nghĩa và 宓 (mì) chỉ âm; nghĩa gốc là núi sâu kín, sau là kín đáo, dày đặc.",
+  "phonetic": "宓 (mì) gợi âm mì",
+  "meo": "Ngôi NHÀ (宀) NHẤT ĐỊNH (必) giấu trong NÚI (山) – bí MẬT. 密码 = mật khẩu.",
+  "story": "Kho báu nhất định (必) phải cất trong căn nhà (宀) giấu sâu trong núi (山), không ai biết. Muốn vào phải biết mật khẩu – 密码!"
+ },
+ "喂": {
+  "py": "wèi",
+  "hv": "uy",
+  "strokes": 12,
+  "radical": {
+   "p": "口",
+   "name": "khẩu",
+   "vi": "cái miệng"
+  },
+  "parts": [
+   {
+    "p": "口",
+    "name": "bộ khẩu",
+    "vi": "cái miệng"
+   },
+   {
+    "p": "畏",
+    "name": "chữ úy",
+    "vi": "sợ"
+   }
+  ],
+  "type": "Hình thanh",
+  "origin": "Gồm 口 chỉ nghĩa và 畏 (wèi) chỉ âm; là thán từ gọi (alô, này), cũng có nghĩa cho ăn.",
+  "phonetic": "畏 (wèi) gợi âm wèi",
+  "meo": "MIỆNG (口) gọi to vì SỢ (畏) không ai nghe – A LÔ! 喂，你好！= Alô, xin chào! (khi nghe điện thoại đọc wéi).",
+  "story": "Điện thoại rè rè, anh sợ (畏) đầu bên kia không nghe thấy nên mở miệng (口) hét: 喂？喂？Alô, alô! Đó là cách người Trung Quốc bắt máy."
+ },
+ "方": {
+  "py": "fāng",
+  "hv": "phương",
+  "strokes": 4,
+  "radical": {
+   "p": "方",
+   "name": "phương",
+   "vi": "phương hướng, vuông"
+  },
+  "parts": [
+   {
+    "p": "亠",
+    "name": "bộ đầu",
+    "vi": "cái đầu"
+   },
+   {
+    "p": "𠃌",
+    "name": "nét gập móc",
+    "vi": "cán"
+   },
+   {
+    "p": "丿",
+    "name": "nét phẩy",
+    "vi": "nét phẩy"
+   }
+  ],
+  "type": "Tượng hình",
+  "origin": "",
+  "phonetic": "",
+  "meo": "Người đội nón (亠) chỉ tay về một hướng – PHƯƠNG hướng; cũng là vuông. 地方 = nơi chốn; 方便 = tiện lợi.",
+  "story": "Người dẫn đường đội nón (亠), dang tay chân (𠃌丿) chỉ về bốn PHƯƠNG: đông, tây, nam, bắc. Đi đâu cũng tìm được 地方 cần đến."
+ },
+ "错": {
+  "py": "cuò",
+  "hv": "thác",
+  "strokes": 13,
+  "radical": {
+   "p": "钅",
+   "name": "kim",
+   "vi": "kim loại"
+  },
+  "parts": [
+   {
+    "p": "钅",
+    "name": "bộ kim",
+    "vi": "kim loại"
+   },
+   {
+    "p": "昔",
+    "name": "chữ tích",
+    "vi": "ngày xưa"
+   }
+  ],
+  "type": "Hình thanh",
+  "origin": "Phồn thể 錯: 金 chỉ nghĩa, 昔 (xī) chỉ âm; nghĩa gốc là khảm vàng (đan xen), sau là sai.",
+  "phonetic": "昔 (xī) gợi âm cuò",
+  "meo": "Đồ KIM LOẠI (钅) từ NGÀY XƯA (昔) đã gỉ, dùng là SAI. 错 = sai; 不错 = không tệ, khá tốt.",
+  "story": "Ông dùng chiếc chìa khóa sắt (钅) từ ngày xưa (昔) để mở cửa mới – sai rồi, không mở được! Nhưng không sao, nhà mới cũng 不错 – khá tốt."
+ },
+ "清": {
+  "py": "qīng",
+  "hv": "thanh",
+  "strokes": 11,
+  "radical": {
+   "p": "氵",
+   "name": "thủy",
+   "vi": "nước"
+  },
+  "parts": [
+   {
+    "p": "氵",
+    "name": "bộ thủy",
+    "vi": "nước"
+   },
+   {
+    "p": "青",
+    "name": "chữ thanh",
+    "vi": "xanh"
+   }
+  ],
+  "type": "Hình thanh",
+  "origin": "Gồm 氵 (nước) chỉ nghĩa và 青 (qīng) chỉ âm, cũng gợi nghĩa: nước trong xanh.",
+  "phonetic": "青 (qīng) gợi âm qīng",
+  "meo": "NƯỚC (氵) XANH (青) trong vắt – THANH khiết, rõ ràng. 清楚 = rõ ràng.",
+  "story": "Dòng suối (氵) xanh ngắt (青), trong đến mức nhìn rõ từng viên sỏi dưới đáy. Nước trong thì thấy rõ – 清楚!"
+ },
+ "楚": {
+  "py": "chǔ",
+  "hv": "sở",
+  "strokes": 13,
+  "radical": {
+   "p": "木",
+   "name": "mộc",
+   "vi": "cây"
+  },
+  "parts": [
+   {
+    "p": "林",
+    "name": "chữ lâm",
+    "vi": "rừng"
+   },
+   {
+    "p": "疋",
+    "name": "bộ sơ",
+    "vi": "bàn chân"
+   }
+  ],
+  "type": "Hình thanh",
+  "origin": "Gồm 林 (rừng) chỉ nghĩa và 疋 chỉ âm; nghĩa gốc là cây kinh (một loại cây bụi), cũng là tên nước Sở.",
+  "phonetic": "疋 (shū) gợi âm chǔ",
+  "meo": "BƯỚC CHÂN (疋) ra khỏi RỪNG (林) thì nhìn mọi thứ RÕ RÀNG. 清楚 = rõ ràng.",
+  "story": "Đi lạc trong rừng (林) tối mịt, chẳng thấy gì. Bước chân (疋) ra khỏi bìa rừng, ánh sáng ùa vào, mọi thứ hiện rõ mồn một – 清楚!"
+ },
+ "遍": {
+  "py": "biàn",
+  "hv": "biến",
+  "strokes": 12,
+  "radical": {
+   "p": "辶",
+   "name": "sước",
+   "vi": "bước đi"
+  },
+  "parts": [
+   {
+    "p": "扁",
+    "name": "chữ biển",
+    "vi": "dẹt, tấm biển"
+   },
+   {
+    "p": "辶",
+    "name": "bộ sước",
+    "vi": "bước đi"
+   }
+  ],
+  "type": "Hình thanh",
+  "origin": "Gồm 辶 (đi) chỉ nghĩa và 扁 (biǎn) chỉ âm; nghĩa là đi khắp, lượt.",
+  "phonetic": "扁 (biǎn) gợi âm biàn",
+  "meo": "ĐI (辶) khắp nơi đọc từng TẤM BIỂN (扁) – khắp, một LƯỢT. 再说一遍 = nói lại một lần nữa.",
+  "story": "Du khách đi (辶) khắp phố, đọc hết tấm biển (扁) này đến tấm biển khác, từ đầu đến cuối một LƯỢT. Không hiểu thì nhờ: 请再说一遍!"
+ },
+ "加": {
+  "py": "jiā",
+  "hv": "gia",
+  "strokes": 5,
+  "radical": {
+   "p": "力",
+   "name": "lực",
+   "vi": "sức mạnh"
+  },
+  "parts": [
+   {
+    "p": "力",
+    "name": "bộ lực",
+    "vi": "sức lực"
+   },
+   {
+    "p": "口",
+    "name": "bộ khẩu",
+    "vi": "cái miệng"
+   }
+  ],
+  "type": "Hội ý",
+  "origin": "Gồm 力 (sức) và 口 (miệng): dùng lời nói tăng thêm sức, nghĩa là thêm vào.",
+  "phonetic": "",
+  "meo": "Có SỨC (力) lại thêm MIỆNG (口) cổ vũ – THÊM. 加油！= Cố lên!; 加 = cộng thêm.",
+  "story": "Vận động viên đang dùng hết sức (力), khán giả mở miệng (口) hô vang: 加油！加油！Sức lực được cộng THÊM gấp đôi."
+ },
+ "病": {
+  "py": "bìng",
+  "hv": "bệnh",
+  "strokes": 10,
+  "radical": {
+   "p": "疒",
+   "name": "nạch",
+   "vi": "bệnh tật"
+  },
+  "parts": [
+   {
+    "p": "疒",
+    "name": "bộ nạch",
+    "vi": "bệnh tật"
+   },
+   {
+    "p": "丙",
+    "name": "chữ bính",
+    "vi": "can Bính (lửa)"
+   }
+  ],
+  "type": "Hình thanh",
+  "origin": "Gồm 疒 (bệnh, người nằm giường) chỉ nghĩa và 丙 (bǐng) chỉ âm; nghĩa là bệnh nặng.",
+  "phonetic": "丙 (bǐng) gợi âm bìng",
+  "meo": "Nằm GIƯỜNG BỆNH (疒) mà người nóng như LỬA (丙 – hành hỏa) – BỆNH. 生病 = bị ốm; 病人 = bệnh nhân.",
+  "story": "Bộ 疒 là chiếc giường có người nằm. Bên trong là 丙 – can Bính thuộc hành hỏa, người nóng hầm hập như lửa. Sốt cao nằm liệt giường – BỆNH rồi!"
+ },
+ "舒": {
+  "py": "shū",
+  "hv": "thư",
+  "strokes": 12,
+  "radical": {
+   "p": "舌",
+   "name": "thiệt",
+   "vi": "cái lưỡi"
+  },
+  "parts": [
+   {
+    "p": "舍",
+    "name": "chữ xá",
+    "vi": "nhà, quán trọ"
+   },
+   {
+    "p": "予",
+    "name": "chữ dư",
+    "vi": "cho, ban cho"
+   }
+  ],
+  "type": "Hình thanh",
+  "origin": "Gồm 舍 và 予 (yǔ) chỉ âm; nghĩa là duỗi ra, thư thái.",
+  "phonetic": "予 (yǔ) gợi âm shū",
+  "meo": "Được CHO (予) một căn NHÀ (舍) để nghỉ – THƯ thái, dễ chịu. 舒服 = dễ chịu; 不舒服 = khó chịu, mệt.",
+  "story": "Đi đường mệt, có người cho (予) mượn căn nhà (舍) nghỉ ngơi. Duỗi chân nằm thư giãn – thật 舒服! Còn khi ốm thì: 我不舒服."
+ },
+ "疼": {
+  "py": "téng",
+  "hv": "đông",
+  "strokes": 10,
+  "radical": {
+   "p": "疒",
+   "name": "nạch",
+   "vi": "bệnh tật"
+  },
+  "parts": [
+   {
+    "p": "疒",
+    "name": "bộ nạch",
+    "vi": "bệnh tật"
+   },
+   {
+    "p": "冬",
+    "name": "chữ đông",
+    "vi": "mùa đông"
+   }
+  ],
+  "type": "Hình thanh",
+  "origin": "Gồm 疒 (bệnh) chỉ nghĩa và 冬 (dōng) chỉ âm; nghĩa là đau.",
+  "phonetic": "冬 (dōng) gợi âm téng",
+  "meo": "BỆNH (疒) vào MÙA ĐÔNG (冬) lạnh buốt – ĐAU nhức. 头疼 = đau đầu; 疼 = đau.",
+  "story": "Mùa đông (冬) giá rét, ông nội nằm giường (疒) kêu đau xương khớp. Trời lạnh làm cơn đau thêm buốt – 疼死了!"
+ },
+ "嗓": {
+  "py": "sǎng",
+  "hv": "tảng",
+  "strokes": 13,
+  "radical": {
+   "p": "口",
+   "name": "khẩu",
+   "vi": "cái miệng"
+  },
+  "parts": [
+   {
+    "p": "口",
+    "name": "bộ khẩu",
+    "vi": "cái miệng"
+   },
+   {
+    "p": "桑",
+    "name": "chữ tang",
+    "vi": "cây dâu"
+   }
+  ],
+  "type": "Hình thanh",
+  "origin": "Gồm 口 chỉ nghĩa và 桑 (sāng) chỉ âm; nghĩa là cổ họng, giọng.",
+  "phonetic": "桑 (sāng) gợi âm sǎng",
+  "meo": "MIỆNG (口) ăn quả DÂU (桑) chua – rát CỔ HỌNG. 嗓子 = cổ họng; 嗓子疼 = đau họng.",
+  "story": "Thằng bé leo cây dâu (桑), hái ăn lấy ăn để (口) toàn quả xanh chua lè. Tối về cổ họng rát đau – 嗓子疼!"
+ },
+ "烧": {
+  "py": "shāo",
+  "hv": "thiêu",
+  "strokes": 10,
+  "radical": {
+   "p": "火",
+   "name": "hỏa",
+   "vi": "lửa"
+  },
+  "parts": [
+   {
+    "p": "火",
+    "name": "bộ hỏa",
+    "vi": "lửa"
+   },
+   {
+    "p": "尧",
+    "name": "chữ nghiêu",
+    "vi": "cao (vua Nghiêu)"
+   }
+  ],
+  "type": "Hình thanh",
+  "origin": "Phồn thể 燒: 火 chỉ nghĩa, 堯 (yáo) chỉ âm; giản thể 尧. Nghĩa là đốt, sốt.",
+  "phonetic": "尧 (yáo) gợi âm shāo",
+  "meo": "LỬA (火) bốc CAO (尧) – THIÊU đốt, sốt. 发烧 = bị sốt; 烧烤 = đồ nướng.",
+  "story": "Đống lửa (火) bùng lên cao (尧) tận trời, thiêu rụi mọi thứ. Khi bị sốt, người nóng như lửa cháy – 发烧!"
+ },
+ "咳": {
+  "py": "ké",
+  "hv": "khái",
+  "strokes": 9,
+  "radical": {
+   "p": "口",
+   "name": "khẩu",
+   "vi": "cái miệng"
+  },
+  "parts": [
+   {
+    "p": "口",
+    "name": "bộ khẩu",
+    "vi": "cái miệng"
+   },
+   {
+    "p": "亥",
+    "name": "chữ hợi",
+    "vi": "con lợn (chi Hợi)"
+   }
+  ],
+  "type": "Hình thanh",
+  "origin": "Gồm 口 chỉ nghĩa và 亥 (hài) chỉ âm; nghĩa là ho.",
+  "phonetic": "亥 (hài) gợi âm ké",
+  "meo": "MIỆNG (口) kêu khụ khụ như con LỢN (亥) – HO. 咳嗽 = ho.",
+  "story": "Bị cảm, anh ho (口) khụ khụ, khục khục nghe như chú heo (亥) đang ụt ịt. Cả nhà bật cười: ho gì mà như năm Hợi thế!"
+ },
+ "嗽": {
+  "py": "sòu",
+  "hv": "thấu",
+  "strokes": 14,
+  "radical": {
+   "p": "口",
+   "name": "khẩu",
+   "vi": "cái miệng"
+  },
+  "parts": [
+   {
+    "p": "口",
+    "name": "bộ khẩu",
+    "vi": "cái miệng"
+   },
+   {
+    "p": "束",
+    "name": "chữ thúc",
+    "vi": "bó"
+   },
+   {
+    "p": "欠",
+    "name": "bộ khiếm",
+    "vi": "há miệng"
+   }
+  ],
+  "type": "Hình thanh",
+  "origin": "Gồm 口 chỉ nghĩa và 欶 (sòu) chỉ âm; nghĩa là ho.",
+  "phonetic": "欶 (sòu) gợi âm sòu",
+  "meo": "MIỆNG (口) bị BÓ (束) chặt, phải HÁ MIỆNG (欠) ra mà HO. 咳嗽 = ho.",
+  "story": "Cổ họng như bị ai bó (束) chặt lại, khó thở quá. Phải há miệng (欠) thật to, ho (口) một tràng dài – 咳嗽!"
+ },
+ "冒": {
+  "py": "mào",
+  "hv": "mạo",
+  "strokes": 9,
+  "radical": {
+   "p": "冂",
+   "name": "quynh",
+   "vi": "vùng biên"
+  },
+  "parts": [
+   {
+    "p": "冃",
+    "name": "bộ mạo",
+    "vi": "cái mũ"
+   },
+   {
+    "p": "目",
+    "name": "bộ mục",
+    "vi": "con mắt"
+   }
+  ],
+  "type": "Hội ý",
+  "origin": "Cái mũ (冃) trùm xuống trên mắt (目); nghĩa gốc là mũ (帽), sau là trùm lên, xông ra, bất chấp.",
+  "phonetic": "",
+  "meo": "Đội MŨ (冃) trùm xuống MẮT (目) đi ra gió – bị CẢM. 感冒 = cảm cúm.",
+  "story": "Trời lạnh, cô bé đội mũ (冃) trùm sụp xuống mắt (目) mà vẫn đội gió đi chơi. Về nhà hắt xì liên tục – 感冒 rồi!"
+ },
+ "肚": {
+  "py": "dù",
+  "hv": "đỗ",
+  "strokes": 7,
+  "radical": {
+   "p": "月",
+   "name": "nhục",
+   "vi": "thịt (月)"
+  },
+  "parts": [
+   {
+    "p": "月",
+    "name": "bộ nhục (月)",
+    "vi": "thịt, cơ thể"
+   },
+   {
+    "p": "土",
+    "name": "bộ thổ",
+    "vi": "đất"
+   }
+  ],
+  "type": "Hình thanh",
+  "origin": "Gồm 月 (肉 – thịt, cơ thể) chỉ nghĩa và 土 (tǔ) chỉ âm; nghĩa là bụng.",
+  "phonetic": "土 (tǔ) gợi âm dù",
+  "meo": "Phần THỊT (月) tròn như gò ĐẤT (土) – cái BỤNG. 肚子 = bụng; 肚子疼 = đau bụng.",
+  "story": "Ăn tết xong, phần thịt (月) ở bụng nhô lên tròn vo như gò đất (土). Sờ cái 肚子 mà giật mình!"
+ },
+ "量": {
+  "py": "liàng",
+  "hv": "lượng",
+  "strokes": 12,
+  "radical": {
+   "p": "里",
+   "name": "lý",
+   "vi": "làng, dặm"
+  },
+  "parts": [
+   {
+    "p": "日",
+    "name": "bộ nhật",
+    "vi": "mặt trời"
+   },
+   {
+    "p": "一",
+    "name": "nét ngang",
+    "vi": "nét ngang"
+   },
+   {
+    "p": "里",
+    "name": "bộ lý",
+    "vi": "dặm"
+   }
+  ],
+  "type": "Hội ý",
+  "origin": "",
+  "phonetic": "",
+  "meo": "MẶT TRỜI (日) soi trên từng DẶM (里) đất – ĐO LƯỜNG. 量 (liáng) = đo; 量体温 = đo nhiệt độ; 数量 = số lượng.",
+  "story": "Ngày xưa người ta đo ruộng dưới ánh mặt trời (日), đếm từng dặm (里) đất một. Đo xong mới biết số LƯỢNG. Đi khám thì y tá 量体温 – đo nhiệt độ."
+ },
+ "温": {
+  "py": "wēn",
+  "hv": "ôn",
+  "strokes": 12,
+  "radical": {
+   "p": "氵",
+   "name": "thủy",
+   "vi": "nước"
+  },
+  "parts": [
+   {
+    "p": "氵",
+    "name": "bộ thủy",
+    "vi": "nước"
+   },
+   {
+    "p": "日",
+    "name": "bộ nhật",
+    "vi": "mặt trời"
+   },
+   {
+    "p": "皿",
+    "name": "bộ mãnh",
+    "vi": "cái bát"
+   }
+  ],
+  "type": "Hình thanh",
+  "origin": "Gồm 氵 chỉ nghĩa và 昷 (wēn) chỉ âm; nghĩa là ấm.",
+  "phonetic": "昷 (wēn) gợi âm wēn",
+  "meo": "NƯỚC (氵) trong BÁT (皿) phơi dưới MẶT TRỜI (日) – ẤM. 体温 = thân nhiệt; 温度 = nhiệt độ.",
+  "story": "Bà để một bát (皿) nước (氵) ngoài sân, mặt trời (日) chiếu cả buổi. Chiều về nước ấm áp vừa tay – ÔN hòa dễ chịu."
+ },
+ "针": {
+  "py": "zhēn",
+  "hv": "châm",
+  "strokes": 7,
+  "radical": {
+   "p": "钅",
+   "name": "kim",
+   "vi": "kim loại"
+  },
+  "parts": [
+   {
+    "p": "钅",
+    "name": "bộ kim",
+    "vi": "kim loại"
+   },
+   {
+    "p": "十",
+    "name": "bộ thập",
+    "vi": "số mười"
+   }
+  ],
+  "type": "Hội ý",
+  "origin": "Phồn thể 針 (dạng khác 鍼): 金 (kim loại) + 十 (hình cây kim); nghĩa là cái kim.",
+  "phonetic": "",
+  "meo": "KIM LOẠI (钅) nhọn có hình chữ thập (十) – cây KIM. 打针 = tiêm; 针 = kim.",
+  "story": "Nhìn chữ 十 như cây kim đang xuyên qua sợi chỉ ngang. Làm bằng kim loại (钅) nhọn hoắt – y tá cầm lên: 打针 thôi, tiêm nhé!"
+ },
+ "次": {
+  "py": "cì",
+  "hv": "thứ",
+  "strokes": 6,
+  "radical": {
+   "p": "欠",
+   "name": "khiếm",
+   "vi": "há miệng, thiếu"
+  },
+  "parts": [
+   {
+    "p": "冫",
+    "name": "bộ băng",
+    "vi": "nước đá (hai chấm)"
+   },
+   {
+    "p": "欠",
+    "name": "bộ khiếm",
+    "vi": "há miệng"
+   }
+  ],
+  "type": "Hình thanh",
+  "origin": "",
+  "phonetic": "",
+  "meo": "HÁ MIỆNG (欠) hắt xì hai (冫) cái – LẦN thứ nhất, lần thứ hai. 次 = lần; 一天三次 = ngày ba lần.",
+  "story": "Bị cảm, cứ há miệng (欠) ra là hắt xì, hai chấm (冫) như hai giọt nước bắn ra. Một lần, hai lần... bác sĩ dặn: uống thuốc 一天三次 – ngày ba lần."
+ },
+ "休": {
+  "py": "xiū",
+  "hv": "hưu",
+  "strokes": 6,
+  "radical": {
+   "p": "亻",
+   "name": "nhân đứng",
+   "vi": "người"
+  },
+  "parts": [
+   {
+    "p": "亻",
+    "name": "bộ nhân đứng",
+    "vi": "người"
+   },
+   {
+    "p": "木",
+    "name": "bộ mộc",
+    "vi": "cây"
+   }
+  ],
+  "type": "Hội ý",
+  "origin": "Người (亻) dựa vào gốc cây (木): nghỉ ngơi.",
+  "phonetic": "",
+  "meo": "NGƯỜI (亻) dựa CÂY (木) – NGHỈ ngơi. 休息 = nghỉ ngơi; 退休 = về hưu.",
+  "story": "Làm đồng mệt, bác nông dân (亻) dựa lưng vào gốc cây (木) râm mát, lim dim ngủ. Nghỉ ngơi đúng nghĩa – 休息!"
+ },
+ "息": {
+  "py": "xī",
+  "hv": "tức",
+  "strokes": 10,
+  "radical": {
+   "p": "心",
+   "name": "tâm",
+   "vi": "trái tim"
+  },
+  "parts": [
+   {
+    "p": "自",
+    "name": "bộ tự",
+    "vi": "cái mũi"
+   },
+   {
+    "p": "心",
+    "name": "bộ tâm",
+    "vi": "trái tim"
+   }
+  ],
+  "type": "Hội ý",
+  "origin": "Gồm 自 (vốn là hình cái mũi) và 心: hơi thở đi từ lồng ngực qua mũi; nghĩa gốc là hơi thở, sau là nghỉ.",
+  "phonetic": "",
+  "meo": "Hơi thở đi từ TIM (心) lên MŨI (自) – hơi THỞ, nghỉ ngơi. 休息 = nghỉ ngơi; 消息 = tin tức.",
+  "story": "Chạy xong, bạn đặt tay lên ngực, tim (心) đập thình thịch, mũi (自) thở phì phò. Ngồi xuống hít thở từ từ – 休息 một chút!"
+ },
+ "过": {
+  "py": "guò",
+  "hv": "quá",
+  "strokes": 6,
+  "radical": {
+   "p": "辶",
+   "name": "sước",
+   "vi": "bước đi"
+  },
+  "parts": [
+   {
+    "p": "寸",
+    "name": "bộ thốn",
+    "vi": "tấc"
+   },
+   {
+    "p": "辶",
+    "name": "bộ sước",
+    "vi": "bước đi"
+   }
+  ],
+  "type": "Giản thể quy ước",
+  "origin": "Phồn thể 過 (辵 + 咼 chỉ âm); giản thể thay 咼 bằng 寸 theo quy ước.",
+  "phonetic": "",
+  "meo": "BƯỚC (辶) thêm một TẤC (寸) nữa là đi QUA. 过 = qua; 过敏 = dị ứng; 吃过 = đã từng ăn.",
+  "story": "Vạch đích chỉ còn một tấc (寸), vận động viên bước (辶) thêm một bước là vượt QUA. Đã đi qua rồi thì gọi là 过 – từng trải qua."
+ },
+ "敏": {
+  "py": "mǐn",
+  "hv": "mẫn",
+  "strokes": 11,
+  "radical": {
+   "p": "攵",
+   "name": "phộc",
+   "vi": "đánh nhẹ"
+  },
+  "parts": [
+   {
+    "p": "每",
+    "name": "chữ mỗi",
+    "vi": "mỗi"
+   },
+   {
+    "p": "攵",
+    "name": "bộ phộc",
+    "vi": "tay cầm gậy"
+   }
+  ],
+  "type": "Hình thanh",
+  "origin": "Gồm 攵 chỉ nghĩa và 每 (měi) chỉ âm; nghĩa là nhanh nhẹn, nhạy bén.",
+  "phonetic": "每 (měi) gợi âm mǐn",
+  "meo": "MỖI (每) lần bị gõ nhẹ (攵) là phản ứng ngay – nhạy, MẪN cảm. 过敏 = dị ứng.",
+  "story": "Có người da rất nhạy: mỗi (每) lần chạm nhẹ (攵) vào hải sản là nổi mẩn đỏ ngay. Phản ứng quá nhạy – 过敏, dị ứng!"
+ },
+ "晴": {
+  "py": "qíng",
+  "hv": "tình",
+  "strokes": 12,
+  "radical": {
+   "p": "日",
+   "name": "nhật",
+   "vi": "mặt trời"
+  },
+  "parts": [
+   {
+    "p": "日",
+    "name": "bộ nhật",
+    "vi": "mặt trời"
+   },
+   {
+    "p": "青",
+    "name": "chữ thanh",
+    "vi": "xanh"
+   }
+  ],
+  "type": "Hình thanh",
+  "origin": "Gồm 日 chỉ nghĩa và 青 (qīng) chỉ âm, cũng gợi nghĩa: trời xanh có nắng, tức trời quang.",
+  "phonetic": "青 (qīng) gợi âm qíng",
+  "meo": "MẶT TRỜI (日) trên nền trời XANH (青) – trời NẮNG ĐẸP. 晴天 = ngày nắng. (Phân biệt 请 có 讠, 清 có 氵.)",
+  "story": "Sáng nay mặt trời (日) rực rỡ trên bầu trời xanh (青) không một gợn mây. Trời quang mây tạnh – 晴天!"
+ },
+ "雪": {
+  "py": "xuě",
+  "hv": "tuyết",
+  "strokes": 11,
+  "radical": {
+   "p": "雨",
+   "name": "vũ",
+   "vi": "mưa"
+  },
+  "parts": [
+   {
+    "p": "雨",
+    "name": "bộ vũ",
+    "vi": "mưa"
+   },
+   {
+    "p": "彐",
+    "name": "bộ kệ",
+    "vi": "bàn tay / cây chổi"
+   }
+  ],
+  "type": "Hội ý",
+  "origin": "Gồm 雨 và 彗 (cái chổi, chỉ cả âm): thứ mưa rơi xuống có thể quét được, tức tuyết; phần 彗 rút gọn còn 彐.",
+  "phonetic": "",
+  "meo": "MƯA (雨) mà QUÉT (彐) được bằng chổi – TUYẾT. 下雪 = tuyết rơi.",
+  "story": "Mưa (雨) thì chảy mất, nhưng có một thứ mưa rơi xuống đọng thành đống trắng xóa, phải lấy chổi (彐) ra quét. Đó là TUYẾT – 下雪了!"
+ },
+ "风": {
+  "py": "fēng",
+  "hv": "phong",
+  "strokes": 4,
+  "radical": {
+   "p": "风",
+   "name": "phong",
+   "vi": "gió"
+  },
+  "parts": [
+   {
+    "p": "几",
+    "name": "bộ kỷ",
+    "vi": "cánh buồm / khung"
+   },
+   {
+    "p": "㐅",
+    "name": "nét bắt chéo",
+    "vi": "xoáy gió"
+   }
+  ],
+  "type": "Giản thể quy ước",
+  "origin": "Giản thể của 風 (bên trong là 虫); giản thể thay phần trong bằng ㄨ theo quy ước.",
+  "phonetic": "",
+  "meo": "Cánh BUỒM (几) căng phồng, bên trong gió XOÁY (㐅) – GIÓ. 刮风 = nổi gió; 风景 = phong cảnh.",
+  "story": "Chiếc buồm (几) căng phồng, bên trong gió cuộn xoáy hình chữ X (㐅). Thuyền lướt băng băng nhờ GIÓ – 风!"
+ },
+ "度": {
+  "py": "dù",
+  "hv": "độ",
+  "strokes": 9,
+  "radical": {
+   "p": "广",
+   "name": "nghiễm",
+   "vi": "mái nhà"
+  },
+  "parts": [
+   {
+    "p": "广",
+    "name": "bộ nghiễm",
+    "vi": "mái nhà"
+   },
+   {
+    "p": "廿",
+    "name": "chữ nhập",
+    "vi": "hai mươi"
+   },
+   {
+    "p": "又",
+    "name": "bộ hựu",
+    "vi": "bàn tay"
+   }
+  ],
+  "type": "Hình thanh",
+  "origin": "Gồm 又 (tay) chỉ nghĩa và 庶 (tỉnh lược) chỉ âm; nghĩa gốc là đo bằng tay (gang tay), sau là mức độ, độ.",
+  "phonetic": "庶 (shù) tỉnh lược gợi âm dù",
+  "meo": "Dưới MÁI NHÀ (广), dùng TAY (又) đo HAI MƯƠI (廿) gang – ĐO, ĐỘ. 温度 = nhiệt độ; 二十度 = 20 độ.",
+  "story": "Trong nhà (广), ông thợ dùng bàn tay (又) đo từng gang, đếm được hai mươi (廿) gang. Đo đạc, mức ĐỘ – hôm nay nhiệt độ 二十度!"
+ },
+ "预": {
+  "py": "yù",
+  "hv": "dự",
+  "strokes": 10,
+  "radical": {
+   "p": "页",
+   "name": "hiệt",
+   "vi": "cái đầu"
+  },
+  "parts": [
+   {
+    "p": "予",
+    "name": "chữ dư",
+    "vi": "cho, trao"
+   },
+   {
+    "p": "页",
+    "name": "bộ hiệt",
+    "vi": "cái đầu"
+   }
+  ],
+  "type": "Hình thanh",
+  "origin": "Phồn thể 預: 頁 chỉ nghĩa, 予 (yǔ) chỉ âm; nghĩa là trước, dự liệu trước.",
+  "phonetic": "予 (yǔ) gợi âm yù",
+  "meo": "Cái ĐẦU (页) nghĩ TRƯỚC rồi trao (予) cho người khác – DỰ báo, dự tính. 预报 = dự báo; 预订 = đặt trước.",
+  "story": "Nhà thông thái dùng cái đầu (页) tính toán trước mọi việc, rồi trao (予) lời khuyên cho dân làng: mai sẽ mưa đấy! Đó là DỰ báo – 天气预报."
+ },
+ "报": {
+  "py": "bào",
+  "hv": "báo",
+  "strokes": 7,
+  "radical": {
+   "p": "扌",
+   "name": "thủ",
+   "vi": "tay"
+  },
+  "parts": [
+   {
+    "p": "扌",
+    "name": "bộ thủ",
+    "vi": "tay"
+   },
+   {
+    "p": "卩",
+    "name": "bộ tiết",
+    "vi": "người quỳ"
+   },
+   {
+    "p": "又",
+    "name": "bộ hựu",
+    "vi": "bàn tay"
+   }
+  ],
+  "type": "Hội ý",
+  "origin": "Phồn thể 報: tay (又) bắt người quỳ (卩) và 幸 (cùm): xử tội, báo lại. Giản thể thay 幸 bằng 扌.",
+  "phonetic": "",
+  "meo": "TAY (扌) đẩy NGƯỜI QUỲ (卩) đến tâu BÁO với quan. 报纸 = báo giấy; 预报 = dự báo.",
+  "story": "Lính dùng tay (扌, 又) giải người quỳ (卩) lên công đường, rồi BÁO cáo với quan. Ngày nay tin tức được báo trên tờ 报纸."
+ },
+ "热": {
+  "py": "rè",
+  "hv": "nhiệt",
+  "strokes": 10,
+  "radical": {
+   "p": "灬",
+   "name": "hỏa",
+   "vi": "lửa (4 chấm)"
+  },
+  "parts": [
+   {
+    "p": "扌",
+    "name": "bộ thủ",
+    "vi": "tay"
+   },
+   {
+    "p": "丸",
+    "name": "chữ hoàn",
+    "vi": "viên tròn"
+   },
+   {
+    "p": "灬",
+    "name": "bộ hỏa",
+    "vi": "lửa"
+   }
+  ],
+  "type": "Hình thanh",
+  "origin": "Phồn thể 熱: 火 chỉ nghĩa, 埶 (yì) chỉ âm; giản thể viết 埶 thành 执.",
+  "phonetic": "埶 (yì) gợi âm rè, giản thể viết 执",
+  "meo": "TAY (扌) cầm viên tròn (丸) hơ trên LỬA (灬) – NÓNG. 热 = nóng; 天气很热 = trời rất nóng.",
+  "story": "Cậu bé lấy tay (扌) cầm viên khoai (丸) nướng trên bếp lửa (灬). Vừa cầm lên đã kêu oai oái: 好热！Nóng quá!"
+ },
+ "冷": {
+  "py": "lěng",
+  "hv": "lãnh",
+  "strokes": 7,
+  "radical": {
+   "p": "冫",
+   "name": "băng",
+   "vi": "nước đá"
+  },
+  "parts": [
+   {
+    "p": "冫",
+    "name": "bộ băng",
+    "vi": "nước đá"
+   },
+   {
+    "p": "令",
+    "name": "chữ lệnh",
+    "vi": "mệnh lệnh"
+   }
+  ],
+  "type": "Hình thanh",
+  "origin": "Gồm 冫 (băng) chỉ nghĩa và 令 (lìng) chỉ âm; nghĩa là lạnh.",
+  "phonetic": "令 (lìng) gợi âm lěng",
+  "meo": "BĂNG (冫) ra LỆNH (令): ai cũng phải run – LẠNH. 冷 = lạnh; 很冷 = rất lạnh.",
+  "story": "Nữ hoàng băng giá (冫) ra lệnh (令): cả vương quốc phải đóng băng! Ai nấy run cầm cập – 好冷啊!"
+ },
+ "凉": {
+  "py": "liáng",
+  "hv": "lương",
+  "strokes": 10,
+  "radical": {
+   "p": "冫",
+   "name": "băng",
+   "vi": "nước đá"
+  },
+  "parts": [
+   {
+    "p": "冫",
+    "name": "bộ băng",
+    "vi": "nước đá"
+   },
+   {
+    "p": "京",
+    "name": "chữ kinh",
+    "vi": "kinh đô"
+   }
+  ],
+  "type": "Hình thanh",
+  "origin": "Là dạng tục của 涼 (氵 + 京 chỉ âm); giản thể dùng 冫. Nghĩa là mát.",
+  "phonetic": "京 (jīng) gợi âm liáng",
+  "meo": "KINH ĐÔ (京) có gió BĂNG (冫) thổi qua – MÁT mẻ. 凉快 = mát mẻ.",
+  "story": "Bắc Kinh (京) mùa thu, gió mang hơi lạnh (冫) từ phương Bắc thổi về, mát rượi. Đi dạo phố mà khen mãi: 真凉快!"
+ },
+ "快": {
+  "py": "kuài",
+  "hv": "khoái",
+  "strokes": 7,
+  "radical": {
+   "p": "忄",
+   "name": "tâm đứng",
+   "vi": "lòng"
+  },
+  "parts": [
+   {
+    "p": "忄",
+    "name": "bộ tâm đứng",
+    "vi": "lòng"
+   },
+   {
+    "p": "夬",
+    "name": "chữ quyết",
+    "vi": "quyết đoán"
+   }
+  ],
+  "type": "Hình thanh",
+  "origin": "Gồm 忄 (lòng) chỉ nghĩa và 夬 (guài) chỉ âm; nghĩa gốc là vui sướng (khoái), sau là nhanh.",
+  "phonetic": "夬 (guài) gợi âm kuài",
+  "meo": "LÒNG (忄) QUYẾT (夬) rồi thì làm NHANH, lòng VUI sướng. 快 = nhanh; 快乐 = vui vẻ; 凉快 = mát mẻ.",
+  "story": "Cô gái trong lòng (忄) đã quyết (夬): đi du lịch! Thế là xếp đồ thật nhanh, lòng KHOÁI chí vô cùng – 快乐!"
+ },
+ "季": {
+  "py": "jì",
+  "hv": "quý",
+  "strokes": 8,
+  "radical": {
+   "p": "子",
+   "name": "tử",
+   "vi": "con"
+  },
+  "parts": [
+   {
+    "p": "禾",
+    "name": "bộ hòa",
+    "vi": "cây lúa"
+   },
+   {
+    "p": "子",
+    "name": "bộ tử",
+    "vi": "đứa con"
+   }
+  ],
+  "type": "Hội ý",
+  "origin": "Gồm 禾 (lúa non) và 子 (con nhỏ): nghĩa gốc là con út, nhỏ nhất; sau chỉ cuối một mùa, rồi mùa.",
+  "phonetic": "",
+  "meo": "LÚA (禾) và CON (子) lớn lên theo từng MÙA. 季节 = mùa; 四季 = bốn mùa.",
+  "story": "Bố mẹ gieo lúa (禾) và nuôi con (子). Lúa trổ bông một vụ, con lớn thêm một tuổi – mỗi vòng như thế là một MÙA, 季节."
+ },
+ "节": {
+  "py": "jié",
+  "hv": "tiết",
+  "strokes": 5,
+  "radical": {
+   "p": "艹",
+   "name": "thảo",
+   "vi": "cỏ"
+  },
+  "parts": [
+   {
+    "p": "艹",
+    "name": "bộ thảo",
+    "vi": "cỏ"
+   },
+   {
+    "p": "卩",
+    "name": "bộ tiết",
+    "vi": "đốt, người quỳ"
+   }
+  ],
+  "type": "Giản thể quy ước",
+  "origin": "Giản thể của 節 (竹 + 即 chỉ âm, nghĩa gốc là đốt tre); giản thể đổi 竹 thành 艹, 即 thành 卩.",
+  "phonetic": "",
+  "meo": "CỎ (艹) mọc theo từng ĐỐT (卩) – đốt, TIẾT, ngày lễ. 季节 = mùa; 春节 = Tết.",
+  "story": "Cây tre mọc từng đốt (卩), mỗi đốt như một khúc thời gian. Năm tháng cũng chia đốt như thế – mỗi đốt là một TIẾT, một ngày lễ: 春节, 中秋节."
+ },
+ "春": {
+  "py": "chūn",
+  "hv": "xuân",
+  "strokes": 9,
+  "radical": {
+   "p": "日",
+   "name": "nhật",
+   "vi": "mặt trời"
+  },
+  "parts": [
+   {
+    "p": "三",
+    "name": "chữ tam",
+    "vi": "ba"
+   },
+   {
+    "p": "人",
+    "name": "bộ nhân",
+    "vi": "người"
+   },
+   {
+    "p": "日",
+    "name": "bộ nhật",
+    "vi": "mặt trời"
+   }
+  ],
+  "type": "Hình thanh",
+  "origin": "Giáp cốt văn gồm 艸 (cỏ), 日 (mặt trời) và 屯 (tún, chỉ âm, mầm cây đội đất): cây cỏ nảy mầm dưới nắng – mùa xuân.",
+  "phonetic": "屯 (tún) gợi âm chūn",
+  "meo": "BA (三) NGƯỜI (人) ra ngắm MẶT TRỜI (日) ấm áp – mùa XUÂN. 春天 = mùa xuân; 春节 = Tết.",
+  "story": "Hết đông giá, ba (三) người (人) rủ nhau ra đồng phơi nắng dưới mặt trời (日) ấm áp. Cỏ cây đâm chồi – XUÂN về rồi!"
+ },
+ "夏": {
+  "py": "xià",
+  "hv": "hạ",
+  "strokes": 10,
+  "radical": {
+   "p": "夊",
+   "name": "tuy",
+   "vi": "đi chậm"
+  },
+  "parts": [
+   {
+    "p": "一",
+    "name": "nét ngang",
+    "vi": "nét ngang"
+   },
+   {
+    "p": "自",
+    "name": "bộ tự",
+    "vi": "mũi, bản thân"
+   },
+   {
+    "p": "夊",
+    "name": "bộ tuy",
+    "vi": "bước chân đi chậm"
+   }
+  ],
+  "type": "Tượng hình",
+  "origin": "Kim văn là hình một người có đầu (頁), tay chân đầy đủ, chỉ người Hoa Hạ; về sau được mượn chỉ mùa hè.",
+  "phonetic": "",
+  "meo": "Trời nóng, CHÍNH MÌNH (自) chỉ dám lê BƯỚC CHẬM (夊) – mùa HẠ. 夏天 = mùa hè.",
+  "story": "Giữa trưa hè, chính mình (自) đội nón (一) mà vẫn nóng chảy mồ hôi, chân lê từng bước chậm (夊). Mùa HẠ đến rồi – 夏天!"
+ },
+ "秋": {
+  "py": "qiū",
+  "hv": "thu",
+  "strokes": 9,
+  "radical": {
+   "p": "禾",
+   "name": "hòa",
+   "vi": "cây lúa"
+  },
+  "parts": [
+   {
+    "p": "禾",
+    "name": "bộ hòa",
+    "vi": "cây lúa"
+   },
+   {
+    "p": "火",
+    "name": "bộ hỏa",
+    "vi": "lửa"
+   }
+  ],
+  "type": "Hội ý",
+  "origin": "Tiểu triện gồm 禾 (lúa) và 火 (lửa); giáp cốt văn được cho là hình con côn trùng mùa thu. Nghĩa là mùa thu, mùa gặt.",
+  "phonetic": "",
+  "meo": "LÚA (禾) chín vàng như LỬA (火) – mùa THU. 秋天 = mùa thu; 中秋节 = Tết Trung thu.",
+  "story": "Mùa thu, cánh đồng lúa (禾) chín vàng rực như ngọn lửa (火). Gặt xong, nông dân đốt rơm, khói bay thơm cả xóm – THU về."
+ },
+ "冬": {
+  "py": "dōng",
+  "hv": "đông",
+  "strokes": 5,
+  "radical": {
+   "p": "冫",
+   "name": "băng",
+   "vi": "nước đá"
+  },
+  "parts": [
+   {
+    "p": "夂",
+    "name": "bộ truy",
+    "vi": "bước chân"
+   },
+   {
+    "p": "⺀",
+    "name": "bộ băng (hai chấm)",
+    "vi": "nước đá"
+   }
+  ],
+  "type": "Hội ý",
+  "origin": "Giáp cốt văn là sợi dây thắt nút hai đầu, nghĩa là tận cùng (mùa cuối năm); về sau thêm 仌 (băng) bên dưới.",
+  "phonetic": "",
+  "meo": "BƯỚC CHÂN (夂) giẫm trên hai mảnh BĂNG (⺀) – mùa ĐÔNG. 冬天 = mùa đông.",
+  "story": "Mùa đông, đi (夂) đâu cũng giẫm phải mấy mảng băng (⺀) trơn trượt. Hai chấm như hai viên đá lạnh – ĐÔNG rồi, mặc áo ấm vào!"
+ },
+ "般": {
+  "py": "bān",
+  "hv": "ban",
+  "strokes": 10,
+  "radical": {
+   "p": "舟",
+   "name": "chu",
+   "vi": "thuyền"
+  },
+  "parts": [
+   {
+    "p": "舟",
+    "name": "bộ chu",
+    "vi": "chiếc thuyền"
+   },
+   {
+    "p": "殳",
+    "name": "bộ thù",
+    "vi": "cây gậy, tay cầm"
+   }
+  ],
+  "type": "Hội ý",
+  "origin": "Gồm 舟 (thuyền) và 殳 (tay cầm sào): chống thuyền cho quay đi; nghĩa gốc là xoay chuyển, sau là loại, cách.",
+  "phonetic": "",
+  "meo": "Tay cầm SÀO (殳) chống THUYỀN (舟) – việc bình thường, thông thường. 一般 = thông thường, bình thường.",
+  "story": "Ở làng chài, ai cũng cầm sào (殳) chống thuyền (舟) ra khơi mỗi ngày – chuyện quá đỗi bình thường. 一般 – thông thường thôi mà!"
+ },
+ "运": {
+  "py": "yùn",
+  "hv": "vận",
+  "strokes": 7,
+  "radical": {
+   "p": "辶",
+   "name": "sước",
+   "vi": "bước đi"
+  },
+  "parts": [
+   {
+    "p": "云",
+    "name": "chữ vân",
+    "vi": "mây"
+   },
+   {
+    "p": "辶",
+    "name": "bộ sước",
+    "vi": "bước đi"
+   }
+  ],
+  "type": "Hình thanh",
+  "origin": "Phồn thể 運 (辵 + 軍 chỉ âm); giản thể thay 軍 bằng 云 (yún) gợi âm.",
+  "phonetic": "云 (yún) gợi âm yùn",
+  "meo": "MÂY (云) luôn DI CHUYỂN (辶) – VẬN động, vận chuyển. 运动 = vận động, thể thao.",
+  "story": "Đám mây (云) chẳng bao giờ đứng yên, cứ trôi (辶) khắp bầu trời. Muốn khỏe như mây thì phải chịu VẬN động – 运动!"
+ },
+ "动": {
+  "py": "dòng",
+  "hv": "động",
+  "strokes": 6,
+  "radical": {
+   "p": "力",
+   "name": "lực",
+   "vi": "sức mạnh"
+  },
+  "parts": [
+   {
+    "p": "云",
+    "name": "chữ vân",
+    "vi": "mây"
+   },
+   {
+    "p": "力",
+    "name": "bộ lực",
+    "vi": "sức lực"
+   }
+  ],
+  "type": "Giản thể quy ước",
+  "origin": "Phồn thể 動 (力 + 重 chỉ âm); giản thể thay 重 bằng 云.",
+  "phonetic": "",
+  "meo": "Dùng SỨC (力) đẩy MÂY (云) – CHUYỂN ĐỘNG. 运动 = vận động; 动物 = động vật.",
+  "story": "Thần gió dồn hết sức (力) thổi đám mây (云) trôi đi. Có sức mới có chuyển ĐỘNG – 动!"
+ },
+ "篮": {
+  "py": "lán",
+  "hv": "lam",
+  "strokes": 16,
+  "radical": {
+   "p": "竹",
+   "name": "trúc",
+   "vi": "tre"
+  },
+  "parts": [
+   {
+    "p": "⺮",
+    "name": "bộ trúc",
+    "vi": "tre"
+   },
+   {
+    "p": "监",
+    "name": "chữ giám",
+    "vi": "giám sát"
+   }
+  ],
+  "type": "Hình thanh",
+  "origin": "Phồn thể 籃: 竹 chỉ nghĩa, 監 (jiān) chỉ âm; nghĩa là cái giỏ, cái rổ.",
+  "phonetic": "监 (jiān) gợi âm lán",
+  "meo": "Giỏ TRE (⺮) treo cao để mọi người GIÁM sát (监) – cái RỔ. 篮球 = bóng rổ.",
+  "story": "Người ta đan một chiếc giỏ tre (⺮) treo lên cột, trọng tài đứng giám sát (监) xem ai ném bóng lọt vào. Thế là có môn 篮球 – bóng rổ!"
+ },
+ "球": {
+  "py": "qiú",
+  "hv": "cầu",
+  "strokes": 11,
+  "radical": {
+   "p": "王",
+   "name": "ngọc",
+   "vi": "ngọc (玉)"
+  },
+  "parts": [
+   {
+    "p": "王",
+    "name": "bộ ngọc",
+    "vi": "viên ngọc"
+   },
+   {
+    "p": "求",
+    "name": "chữ cầu",
+    "vi": "cầu xin, tìm kiếm"
+   }
+  ],
+  "type": "Hình thanh",
+  "origin": "Gồm 玉 (ngọc) chỉ nghĩa và 求 (qiú) chỉ âm; nghĩa gốc là ngọc đẹp, sau là vật hình cầu, quả bóng.",
+  "phonetic": "求 (qiú) gợi âm qiú",
+  "meo": "Viên NGỌC (王) tròn mà ai cũng CẦU (求) có được – quả BÓNG. 足球 = bóng đá; 打球 = chơi bóng.",
+  "story": "Trên sân, hai mươi hai cầu thủ chạy theo một quả bóng tròn như viên ngọc (王), ai cũng khao khát (求) giành lấy. Đó là 足球!"
+ },
+ "跑": {
+  "py": "pǎo",
+  "hv": "bào",
+  "strokes": 12,
+  "radical": {
+   "p": "足",
+   "name": "túc",
+   "vi": "chân"
+  },
+  "parts": [
+   {
+    "p": "𧾷",
+    "name": "bộ túc",
+    "vi": "bàn chân"
+   },
+   {
+    "p": "包",
+    "name": "chữ bao",
+    "vi": "bao, gói"
+   }
+  ],
+  "type": "Hình thanh",
+  "origin": "Gồm 足 chỉ nghĩa và 包 (bāo) chỉ âm; nghĩa gốc là cào đất (thú), nay là chạy.",
+  "phonetic": "包 (bāo) gợi âm pǎo",
+  "meo": "CHÂN (𧾷) đeo BAO (包) ba lô mà vẫn CHẠY. 跑步 = chạy bộ.",
+  "story": "Muộn giờ học, cậu bé đeo cặp (包) trên lưng, hai chân (𧾷) chạy thục mạng. Chạy nhanh như gió – 跑!"
+ },
+ "步": {
+  "py": "bù",
+  "hv": "bộ",
+  "strokes": 7,
+  "radical": {
+   "p": "止",
+   "name": "chỉ",
+   "vi": "bàn chân, dừng"
+  },
+  "parts": [
+   {
+    "p": "止",
+    "name": "bộ chỉ",
+    "vi": "bàn chân"
+   },
+   {
+    "p": "少",
+    "name": "phần dưới (bàn chân ngược, không có chấm)",
+    "vi": "bàn chân thứ hai"
+   }
+  ],
+  "type": "Hội ý",
+  "origin": "Giáp cốt văn là hai bàn chân (止) trước sau nối nhau: bước đi.",
+  "phonetic": "",
+  "meo": "Hai BÀN CHÂN trước sau nối nhau – BƯỚC. 跑步 = chạy bộ; 散步 = đi dạo. (Chú ý: phần dưới KHÔNG có chấm như 少.)",
+  "story": "Chân trên (止) bước lên, chân dưới theo sau – một BƯỚC. Hai chân cứ thế luân phiên, đi dạo (散步) hay chạy bộ (跑步) đều nhờ vậy."
+ },
+ "游": {
+  "py": "yóu",
+  "hv": "du",
+  "strokes": 12,
+  "radical": {
+   "p": "氵",
+   "name": "thủy",
+   "vi": "nước"
+  },
+  "parts": [
+   {
+    "p": "氵",
+    "name": "bộ thủy",
+    "vi": "nước"
+   },
+   {
+    "p": "方",
+    "name": "bộ phương",
+    "vi": "phương hướng"
+   },
+   {
+    "p": "𠂉",
+    "name": "nét người",
+    "vi": "lá cờ"
+   },
+   {
+    "p": "子",
+    "name": "bộ tử",
+    "vi": "đứa trẻ"
+   }
+  ],
+  "type": "Hình thanh",
+  "origin": "Gồm 氵 chỉ nghĩa và 斿 (yóu – dải cờ bay, chỉ âm); nghĩa là bơi, trôi nổi, rồi đi chơi.",
+  "phonetic": "斿 (yóu) gợi âm yóu",
+  "meo": "ĐỨA TRẺ (子) cầm CỜ (𠂉) bơi trong NƯỚC (氵) khắp bốn PHƯƠNG (方) – BƠI, DU lịch. 游泳 = bơi lội; 旅游 = du lịch.",
+  "story": "Cậu bé (子) giương lá cờ nhỏ (𠂉), bơi qua dòng sông (氵), đi khắp bốn phương (方). Vừa bơi vừa ngao DU – 游泳, 旅游!"
+ },
+ "泳": {
+  "py": "yǒng",
+  "hv": "vịnh",
+  "strokes": 8,
+  "radical": {
+   "p": "氵",
+   "name": "thủy",
+   "vi": "nước"
+  },
+  "parts": [
+   {
+    "p": "氵",
+    "name": "bộ thủy",
+    "vi": "nước"
+   },
+   {
+    "p": "永",
+    "name": "chữ vĩnh",
+    "vi": "mãi mãi, dòng nước dài"
+   }
+  ],
+  "type": "Hình thanh",
+  "origin": "Gồm 氵 chỉ nghĩa và 永 (yǒng) chỉ âm, 永 vốn cũng có hình người bơi trong dòng nước; nghĩa là bơi.",
+  "phonetic": "永 (yǒng) gợi âm yǒng",
+  "meo": "Ở trong NƯỚC (氵) MÃI (永) không chìm – BƠI. 游泳 = bơi lội.",
+  "story": "Kình ngư lặn xuống nước (氵), bơi mãi mãi (永) không biết mệt. Bơi lội – 游泳, mãi trong nước như cá!"
+ },
+ "爬": {
+  "py": "pá",
+  "hv": "ba",
+  "strokes": 8,
+  "radical": {
+   "p": "爪",
+   "name": "trảo",
+   "vi": "móng vuốt"
+  },
+  "parts": [
+   {
+    "p": "爪",
+    "name": "bộ trảo",
+    "vi": "móng vuốt"
+   },
+   {
+    "p": "巴",
+    "name": "chữ ba",
+    "vi": "con trăn, bám vào"
+   }
+  ],
+  "type": "Hình thanh",
+  "origin": "Gồm 爪 (móng) chỉ nghĩa và 巴 (bā) chỉ âm; nghĩa là bò, leo trèo.",
+  "phonetic": "巴 (bā) gợi âm pá",
+  "meo": "Dùng MÓNG VUỐT (爪) bám chặt như con TRĂN (巴) – LEO, BÒ. 爬山 = leo núi.",
+  "story": "Con trăn (巴) quấn chặt thân cây, móng vuốt (爪) của mèo bám lấy vỏ cây. Cả hai thi nhau leo lên – 爬! Cuối tuần mình đi 爬山 nhé."
+ },
+ "山": {
+  "py": "shān",
+  "hv": "sơn",
+  "strokes": 3,
+  "radical": {
+   "p": "山",
+   "name": "sơn",
+   "vi": "núi"
+  },
+  "parts": [
+   {
+    "p": "山",
+    "name": "bộ sơn",
+    "vi": "núi"
+   }
+  ],
+  "type": "Tượng hình",
+  "origin": "Hình ba ngọn núi nhô lên, ngọn giữa cao nhất.",
+  "phonetic": "",
+  "meo": "Ba đỉnh NÚI nhô lên, đỉnh giữa cao nhất. 爬山 = leo núi.",
+  "story": "Nhìn từ xa thấy ba đỉnh núi chụm lại, đỉnh giữa cao vút. Vẽ đúng như thế là có chữ SƠN – 山."
+ },
+ "乐": {
+  "py": "lè",
+  "hv": "lạc",
+  "strokes": 5,
+  "radical": {
+   "p": "丿",
+   "name": "phiệt",
+   "vi": "nét phẩy"
+  },
+  "parts": [
+   {
+    "p": "乐",
+    "name": "chữ lạc",
+    "vi": "giản hoá nguyên khối từ 樂"
+   }
+  ],
+  "type": "Giản thể quy ước",
+  "origin": "Giản thể (thảo thư hoá) của 樂, vốn là hình nhạc cụ dây trên giá gỗ (木); nghĩa gốc là âm nhạc (yuè), sau là vui (lè).",
+  "phonetic": "",
+  "meo": "Có ÂM NHẠC (yuè) thì lòng VUI (lè). 快乐 = vui vẻ; 音乐 = âm nhạc.",
+  "story": "Nhìn 乐 như cây đàn nhỏ có dây treo trên giá. Đàn vang lên (音乐 – yuè) thì ai cũng vui (快乐 – lè). Một chữ hai âm, nhạc và vui đi đôi với nhau."
+ },
+ "影": {
+  "py": "yǐng",
+  "hv": "ảnh",
+  "strokes": 15,
+  "radical": {
+   "p": "彡",
+   "name": "sam",
+   "vi": "lông, tia sáng"
+  },
+  "parts": [
+   {
+    "p": "景",
+    "name": "chữ cảnh",
+    "vi": "phong cảnh, ánh sáng"
+   },
+   {
+    "p": "彡",
+    "name": "bộ sam",
+    "vi": "vệt, tia"
+   }
+  ],
+  "type": "Hình thanh",
+  "origin": "Gồm 彡 chỉ nghĩa và 景 (jǐng – ánh sáng) chỉ âm; nghĩa là bóng.",
+  "phonetic": "景 (jǐng) gợi âm yǐng",
+  "meo": "CẢNH vật (景) dưới nắng in những VỆT (彡) đen – cái BÓNG, ẢNH. 电影 = phim; 电影院 = rạp chiếu phim.",
+  "story": "Nắng chiều chiếu lên cảnh vật (景), mỗi cái cây đổ xuống mấy vệt (彡) bóng dài. Bóng in lên màn trắng chính là 电影 – phim ảnh!"
+ },
+ "唱": {
+  "py": "chàng",
+  "hv": "xướng",
+  "strokes": 11,
+  "radical": {
+   "p": "口",
+   "name": "khẩu",
+   "vi": "cái miệng"
+  },
+  "parts": [
+   {
+    "p": "口",
+    "name": "bộ khẩu",
+    "vi": "cái miệng"
+   },
+   {
+    "p": "昌",
+    "name": "chữ xương",
+    "vi": "hưng thịnh"
+   }
+  ],
+  "type": "Hình thanh",
+  "origin": "Gồm 口 chỉ nghĩa và 昌 (chāng) chỉ âm; nghĩa là hát, xướng lên.",
+  "phonetic": "昌 (chāng) gợi âm chàng",
+  "meo": "MIỆNG (口) cất tiếng cùng hai MẶT TRỜI (昌 = 日+日) rực rỡ – HÁT vang. 唱歌 = hát.",
+  "story": "Một cái miệng (口) bên cạnh hai mặt trời (日日) chồng lên nhau – giọng hát rực rỡ như nắng. Cả quán karaoke đều phải 唱歌!"
+ },
+ "歌": {
+  "py": "gē",
+  "hv": "ca",
+  "strokes": 14,
+  "radical": {
+   "p": "欠",
+   "name": "khiếm",
+   "vi": "há miệng"
+  },
+  "parts": [
+   {
+    "p": "哥",
+    "name": "chữ ca",
+    "vi": "anh trai"
+   },
+   {
+    "p": "欠",
+    "name": "bộ khiếm",
+    "vi": "há miệng"
+   }
+  ],
+  "type": "Hình thanh",
+  "origin": "Gồm 欠 (há miệng) chỉ nghĩa và 哥 (gē) chỉ âm; nghĩa là bài hát.",
+  "phonetic": "哥 (gē) gợi âm gē",
+  "meo": "ANH TRAI (哥) HÁ MIỆNG (欠) hát – bài CA. 唱歌 = hát; 歌手 = ca sĩ.",
+  "story": "Ông anh (哥) mê hát, cứ há miệng (欠) ra là cất tiếng hát. Cả nhà gọi anh là 歌手 – ca sĩ của gia đình!"
+ },
+ "戏": {
+  "py": "xì",
+  "hv": "hí",
+  "strokes": 6,
+  "radical": {
+   "p": "戈",
+   "name": "qua",
+   "vi": "cây giáo"
+  },
+  "parts": [
+   {
+    "p": "又",
+    "name": "bộ hựu",
+    "vi": "bàn tay"
+   },
+   {
+    "p": "戈",
+    "name": "bộ qua",
+    "vi": "cây giáo"
+   }
+  ],
+  "type": "Giản thể quy ước",
+  "origin": "Giản thể của 戲 (戈 chỉ nghĩa, 䖒 chỉ âm); giản thể thay phần trái bằng 又.",
+  "phonetic": "",
+  "meo": "TAY (又) múa GIÁO (戈) trên sân khấu – diễn KỊCH, trò chơi. 游戏 = trò chơi; 京戏 = Kinh kịch.",
+  "story": "Diễn viên Kinh kịch một tay (又) cầm giáo (戈) múa may đẹp mắt. Khán giả vỗ tay rần rần – xem 戏 thật thú vị!"
+ },
+ "趣": {
+  "py": "qù",
+  "hv": "thú",
+  "strokes": 15,
+  "radical": {
+   "p": "走",
+   "name": "tẩu",
+   "vi": "chạy, đi"
+  },
+  "parts": [
+   {
+    "p": "走",
+    "name": "bộ tẩu",
+    "vi": "chạy"
+   },
+   {
+    "p": "取",
+    "name": "chữ thủ",
+    "vi": "lấy"
+   }
+  ],
+  "type": "Hình thanh",
+  "origin": "Gồm 走 chỉ nghĩa và 取 (qǔ) chỉ âm; nghĩa gốc là chạy nhanh tới, sau là hứng thú, xu hướng.",
+  "phonetic": "取 (qǔ) gợi âm qù",
+  "meo": "CHẠY (走) đi LẤY (取) thứ mình thích – HỨNG THÚ. 兴趣 = sở thích; 有趣 = thú vị.",
+  "story": "Nghe nói có buổi hòa nhạc miễn phí, cậu bé chạy (走) như bay đến lấy (取) vé. Làm điều mình thích – đó là 兴趣, sở THÍCH!"
+ },
+ "排": {
+  "py": "pái",
+  "hv": "bài",
+  "strokes": 11,
+  "radical": {
+   "p": "扌",
+   "name": "thủ",
+   "vi": "tay"
+  },
+  "parts": [
+   {
+    "p": "扌",
+    "name": "bộ thủ",
+    "vi": "tay"
+   },
+   {
+    "p": "非",
+    "name": "chữ phi",
+    "vi": "không phải, (hình hai hàng)"
+   }
+  ],
+  "type": "Hình thanh",
+  "origin": "Gồm 扌 chỉ nghĩa và 非 (fēi) chỉ âm; nghĩa gốc là đẩy ra, sau là xếp hàng.",
+  "phonetic": "非 (fēi) gợi âm pái",
+  "meo": "TAY (扌) xếp người thành hai HÀNG (非) đối diện – XẾP HÀNG. 排队 = xếp hàng; 排球 = bóng chuyền.",
+  "story": "Nhìn chữ 非 như hai hàng người đứng song song. Cô giáo dùng tay (扌) chỉnh từng em vào hàng thẳng tắp – 排队!"
+ },
+ "特": {
+  "py": "tè",
+  "hv": "đặc",
+  "strokes": 10,
+  "radical": {
+   "p": "牛",
+   "name": "ngưu",
+   "vi": "con trâu, bò"
+  },
+  "parts": [
+   {
+    "p": "牜",
+    "name": "bộ ngưu",
+    "vi": "con bò"
+   },
+   {
+    "p": "寺",
+    "name": "chữ tự",
+    "vi": "chùa"
+   }
+  ],
+  "type": "Hình thanh",
+  "origin": "Gồm 牛 chỉ nghĩa và 寺 (sì) chỉ âm; nghĩa gốc là con bò đực, sau là đặc biệt, riêng.",
+  "phonetic": "寺 (sì) gợi âm tè",
+  "meo": "Con BÒ (牜) sống trong CHÙA (寺) – thật ĐẶC biệt! 特别 = đặc biệt.",
+  "story": "Ngôi chùa (寺) trên núi nuôi một con bò (牜) biết nghe kinh. Ai đến cũng trầm trồ: con bò này 特别 quá – thật ĐẶC biệt!"
+ }
+}

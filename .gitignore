@@ -1,0 +1,11 @@
+# toolchain (JDK/SDK/Gradle cache, ~2GB) and build outputs
+.toolchain/
+**/build/
+**/.gradle/
+android/local.properties
+# release artifacts and the source textbook (copyrighted, large)
+*.apk
+*.zip
+*.pdf
+.DS_Store
+__pycache__/

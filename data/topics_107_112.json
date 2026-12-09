@@ -1,0 +1,2400 @@
+[
+ {
+  "id": 107,
+  "topic": true,
+  "title_zh": "打车和交通",
+  "title_py": "Dǎchē hé jiāotōng",
+  "title_vi": "Đi taxi và phương tiện giao thông",
+  "dialogs": [
+   {
+    "title": "(一) 打车去火车站",
+    "context": "Hành khách lên taxi ra ga Bắc Kinh để kịp chuyến tàu.",
+    "lines": [
+     {
+      "s": "乘客",
+      "zh": "师傅，去北京站。",
+      "py": "Shīfu, qù Běijīng Zhàn.",
+      "vi": "Bác tài, cho tôi đến ga Bắc Kinh."
+     },
+     {
+      "s": "司机",
+      "zh": "好的，请系好安全带。",
+      "py": "Hǎo de, qǐng jìhǎo ānquándài.",
+      "vi": "Vâng, anh thắt dây an toàn vào nhé."
+     },
+     {
+      "s": "乘客",
+      "zh": "师傅，到北京站要多长时间？",
+      "py": "Shīfu, dào Běijīng Zhàn yào duō cháng shíjiān?",
+      "vi": "Bác tài, đến ga Bắc Kinh mất bao lâu ạ?"
+     },
+     {
+      "s": "司机",
+      "zh": "不堵车的话，二十分钟左右。",
+      "py": "Bù dǔchē dehuà, èrshí fēnzhōng zuǒyòu.",
+      "vi": "Nếu không tắc đường thì khoảng hai mươi phút."
+     },
+     {
+      "s": "乘客",
+      "zh": "我九点的火车，来得及吗？",
+      "py": "Wǒ jiǔ diǎn de huǒchē, láidejí ma?",
+      "vi": "Tàu của tôi chạy lúc chín giờ, có kịp không ạ?"
+     },
+     {
+      "s": "司机",
+      "zh": "来得及，放心吧。",
+      "py": "Láidejí, fàngxīn ba.",
+      "vi": "Kịp mà, anh cứ yên tâm."
+     },
+     {
+      "s": "司机",
+      "zh": "到了。一共三十五块。",
+      "py": "Dào le. Yígòng sānshíwǔ kuài.",
+      "vi": "Đến rồi. Tổng cộng ba mươi lăm tệ."
+     },
+     {
+      "s": "乘客",
+      "zh": "可以用微信付吗？",
+      "py": "Kěyǐ yòng Wēixìn fù ma?",
+      "vi": "Trả bằng WeChat được không ạ?"
+     },
+     {
+      "s": "司机",
+      "zh": "可以，扫这个码。",
+      "py": "Kěyǐ, sǎo zhège mǎ.",
+      "vi": "Được, anh quét mã này."
+     },
+     {
+      "s": "乘客",
+      "zh": "好了，谢谢师傅！",
+      "py": "Hǎo le, xièxie shīfu!",
+      "vi": "Xong rồi, cảm ơn bác tài!"
+     }
+    ]
+   },
+   {
+    "title": "(二) 坐地铁",
+    "context": "Ở ga tàu điện ngầm, một du khách hỏi đường đến Thiên An Môn.",
+    "lines": [
+     {
+      "s": "A",
+      "zh": "请问，去天安门坐几号线？",
+      "py": "Qǐngwèn, qù Tiān'ānmén zuò jǐ hào xiàn?",
+      "vi": "Xin hỏi, đi Thiên An Môn thì đi tuyến số mấy?"
+     },
+     {
+      "s": "B",
+      "zh": "坐一号线，在天安门东站下车。",
+      "py": "Zuò yī hào xiàn, zài Tiān'ānmén Dōng zhàn xià chē.",
+      "vi": "Đi tuyến số 1, xuống ở ga Thiên An Môn Đông."
+     },
+     {
+      "s": "A",
+      "zh": "这儿是二号线，要换车吗？",
+      "py": "Zhèr shì èr hào xiàn, yào huàn chē ma?",
+      "vi": "Ở đây là tuyến số 2, có phải đổi tàu không?"
+     },
+     {
+      "s": "B",
+      "zh": "要。在建国门换一号线。",
+      "py": "Yào. Zài Jiànguómén huàn yī hào xiàn.",
+      "vi": "Có. Đổi sang tuyến số 1 ở ga Kiến Quốc Môn."
+     },
+     {
+      "s": "A",
+      "zh": "在哪儿买票？",
+      "py": "Zài nǎr mǎi piào?",
+      "vi": "Mua vé ở đâu ạ?"
+     },
+     {
+      "s": "B",
+      "zh": "不用买票，用手机扫码就可以进站。",
+      "py": "Búyòng mǎi piào, yòng shǒujī sǎo mǎ jiù kěyǐ jìn zhàn.",
+      "vi": "Không cần mua vé, quét mã bằng điện thoại là vào ga được."
+     },
+     {
+      "s": "A",
+      "zh": "太好了。坐地铁要多长时间？",
+      "py": "Tài hǎo le. Zuò dìtiě yào duō cháng shíjiān?",
+      "vi": "Tốt quá. Đi tàu điện ngầm mất bao lâu?"
+     },
+     {
+      "s": "B",
+      "zh": "大概二十多分钟。",
+      "py": "Dàgài èrshí duō fēnzhōng.",
+      "vi": "Khoảng hơn hai mươi phút."
+     },
+     {
+      "s": "A",
+      "zh": "谢谢你！",
+      "py": "Xièxie nǐ!",
+      "vi": "Cảm ơn bạn!"
+     },
+     {
+      "s": "B",
+      "zh": "不客气。",
+      "py": "Bú kèqi.",
+      "vi": "Không có gì."
+     }
+    ]
+   }
+  ],
+  "vocab": [
+   {
+    "zh": "打车",
+    "py": "dǎchē",
+    "pos": "động từ",
+    "hv": "đả xa",
+    "vi": "đi taxi, bắt taxi"
+   },
+   {
+    "zh": "交通",
+    "py": "jiāotōng",
+    "pos": "danh từ",
+    "hv": "giao thông",
+    "vi": "giao thông"
+   },
+   {
+    "zh": "师傅",
+    "py": "shīfu",
+    "pos": "danh từ",
+    "hv": "sư phó",
+    "vi": "bác tài, bác (cách gọi lịch sự tài xế, thợ)"
+   },
+   {
+    "zh": "司机",
+    "py": "sījī",
+    "pos": "danh từ",
+    "hv": "tư cơ",
+    "vi": "tài xế, lái xe"
+   },
+   {
+    "zh": "乘客",
+    "py": "chéngkè",
+    "pos": "danh từ",
+    "hv": "thừa khách",
+    "vi": "hành khách"
+   },
+   {
+    "zh": "出租车",
+    "py": "chūzūchē",
+    "pos": "danh từ",
+    "hv": "xuất tô xa",
+    "vi": "xe taxi"
+   },
+   {
+    "zh": "地铁",
+    "py": "dìtiě",
+    "pos": "danh từ",
+    "hv": "địa thiết",
+    "vi": "tàu điện ngầm"
+   },
+   {
+    "zh": "公交车",
+    "py": "gōngjiāochē",
+    "pos": "danh từ",
+    "hv": "công giao xa",
+    "vi": "xe buýt"
+   },
+   {
+    "zh": "火车站",
+    "py": "huǒchēzhàn",
+    "pos": "danh từ",
+    "hv": "hỏa xa trạm",
+    "vi": "ga tàu hỏa"
+   },
+   {
+    "zh": "站",
+    "py": "zhàn",
+    "pos": "danh từ",
+    "hv": "trạm",
+    "vi": "ga, bến, trạm"
+   },
+   {
+    "zh": "票",
+    "py": "piào",
+    "pos": "danh từ",
+    "hv": "phiếu",
+    "vi": "vé"
+   },
+   {
+    "zh": "换",
+    "py": "huàn",
+    "pos": "động từ",
+    "hv": "hoán",
+    "vi": "đổi"
+   },
+   {
+    "zh": "堵车",
+    "py": "dǔchē",
+    "pos": "động từ",
+    "hv": "đổ xa",
+    "vi": "tắc đường"
+   },
+   {
+    "zh": "停",
+    "py": "tíng",
+    "pos": "động từ",
+    "hv": "đình",
+    "vi": "dừng, đỗ"
+   },
+   {
+    "zh": "扫码",
+    "py": "sǎo mǎ",
+    "pos": "cụm từ",
+    "hv": "tảo mã",
+    "vi": "quét mã (QR)"
+   },
+   {
+    "zh": "号线",
+    "py": "hào xiàn",
+    "pos": "danh từ",
+    "hv": "hiệu tuyến",
+    "vi": "tuyến (tàu điện) số…"
+   },
+   {
+    "zh": "下车",
+    "py": "xià chē",
+    "pos": "động từ",
+    "hv": "hạ xa",
+    "vi": "xuống xe"
+   },
+   {
+    "zh": "安全带",
+    "py": "ānquándài",
+    "pos": "danh từ",
+    "hv": "an toàn đới",
+    "vi": "dây an toàn"
+   }
+  ],
+  "proper": [],
+  "patterns": [
+   {
+    "zh": "师傅，去北京大学。",
+    "py": "Shīfu, qù Běijīng Dàxué.",
+    "vi": "Bác tài ơi, cho tôi đến Đại học Bắc Kinh."
+   },
+   {
+    "zh": "去火车站怎么走？",
+    "py": "Qù huǒchēzhàn zěnme zǒu?",
+    "vi": "Đến ga tàu hỏa đi thế nào?"
+   },
+   {
+    "zh": "到天安门要多长时间？",
+    "py": "Dào Tiān'ānmén yào duō cháng shíjiān?",
+    "vi": "Đến Thiên An Môn mất bao lâu?"
+   },
+   {
+    "zh": "坐地铁去比较快。",
+    "py": "Zuò dìtiě qù bǐjiào kuài.",
+    "vi": "Đi tàu điện ngầm thì nhanh hơn."
+   },
+   {
+    "zh": "这路公交车到动物园吗？",
+    "py": "Zhè lù gōngjiāochē dào dòngwùyuán ma?",
+    "vi": "Tuyến xe buýt này có đến sở thú không?"
+   },
+   {
+    "zh": "在哪儿换车？",
+    "py": "Zài nǎr huàn chē?",
+    "vi": "Đổi xe ở đâu?"
+   },
+   {
+    "zh": "请在前面停一下。",
+    "py": "Qǐng zài qiánmiàn tíng yíxià.",
+    "vi": "Làm ơn dừng ở phía trước một chút."
+   },
+   {
+    "zh": "到了，就是这儿。",
+    "py": "Dào le, jiù shì zhèr.",
+    "vi": "Đến rồi, chính là chỗ này."
+   },
+   {
+    "zh": "多少钱？可以扫码吗？",
+    "py": "Duōshao qián? Kěyǐ sǎo mǎ ma?",
+    "vi": "Bao nhiêu tiền? Quét mã được không?"
+   },
+   {
+    "zh": "我想买一张去上海的火车票。",
+    "py": "Wǒ xiǎng mǎi yì zhāng qù Shànghǎi de huǒchēpiào.",
+    "vi": "Tôi muốn mua một vé tàu đi Thượng Hải."
+   },
+   {
+    "zh": "下一站是哪儿？",
+    "py": "Xià yí zhàn shì nǎr?",
+    "vi": "Ga tiếp theo là ga nào?"
+   },
+   {
+    "zh": "我用手机叫个车吧。",
+    "py": "Wǒ yòng shǒujī jiào ge chē ba.",
+    "vi": "Để tôi gọi xe bằng điện thoại nhé."
+   },
+   {
+    "zh": "路上堵车，可能会晚一点儿。",
+    "py": "Lùshang dǔchē, kěnéng huì wǎn yìdiǎnr.",
+    "vi": "Đường đang tắc, có thể sẽ đến muộn một chút."
+   },
+   {
+    "zh": "请系好安全带。",
+    "py": "Qǐng jìhǎo ānquándài.",
+    "vi": "Xin hãy thắt dây an toàn."
+   }
+  ],
+  "grammar": [
+   {
+    "title": "Hỏi cách thức với 怎么 + động từ",
+    "explain": "怎么 đứng trước động từ để hỏi cách làm một việc: 怎么去 (đi bằng cách nào), 怎么走 (đi đường nào). Cấu trúc: (Đi đến nơi nào) + 怎么 + động từ？",
+    "examples": [
+     {
+      "zh": "去火车站怎么走？",
+      "py": "Qù huǒchēzhàn zěnme zǒu?",
+      "vi": "Đến ga tàu hỏa đi thế nào?"
+     },
+     {
+      "zh": "我们怎么去机场？",
+      "py": "Wǒmen zěnme qù jīchǎng?",
+      "vi": "Chúng ta đi sân bay bằng gì?"
+     },
+     {
+      "zh": "这个字怎么读？",
+      "py": "Zhège zì zěnme dú?",
+      "vi": "Chữ này đọc thế nào?"
+     }
+    ]
+   },
+   {
+    "title": "Nói phương tiện: 坐/打/骑 + phương tiện + 去 + nơi",
+    "explain": "Phương tiện đứng trước động từ chính 去. Dùng 坐 với xe buýt, tàu điện, máy bay; 打车 = đi taxi; 骑 với xe đạp, xe máy. Cấu trúc: Chủ ngữ + 坐 + phương tiện + 去 + nơi chốn.",
+    "examples": [
+     {
+      "zh": "我坐地铁去学校。",
+      "py": "Wǒ zuò dìtiě qù xuéxiào.",
+      "vi": "Tôi đi tàu điện ngầm đến trường."
+     },
+     {
+      "zh": "我们打车去火车站吧。",
+      "py": "Wǒmen dǎchē qù huǒchēzhàn ba.",
+      "vi": "Chúng ta đi taxi ra ga tàu nhé."
+     },
+     {
+      "zh": "他骑自行车去上班。",
+      "py": "Tā qí zìxíngchē qù shàngbān.",
+      "vi": "Anh ấy đi xe đạp đi làm."
+     }
+    ]
+   },
+   {
+    "title": "Hỏi thời gian với 要多长时间",
+    "explain": "要 (hoặc 需要) + 多长时间 dùng để hỏi một việc mất bao lâu. Trả lời bằng khoảng thời gian: 二十分钟、半个小时、一个多小时…",
+    "examples": [
+     {
+      "zh": "坐地铁要多长时间？",
+      "py": "Zuò dìtiě yào duō cháng shíjiān?",
+      "vi": "Đi tàu điện ngầm mất bao lâu?"
+     },
+     {
+      "zh": "半个小时。",
+      "py": "Bàn ge xiǎoshí.",
+      "vi": "Nửa tiếng."
+     },
+     {
+      "zh": "从这儿到机场要一个多小时。",
+      "py": "Cóng zhèr dào jīchǎng yào yí ge duō xiǎoshí.",
+      "vi": "Từ đây ra sân bay mất hơn một tiếng."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 108,
+  "topic": true,
+  "title_zh": "在酒店",
+  "title_py": "Zài jiǔdiàn",
+  "title_vi": "Ở khách sạn",
+  "dialogs": [
+   {
+    "title": "(一) 办理入住",
+    "context": "Khách người Việt đến quầy lễ tân nhận phòng đã đặt trên mạng.",
+    "lines": [
+     {
+      "s": "前台",
+      "zh": "您好，欢迎光临！",
+      "py": "Nín hǎo, huānyíng guānglín!",
+      "vi": "Xin chào, chào mừng quý khách!"
+     },
+     {
+      "s": "客人",
+      "zh": "你好，我在网上订了一个房间，我叫阮明。",
+      "py": "Nǐ hǎo, wǒ zài wǎngshang dìngle yí ge fángjiān, wǒ jiào Ruǎn Míng.",
+      "vi": "Chào bạn, tôi đã đặt một phòng trên mạng, tôi tên là Nguyễn Minh."
+     },
+     {
+      "s": "前台",
+      "zh": "好的，请出示一下您的护照。",
+      "py": "Hǎo de, qǐng chūshì yíxià nín de hùzhào.",
+      "vi": "Vâng, xin anh cho xem hộ chiếu."
+     },
+     {
+      "s": "客人",
+      "zh": "给你。",
+      "py": "Gěi nǐ.",
+      "vi": "Đây ạ."
+     },
+     {
+      "s": "前台",
+      "zh": "您订的是大床房，住三个晚上，对吗？",
+      "py": "Nín dìng de shì dàchuángfáng, zhù sān ge wǎnshang, duì ma?",
+      "vi": "Anh đặt phòng giường đôi, ở ba đêm, đúng không ạ?"
+     },
+     {
+      "s": "客人",
+      "zh": "对。含早餐吗？",
+      "py": "Duì. Hán zǎocān ma?",
+      "vi": "Đúng. Có bao gồm bữa sáng không?"
+     },
+     {
+      "s": "前台",
+      "zh": "含早餐。早餐在二楼，七点到十点。",
+      "py": "Hán zǎocān. Zǎocān zài èr lóu, qī diǎn dào shí diǎn.",
+      "vi": "Có ạ. Bữa sáng ở tầng hai, từ bảy giờ đến mười giờ."
+     },
+     {
+      "s": "客人",
+      "zh": "退房是几点？",
+      "py": "Tuì fáng shì jǐ diǎn?",
+      "vi": "Mấy giờ trả phòng?"
+     },
+     {
+      "s": "前台",
+      "zh": "中午十二点以前。这是您的房卡，房间在八楼。",
+      "py": "Zhōngwǔ shí'èr diǎn yǐqián. Zhè shì nín de fángkǎ, fángjiān zài bā lóu.",
+      "vi": "Trước mười hai giờ trưa. Đây là thẻ phòng của anh, phòng ở tầng tám."
+     },
+     {
+      "s": "客人",
+      "zh": "谢谢！",
+      "py": "Xièxie!",
+      "vi": "Cảm ơn!"
+     }
+    ]
+   },
+   {
+    "title": "(二) 打电话到前台",
+    "context": "Khách gọi điện xuống lễ tân báo điều hòa hỏng, xin thêm khăn và nhờ gọi taxi.",
+    "lines": [
+     {
+      "s": "前台",
+      "zh": "您好，前台。",
+      "py": "Nín hǎo, qiántái.",
+      "vi": "Xin chào, lễ tân xin nghe."
+     },
+     {
+      "s": "客人",
+      "zh": "你好，我是八零六房间。房间的空调坏了。",
+      "py": "Nǐ hǎo, wǒ shì bā líng liù fángjiān. Fángjiān de kōngtiáo huài le.",
+      "vi": "Chào bạn, tôi ở phòng 806. Điều hòa trong phòng bị hỏng rồi."
+     },
+     {
+      "s": "前台",
+      "zh": "不好意思，我们马上派人去看看。",
+      "py": "Bù hǎoyìsi, wǒmen mǎshàng pài rén qù kànkan.",
+      "vi": "Xin lỗi anh, chúng tôi sẽ cử người lên xem ngay."
+     },
+     {
+      "s": "客人",
+      "zh": "好的。还有，能再给我两条毛巾吗？",
+      "py": "Hǎo de. Háiyǒu, néng zài gěi wǒ liǎng tiáo máojīn ma?",
+      "vi": "Được. Còn nữa, có thể cho tôi thêm hai cái khăn không?"
+     },
+     {
+      "s": "前台",
+      "zh": "没问题，一会儿给您送过去。",
+      "py": "Méi wèntí, yíhuìr gěi nín sòng guòqu.",
+      "vi": "Không vấn đề gì, lát nữa chúng tôi mang lên cho anh."
+     },
+     {
+      "s": "客人",
+      "zh": "谢谢。明天我十一点退房，可以帮我叫一辆出租车吗？",
+      "py": "Xièxie. Míngtiān wǒ shíyī diǎn tuì fáng, kěyǐ bāng wǒ jiào yí liàng chūzūchē ma?",
+      "vi": "Cảm ơn. Mai tôi trả phòng lúc mười một giờ, có thể gọi giúp tôi một chiếc taxi không?"
+     },
+     {
+      "s": "前台",
+      "zh": "可以。您要去哪儿？",
+      "py": "Kěyǐ. Nín yào qù nǎr?",
+      "vi": "Được ạ. Anh muốn đi đâu?"
+     },
+     {
+      "s": "客人",
+      "zh": "去机场。",
+      "py": "Qù jīchǎng.",
+      "vi": "Ra sân bay."
+     },
+     {
+      "s": "前台",
+      "zh": "好的，没问题。",
+      "py": "Hǎo de, méi wèntí.",
+      "vi": "Vâng, không vấn đề gì ạ."
+     }
+    ]
+   }
+  ],
+  "vocab": [
+   {
+    "zh": "酒店",
+    "py": "jiǔdiàn",
+    "pos": "danh từ",
+    "hv": "tửu điếm",
+    "vi": "khách sạn"
+   },
+   {
+    "zh": "前台",
+    "py": "qiántái",
+    "pos": "danh từ",
+    "hv": "tiền đài",
+    "vi": "quầy lễ tân"
+   },
+   {
+    "zh": "订",
+    "py": "dìng",
+    "pos": "động từ",
+    "hv": "đính",
+    "vi": "đặt (trước)"
+   },
+   {
+    "zh": "房间",
+    "py": "fángjiān",
+    "pos": "danh từ",
+    "hv": "phòng gian",
+    "vi": "phòng"
+   },
+   {
+    "zh": "空",
+    "py": "kòng",
+    "pos": "tính từ",
+    "hv": "không",
+    "vi": "trống, còn chỗ"
+   },
+   {
+    "zh": "标准间",
+    "py": "biāozhǔnjiān",
+    "pos": "danh từ",
+    "hv": "tiêu chuẩn gian",
+    "vi": "phòng tiêu chuẩn (thường hai giường đơn)"
+   },
+   {
+    "zh": "大床房",
+    "py": "dàchuángfáng",
+    "pos": "danh từ",
+    "hv": "đại sàng phòng",
+    "vi": "phòng giường đôi"
+   },
+   {
+    "zh": "护照",
+    "py": "hùzhào",
+    "pos": "danh từ",
+    "hv": "hộ chiếu",
+    "vi": "hộ chiếu"
+   },
+   {
+    "zh": "早餐",
+    "py": "zǎocān",
+    "pos": "danh từ",
+    "hv": "tảo xan",
+    "vi": "bữa sáng"
+   },
+   {
+    "zh": "含",
+    "py": "hán",
+    "pos": "động từ",
+    "hv": "hàm",
+    "vi": "bao gồm"
+   },
+   {
+    "zh": "房卡",
+    "py": "fángkǎ",
+    "pos": "danh từ",
+    "hv": "phòng tạp",
+    "vi": "thẻ phòng"
+   },
+   {
+    "zh": "退房",
+    "py": "tuì fáng",
+    "pos": "động từ",
+    "hv": "thoái phòng",
+    "vi": "trả phòng"
+   },
+   {
+    "zh": "空调",
+    "py": "kōngtiáo",
+    "pos": "danh từ",
+    "hv": "không điều",
+    "vi": "điều hòa"
+   },
+   {
+    "zh": "坏",
+    "py": "huài",
+    "pos": "tính từ",
+    "hv": "hoại",
+    "vi": "hỏng"
+   },
+   {
+    "zh": "毛巾",
+    "py": "máojīn",
+    "pos": "danh từ",
+    "hv": "mao cân",
+    "vi": "khăn mặt, khăn tắm"
+   },
+   {
+    "zh": "行李",
+    "py": "xíngli",
+    "pos": "danh từ",
+    "hv": "hành lý",
+    "vi": "hành lý"
+   },
+   {
+    "zh": "楼",
+    "py": "lóu",
+    "pos": "danh từ",
+    "hv": "lâu",
+    "vi": "tầng; tòa nhà"
+   },
+   {
+    "zh": "密码",
+    "py": "mìmǎ",
+    "pos": "danh từ",
+    "hv": "mật mã",
+    "vi": "mật khẩu"
+   }
+  ],
+  "proper": [],
+  "patterns": [
+   {
+    "zh": "我想订一个房间。",
+    "py": "Wǒ xiǎng dìng yí ge fángjiān.",
+    "vi": "Tôi muốn đặt một phòng."
+   },
+   {
+    "zh": "有空房间吗？",
+    "py": "Yǒu kòng fángjiān ma?",
+    "vi": "Còn phòng trống không?"
+   },
+   {
+    "zh": "一个晚上多少钱？",
+    "py": "Yí ge wǎnshang duōshao qián?",
+    "vi": "Một đêm bao nhiêu tiền?"
+   },
+   {
+    "zh": "我要一个标准间，住两个晚上。",
+    "py": "Wǒ yào yí ge biāozhǔnjiān, zhù liǎng ge wǎnshang.",
+    "vi": "Tôi lấy một phòng tiêu chuẩn, ở hai đêm."
+   },
+   {
+    "zh": "我在网上订了房间，我姓王。",
+    "py": "Wǒ zài wǎngshang dìngle fángjiān, wǒ xìng Wáng.",
+    "vi": "Tôi đã đặt phòng trên mạng, tôi họ Vương."
+   },
+   {
+    "zh": "请出示一下您的护照。",
+    "py": "Qǐng chūshì yíxià nín de hùzhào.",
+    "vi": "Xin anh/chị cho xem hộ chiếu."
+   },
+   {
+    "zh": "含早餐吗？",
+    "py": "Hán zǎocān ma?",
+    "vi": "Có bao gồm bữa sáng không?"
+   },
+   {
+    "zh": "早餐几点开始？",
+    "py": "Zǎocān jǐ diǎn kāishǐ?",
+    "vi": "Bữa sáng bắt đầu lúc mấy giờ?"
+   },
+   {
+    "zh": "WiFi密码是多少？",
+    "py": "WiFi mìmǎ shì duōshao?",
+    "vi": "Mật khẩu WiFi là bao nhiêu?"
+   },
+   {
+    "zh": "房间的空调坏了。",
+    "py": "Fángjiān de kōngtiáo huài le.",
+    "vi": "Điều hòa trong phòng bị hỏng rồi."
+   },
+   {
+    "zh": "能再给我两条毛巾吗？",
+    "py": "Néng zài gěi wǒ liǎng tiáo máojīn ma?",
+    "vi": "Có thể cho tôi thêm hai cái khăn không?"
+   },
+   {
+    "zh": "几点退房？",
+    "py": "Jǐ diǎn tuì fáng?",
+    "vi": "Mấy giờ phải trả phòng?"
+   },
+   {
+    "zh": "你好，我要退房。",
+    "py": "Nǐ hǎo, wǒ yào tuì fáng.",
+    "vi": "Chào bạn, tôi muốn trả phòng."
+   },
+   {
+    "zh": "可以帮我叫一辆出租车吗？",
+    "py": "Kěyǐ bāng wǒ jiào yí liàng chūzūchē ma?",
+    "vi": "Có thể gọi giúp tôi một chiếc taxi không?"
+   },
+   {
+    "zh": "行李可以放在这儿吗？",
+    "py": "Xíngli kěyǐ fàng zài zhèr ma?",
+    "vi": "Hành lý có thể để ở đây không?"
+   }
+  ],
+  "grammar": [
+   {
+    "title": "Phân biệt 想 và 要",
+    "explain": "想 = muốn, mong muốn (nhẹ nhàng, lịch sự). 要 = muốn, cần (dứt khoát, hay dùng khi gọi món, chọn đồ, yêu cầu). Phủ định \"không muốn\" thường dùng 不想, không dùng 不要 (不要 = đừng).",
+    "examples": [
+     {
+      "zh": "我想订一个房间。",
+      "py": "Wǒ xiǎng dìng yí ge fángjiān.",
+      "vi": "Tôi muốn đặt một phòng."
+     },
+     {
+      "zh": "我要一个大床房。",
+      "py": "Wǒ yào yí ge dàchuángfáng.",
+      "vi": "Tôi lấy một phòng giường đôi."
+     },
+     {
+      "zh": "我不想喝咖啡。",
+      "py": "Wǒ bù xiǎng hē kāfēi.",
+      "vi": "Tôi không muốn uống cà phê."
+     }
+    ]
+   },
+   {
+    "title": "了: hoàn thành và thay đổi trạng thái",
+    "explain": "了 sau động từ biểu thị hành động đã hoàn thành (订了房间). 了 cuối câu sau tính từ biểu thị tình trạng đã thay đổi (坏了 = đã bị hỏng).",
+    "examples": [
+     {
+      "zh": "我在网上订了房间。",
+      "py": "Wǒ zài wǎngshang dìngle fángjiān.",
+      "vi": "Tôi đã đặt phòng trên mạng."
+     },
+     {
+      "zh": "空调坏了。",
+      "py": "Kōngtiáo huài le.",
+      "vi": "Điều hòa hỏng rồi."
+     },
+     {
+      "zh": "他已经退房了。",
+      "py": "Tā yǐjīng tuì fáng le.",
+      "vi": "Anh ấy đã trả phòng rồi."
+     }
+    ]
+   },
+   {
+    "title": "Nhờ vả lịch sự với 能/可以…吗？",
+    "explain": "Dùng 能…吗？ hoặc 可以…吗？ để đưa ra yêu cầu một cách lịch sự. Có thể thêm 帮我 (giúp tôi) trước động từ.",
+    "examples": [
+     {
+      "zh": "能再给我两条毛巾吗？",
+      "py": "Néng zài gěi wǒ liǎng tiáo máojīn ma?",
+      "vi": "Có thể cho tôi thêm hai cái khăn không?"
+     },
+     {
+      "zh": "可以帮我叫一辆出租车吗？",
+      "py": "Kěyǐ bāng wǒ jiào yí liàng chūzūchē ma?",
+      "vi": "Có thể gọi giúp tôi một chiếc taxi không?"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 109,
+  "topic": true,
+  "title_zh": "打电话",
+  "title_py": "Dǎ diànhuà",
+  "title_vi": "Gọi điện thoại",
+  "dialogs": [
+   {
+    "title": "(一) 他不在",
+    "context": "Gọi điện tìm giám đốc Vương nhưng ông ấy đi vắng, nhờ người nghe máy nhắn lại.",
+    "lines": [
+     {
+      "s": "A",
+      "zh": "喂，你好！请问王经理在吗？",
+      "py": "Wéi, nǐ hǎo! Qǐngwèn Wáng jīnglǐ zài ma?",
+      "vi": "Alô, xin chào! Xin hỏi giám đốc Vương có ở đó không ạ?"
+     },
+     {
+      "s": "B",
+      "zh": "他不在，出去了。请问您是哪位？",
+      "py": "Tā bú zài, chūqu le. Qǐngwèn nín shì nǎ wèi?",
+      "vi": "Ông ấy không có ở đây, ra ngoài rồi. Xin hỏi ai đấy ạ?"
+     },
+     {
+      "s": "A",
+      "zh": "我是他的朋友，叫阮文南。他什么时候回来？",
+      "py": "Wǒ shì tā de péngyou, jiào Ruǎn Wénnán. Tā shénme shíhou huílai?",
+      "vi": "Tôi là bạn của ông ấy, tên là Nguyễn Văn Nam. Khi nào ông ấy về?"
+     },
+     {
+      "s": "B",
+      "zh": "大概四点回来。您要留言吗？",
+      "py": "Dàgài sì diǎn huílai. Nín yào liúyán ma?",
+      "vi": "Khoảng bốn giờ sẽ về. Anh có muốn để lại lời nhắn không?"
+     },
+     {
+      "s": "A",
+      "zh": "请他给我回个电话。",
+      "py": "Qǐng tā gěi wǒ huí ge diànhuà.",
+      "vi": "Nhờ ông ấy gọi lại cho tôi."
+     },
+     {
+      "s": "B",
+      "zh": "好的。您的手机号是多少？",
+      "py": "Hǎo de. Nín de shǒujīhào shì duōshao?",
+      "vi": "Vâng. Số điện thoại của anh là bao nhiêu?"
+     },
+     {
+      "s": "A",
+      "zh": "一三九一二三四五六七八。",
+      "py": "Yāo sān jiǔ yāo èr sān sì wǔ liù qī bā.",
+      "vi": "139 1234 5678."
+     },
+     {
+      "s": "B",
+      "zh": "一三九一二三四五六七八，对吗？",
+      "py": "Yāo sān jiǔ yāo èr sān sì wǔ liù qī bā, duì ma?",
+      "vi": "139 1234 5678, đúng không ạ?"
+     },
+     {
+      "s": "A",
+      "zh": "对，谢谢您！",
+      "py": "Duì, xièxie nín!",
+      "vi": "Đúng rồi, cảm ơn chị!"
+     },
+     {
+      "s": "B",
+      "zh": "不客气，再见！",
+      "py": "Bú kèqi, zàijiàn!",
+      "vi": "Không có gì, chào anh!"
+     }
+    ]
+   },
+   {
+    "title": "(二) 约朋友吃饭",
+    "context": "Gọi điện rủ bạn đi ăn lẩu cuối tuần và hẹn kết bạn WeChat.",
+    "lines": [
+     {
+      "s": "A",
+      "zh": "喂，小林，你现在方便说话吗？",
+      "py": "Wéi, Xiǎo Lín, nǐ xiànzài fāngbiàn shuōhuà ma?",
+      "vi": "Alô, Tiểu Lâm, giờ cậu tiện nói chuyện không?"
+     },
+     {
+      "s": "B",
+      "zh": "方便，什么事？",
+      "py": "Fāngbiàn, shénme shì?",
+      "vi": "Tiện, có chuyện gì thế?"
+     },
+     {
+      "s": "A",
+      "zh": "这个周六你有空吗？我们一起去吃火锅吧。",
+      "py": "Zhège zhōuliù nǐ yǒu kòng ma? Wǒmen yìqǐ qù chī huǒguō ba.",
+      "vi": "Thứ bảy này cậu rảnh không? Chúng mình cùng đi ăn lẩu nhé."
+     },
+     {
+      "s": "B",
+      "zh": "好啊！几点？在哪儿见？",
+      "py": "Hǎo a! Jǐ diǎn? Zài nǎr jiàn?",
+      "vi": "Hay đấy! Mấy giờ? Gặp ở đâu?"
+     },
+     {
+      "s": "A",
+      "zh": "晚上六点，在学校门口见，怎么样？",
+      "py": "Wǎnshang liù diǎn, zài xuéxiào ménkǒu jiàn, zěnmeyàng?",
+      "vi": "Sáu giờ tối, gặp ở cổng trường, được không?"
+     },
+     {
+      "s": "B",
+      "zh": "没问题。我还没有你的微信，我们加个微信吧。",
+      "py": "Méi wèntí. Wǒ hái méiyǒu nǐ de Wēixìn, wǒmen jiā ge Wēixìn ba.",
+      "vi": "Không vấn đề. Mình chưa có WeChat của cậu, kết bạn WeChat đi."
+     },
+     {
+      "s": "A",
+      "zh": "好，我的微信号就是我的手机号。",
+      "py": "Hǎo, wǒ de Wēixìnhào jiù shì wǒ de shǒujīhào.",
+      "vi": "Ừ, WeChat của mình chính là số điện thoại của mình."
+     },
+     {
+      "s": "B",
+      "zh": "好的，我加你。周六见！",
+      "py": "Hǎo de, wǒ jiā nǐ. Zhōuliù jiàn!",
+      "vi": "Ok, mình sẽ kết bạn với cậu. Hẹn thứ bảy nhé!"
+     },
+     {
+      "s": "A",
+      "zh": "周六见！",
+      "py": "Zhōuliù jiàn!",
+      "vi": "Hẹn thứ bảy!"
+     }
+    ]
+   }
+  ],
+  "vocab": [
+   {
+    "zh": "打电话",
+    "py": "dǎ diànhuà",
+    "pos": "cụm từ",
+    "hv": "đả điện thoại",
+    "vi": "gọi điện thoại"
+   },
+   {
+    "zh": "喂",
+    "py": "wéi",
+    "pos": "thán từ",
+    "hv": "uy",
+    "vi": "alô (khi nghe/gọi điện)"
+   },
+   {
+    "zh": "手机",
+    "py": "shǒujī",
+    "pos": "danh từ",
+    "hv": "thủ cơ",
+    "vi": "điện thoại di động"
+   },
+   {
+    "zh": "号码",
+    "py": "hàomǎ",
+    "pos": "danh từ",
+    "hv": "hiệu mã",
+    "vi": "số (điện thoại, phòng…)"
+   },
+   {
+    "zh": "留言",
+    "py": "liúyán",
+    "pos": "động từ",
+    "hv": "lưu ngôn",
+    "vi": "để lại lời nhắn"
+   },
+   {
+    "zh": "回电话",
+    "py": "huí diànhuà",
+    "pos": "cụm từ",
+    "hv": "hồi điện thoại",
+    "vi": "gọi lại"
+   },
+   {
+    "zh": "方便",
+    "py": "fāngbiàn",
+    "pos": "tính từ",
+    "hv": "phương tiện",
+    "vi": "tiện, thuận tiện"
+   },
+   {
+    "zh": "有空",
+    "py": "yǒu kòng",
+    "pos": "cụm từ",
+    "hv": "hữu không",
+    "vi": "rảnh, có thời gian"
+   },
+   {
+    "zh": "打错",
+    "py": "dǎcuò",
+    "pos": "động từ",
+    "hv": "đả thác",
+    "vi": "gọi nhầm (số)"
+   },
+   {
+    "zh": "信号",
+    "py": "xìnhào",
+    "pos": "danh từ",
+    "hv": "tín hiệu",
+    "vi": "tín hiệu, sóng (điện thoại)"
+   },
+   {
+    "zh": "清楚",
+    "py": "qīngchu",
+    "pos": "tính từ",
+    "hv": "thanh sở",
+    "vi": "rõ ràng"
+   },
+   {
+    "zh": "遍",
+    "py": "biàn",
+    "pos": "lượng từ",
+    "hv": "biến",
+    "vi": "lần, lượt (từ đầu đến cuối)"
+   },
+   {
+    "zh": "见",
+    "py": "jiàn",
+    "pos": "động từ",
+    "hv": "kiến",
+    "vi": "gặp"
+   },
+   {
+    "zh": "微信",
+    "py": "Wēixìn",
+    "pos": "danh từ",
+    "hv": "vi tín",
+    "vi": "WeChat"
+   },
+   {
+    "zh": "加",
+    "py": "jiā",
+    "pos": "động từ",
+    "hv": "gia",
+    "vi": "thêm; kết bạn (trên mạng xã hội)"
+   },
+   {
+    "zh": "发",
+    "py": "fā",
+    "pos": "động từ",
+    "hv": "phát",
+    "vi": "gửi (tin nhắn)"
+   },
+   {
+    "zh": "哪位",
+    "py": "nǎ wèi",
+    "pos": "đại từ",
+    "hv": "na vị",
+    "vi": "vị nào, ai (lịch sự)"
+   },
+   {
+    "zh": "经理",
+    "py": "jīnglǐ",
+    "pos": "danh từ",
+    "hv": "kinh lý",
+    "vi": "giám đốc, quản lý"
+   }
+  ],
+  "proper": [],
+  "patterns": [
+   {
+    "zh": "喂，你好！请问是李老师吗？",
+    "py": "Wéi, nǐ hǎo! Qǐngwèn shì Lǐ lǎoshī ma?",
+    "vi": "Alô, xin chào! Xin hỏi có phải thầy Lý không ạ?"
+   },
+   {
+    "zh": "我是小阮。",
+    "py": "Wǒ shì Xiǎo Ruǎn.",
+    "vi": "Em là Nguyễn đây ạ."
+   },
+   {
+    "zh": "你现在方便说话吗？",
+    "py": "Nǐ xiànzài fāngbiàn shuōhuà ma?",
+    "vi": "Bây giờ bạn có tiện nói chuyện không?"
+   },
+   {
+    "zh": "他不在，你要留言吗？",
+    "py": "Tā bú zài, nǐ yào liúyán ma?",
+    "vi": "Anh ấy không có ở đây, bạn có muốn để lại lời nhắn không?"
+   },
+   {
+    "zh": "你打错了。",
+    "py": "Nǐ dǎcuò le.",
+    "vi": "Bạn gọi nhầm số rồi."
+   },
+   {
+    "zh": "你的手机号是多少？",
+    "py": "Nǐ de shǒujīhào shì duōshao?",
+    "vi": "Số điện thoại của bạn là bao nhiêu?"
+   },
+   {
+    "zh": "请你再说一遍。",
+    "py": "Qǐng nǐ zài shuō yí biàn.",
+    "vi": "Bạn làm ơn nói lại một lần nữa."
+   },
+   {
+    "zh": "我听不清楚，信号不好。",
+    "py": "Wǒ tīng bu qīngchu, xìnhào bù hǎo.",
+    "vi": "Tôi nghe không rõ, sóng yếu quá."
+   },
+   {
+    "zh": "我们明天几点见？",
+    "py": "Wǒmen míngtiān jǐ diǎn jiàn?",
+    "vi": "Ngày mai chúng ta gặp nhau lúc mấy giờ?"
+   },
+   {
+    "zh": "明天下午三点，怎么样？",
+    "py": "Míngtiān xiàwǔ sān diǎn, zěnmeyàng?",
+    "vi": "Ba giờ chiều mai, được không?"
+   },
+   {
+    "zh": "不好意思，明天我没空。",
+    "py": "Bù hǎoyìsi, míngtiān wǒ méi kòng.",
+    "vi": "Xin lỗi, ngày mai tôi không rảnh."
+   },
+   {
+    "zh": "我们加个微信吧。",
+    "py": "Wǒmen jiā ge Wēixìn ba.",
+    "vi": "Chúng ta kết bạn WeChat nhé."
+   },
+   {
+    "zh": "我扫你还是你扫我？",
+    "py": "Wǒ sǎo nǐ háishi nǐ sǎo wǒ?",
+    "vi": "Tôi quét mã của bạn hay bạn quét mã của tôi?"
+   },
+   {
+    "zh": "到了给我发微信。",
+    "py": "Dàole gěi wǒ fā Wēixìn.",
+    "vi": "Đến nơi thì nhắn WeChat cho tôi nhé."
+   },
+   {
+    "zh": "我一会儿给你回电话。",
+    "py": "Wǒ yíhuìr gěi nǐ huí diànhuà.",
+    "vi": "Lát nữa tôi gọi lại cho bạn."
+   }
+  ],
+  "grammar": [
+   {
+    "title": "Cách đọc số điện thoại",
+    "explain": "Số điện thoại, số phòng, số xe đọc từng chữ số một. Số 1 thường đọc là yāo (để không nhầm với 七 qī), số 0 đọc là líng.",
+    "examples": [
+     {
+      "zh": "我的手机号是一三八零零一二三四五六。",
+      "py": "Wǒ de shǒujīhào shì yāo sān bā líng líng yāo èr sān sì wǔ liù.",
+      "vi": "Số điện thoại của tôi là 138 0012 3456."
+     },
+     {
+      "zh": "我住八零一房间。",
+      "py": "Wǒ zhù bā líng yāo fángjiān.",
+      "vi": "Tôi ở phòng 801."
+     }
+    ]
+   },
+   {
+    "title": "给 + người + động từ",
+    "explain": "给 làm giới từ, đưa ra đối tượng nhận hành động: 给我打电话 (gọi điện cho tôi), 给你发微信 (nhắn WeChat cho bạn). Cấu trúc: Chủ ngữ + 给 + người + động từ + tân ngữ.",
+    "examples": [
+     {
+      "zh": "晚上给我打电话吧。",
+      "py": "Wǎnshang gěi wǒ dǎ diànhuà ba.",
+      "vi": "Tối gọi điện cho tôi nhé."
+     },
+     {
+      "zh": "我给你发微信。",
+      "py": "Wǒ gěi nǐ fā Wēixìn.",
+      "vi": "Tôi nhắn WeChat cho bạn."
+     },
+     {
+      "zh": "请他给我回个电话。",
+      "py": "Qǐng tā gěi wǒ huí ge diànhuà.",
+      "vi": "Nhờ anh ấy gọi lại cho tôi."
+     }
+    ]
+   },
+   {
+    "title": "Bổ ngữ kết quả: 打错、听清楚",
+    "explain": "Sau động từ có thể thêm tính từ/động từ chỉ kết quả: 打错 (gọi nhầm), 听清楚 (nghe rõ). Phủ định dạng không thể: động từ + 不 + kết quả (听不清楚 = nghe không rõ).",
+    "examples": [
+     {
+      "zh": "对不起，我打错了。",
+      "py": "Duìbuqǐ, wǒ dǎcuò le.",
+      "vi": "Xin lỗi, tôi gọi nhầm số."
+     },
+     {
+      "zh": "我听不清楚，你大声一点儿。",
+      "py": "Wǒ tīng bu qīngchu, nǐ dà shēng yìdiǎnr.",
+      "vi": "Tôi nghe không rõ, bạn nói to lên một chút."
+     },
+     {
+      "zh": "你听清楚了吗？",
+      "py": "Nǐ tīng qīngchu le ma?",
+      "vi": "Bạn nghe rõ chưa?"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 110,
+  "topic": true,
+  "title_zh": "看病",
+  "title_py": "Kàn bìng",
+  "title_vi": "Đi khám bệnh",
+  "dialogs": [
+   {
+    "title": "(一) 在医院",
+    "context": "Một sinh viên bị cảm đi khám bác sĩ.",
+    "lines": [
+     {
+      "s": "医生",
+      "zh": "你怎么了？哪儿不舒服？",
+      "py": "Nǐ zěnme le? Nǎr bù shūfu?",
+      "vi": "Em bị làm sao? Khó chịu ở đâu?"
+     },
+     {
+      "s": "病人",
+      "zh": "我头疼，嗓子也疼。",
+      "py": "Wǒ tóu téng, sǎngzi yě téng.",
+      "vi": "Em đau đầu, họng cũng đau."
+     },
+     {
+      "s": "医生",
+      "zh": "发烧吗？",
+      "py": "Fāshāo ma?",
+      "vi": "Có sốt không?"
+     },
+     {
+      "s": "病人",
+      "zh": "昨天晚上有点儿发烧。",
+      "py": "Zuótiān wǎnshang yǒudiǎnr fāshāo.",
+      "vi": "Tối qua em hơi sốt."
+     },
+     {
+      "s": "医生",
+      "zh": "我先给你量一下体温。……三十八度，你感冒了。",
+      "py": "Wǒ xiān gěi nǐ liáng yíxià tǐwēn. …… Sānshíbā dù, nǐ gǎnmào le.",
+      "vi": "Để tôi đo nhiệt độ cho em trước. … 38 độ, em bị cảm rồi."
+     },
+     {
+      "s": "病人",
+      "zh": "要打针吗？",
+      "py": "Yào dǎzhēn ma?",
+      "vi": "Có phải tiêm không ạ?"
+     },
+     {
+      "s": "医生",
+      "zh": "不用打针，吃点儿药就行。",
+      "py": "Búyòng dǎzhēn, chī diǎnr yào jiù xíng.",
+      "vi": "Không cần tiêm, uống ít thuốc là được."
+     },
+     {
+      "s": "病人",
+      "zh": "这个药怎么吃？",
+      "py": "Zhège yào zěnme chī?",
+      "vi": "Thuốc này uống thế nào ạ?"
+     },
+     {
+      "s": "医生",
+      "zh": "一天三次，一次一片，饭后吃。多喝水，多休息。",
+      "py": "Yì tiān sān cì, yí cì yí piàn, fàn hòu chī. Duō hē shuǐ, duō xiūxi.",
+      "vi": "Một ngày ba lần, mỗi lần một viên, uống sau bữa ăn. Uống nhiều nước, nghỉ ngơi nhiều vào."
+     },
+     {
+      "s": "病人",
+      "zh": "好的，谢谢医生！",
+      "py": "Hǎo de, xièxie yīshēng!",
+      "vi": "Vâng, cảm ơn bác sĩ!"
+     }
+    ]
+   },
+   {
+    "title": "(二) 在药店",
+    "context": "Một khách hàng bị đau bụng đi mua thuốc ở hiệu thuốc.",
+    "lines": [
+     {
+      "s": "店员",
+      "zh": "您好，您要买什么药？",
+      "py": "Nín hǎo, nín yào mǎi shénme yào?",
+      "vi": "Xin chào, anh muốn mua thuốc gì?"
+     },
+     {
+      "s": "顾客",
+      "zh": "我有点儿拉肚子，有什么药吗？",
+      "py": "Wǒ yǒudiǎnr lā dùzi, yǒu shénme yào ma?",
+      "vi": "Tôi hơi bị tiêu chảy, có thuốc gì không?"
+     },
+     {
+      "s": "店员",
+      "zh": "拉了几天了？",
+      "py": "Lāle jǐ tiān le?",
+      "vi": "Bị mấy ngày rồi?"
+     },
+     {
+      "s": "顾客",
+      "zh": "从昨天开始的。",
+      "py": "Cóng zuótiān kāishǐ de.",
+      "vi": "Từ hôm qua."
+     },
+     {
+      "s": "店员",
+      "zh": "那您吃这个吧，一天两次，一次两粒。",
+      "py": "Nà nín chī zhège ba, yì tiān liǎng cì, yí cì liǎng lì.",
+      "vi": "Vậy anh uống thuốc này nhé, một ngày hai lần, mỗi lần hai viên."
+     },
+     {
+      "s": "顾客",
+      "zh": "多少钱一盒？",
+      "py": "Duōshao qián yì hé?",
+      "vi": "Bao nhiêu tiền một hộp?"
+     },
+     {
+      "s": "店员",
+      "zh": "二十八块。最近别吃辣的，也别喝冰水。",
+      "py": "Èrshíbā kuài. Zuìjìn bié chī là de, yě bié hē bīng shuǐ.",
+      "vi": "Hai mươi tám tệ. Mấy hôm này đừng ăn cay, cũng đừng uống nước đá."
+     },
+     {
+      "s": "顾客",
+      "zh": "好的，我知道了。可以用支付宝吗？",
+      "py": "Hǎo de, wǒ zhīdào le. Kěyǐ yòng Zhīfùbǎo ma?",
+      "vi": "Vâng, tôi biết rồi. Trả bằng Alipay được không?"
+     },
+     {
+      "s": "店员",
+      "zh": "可以，扫这儿。",
+      "py": "Kěyǐ, sǎo zhèr.",
+      "vi": "Được, anh quét ở đây."
+     }
+    ]
+   }
+  ],
+  "vocab": [
+   {
+    "zh": "看病",
+    "py": "kàn bìng",
+    "pos": "động từ",
+    "hv": "khán bệnh",
+    "vi": "khám bệnh, đi khám bệnh"
+   },
+   {
+    "zh": "医生",
+    "py": "yīshēng",
+    "pos": "danh từ",
+    "hv": "y sinh",
+    "vi": "bác sĩ"
+   },
+   {
+    "zh": "舒服",
+    "py": "shūfu",
+    "pos": "tính từ",
+    "hv": "thư phục",
+    "vi": "dễ chịu, khỏe khoắn"
+   },
+   {
+    "zh": "头疼",
+    "py": "tóu téng",
+    "pos": "cụm từ",
+    "hv": "đầu đông",
+    "vi": "đau đầu"
+   },
+   {
+    "zh": "嗓子",
+    "py": "sǎngzi",
+    "pos": "danh từ",
+    "hv": "tảng tử",
+    "vi": "cổ họng"
+   },
+   {
+    "zh": "发烧",
+    "py": "fāshāo",
+    "pos": "động từ",
+    "hv": "phát thiêu",
+    "vi": "sốt"
+   },
+   {
+    "zh": "咳嗽",
+    "py": "késou",
+    "pos": "động từ",
+    "hv": "khái thấu",
+    "vi": "ho"
+   },
+   {
+    "zh": "感冒",
+    "py": "gǎnmào",
+    "pos": "động từ",
+    "hv": "cảm mạo",
+    "vi": "bị cảm"
+   },
+   {
+    "zh": "拉肚子",
+    "py": "lā dùzi",
+    "pos": "cụm từ",
+    "hv": "lạp đỗ tử",
+    "vi": "tiêu chảy, đau bụng đi ngoài"
+   },
+   {
+    "zh": "量",
+    "py": "liáng",
+    "pos": "động từ",
+    "hv": "lượng",
+    "vi": "đo"
+   },
+   {
+    "zh": "体温",
+    "py": "tǐwēn",
+    "pos": "danh từ",
+    "hv": "thể ôn",
+    "vi": "nhiệt độ cơ thể"
+   },
+   {
+    "zh": "打针",
+    "py": "dǎzhēn",
+    "pos": "động từ",
+    "hv": "đả châm",
+    "vi": "tiêm"
+   },
+   {
+    "zh": "药",
+    "py": "yào",
+    "pos": "danh từ",
+    "hv": "dược",
+    "vi": "thuốc"
+   },
+   {
+    "zh": "片",
+    "py": "piàn",
+    "pos": "lượng từ",
+    "hv": "phiến",
+    "vi": "viên (thuốc viên dẹt)"
+   },
+   {
+    "zh": "次",
+    "py": "cì",
+    "pos": "lượng từ",
+    "hv": "thứ",
+    "vi": "lần"
+   },
+   {
+    "zh": "药店",
+    "py": "yàodiàn",
+    "pos": "danh từ",
+    "hv": "dược điếm",
+    "vi": "hiệu thuốc"
+   },
+   {
+    "zh": "休息",
+    "py": "xiūxi",
+    "pos": "động từ",
+    "hv": "hưu tức",
+    "vi": "nghỉ ngơi"
+   },
+   {
+    "zh": "过敏",
+    "py": "guòmǐn",
+    "pos": "động từ",
+    "hv": "quá mẫn",
+    "vi": "dị ứng"
+   }
+  ],
+  "proper": [],
+  "patterns": [
+   {
+    "zh": "你怎么了？",
+    "py": "Nǐ zěnme le?",
+    "vi": "Bạn bị làm sao thế?"
+   },
+   {
+    "zh": "我有点儿不舒服。",
+    "py": "Wǒ yǒudiǎnr bù shūfu.",
+    "vi": "Tôi hơi khó chịu trong người."
+   },
+   {
+    "zh": "我头疼，还有点儿发烧。",
+    "py": "Wǒ tóu téng, hái yǒudiǎnr fāshāo.",
+    "vi": "Tôi đau đầu, lại còn hơi sốt."
+   },
+   {
+    "zh": "我嗓子疼，咳嗽。",
+    "py": "Wǒ sǎngzi téng, késou.",
+    "vi": "Tôi đau họng, bị ho."
+   },
+   {
+    "zh": "我感冒了。",
+    "py": "Wǒ gǎnmào le.",
+    "vi": "Tôi bị cảm rồi."
+   },
+   {
+    "zh": "你哪儿不舒服？",
+    "py": "Nǐ nǎr bù shūfu?",
+    "vi": "Bạn khó chịu ở đâu?"
+   },
+   {
+    "zh": "你发烧几天了？",
+    "py": "Nǐ fāshāo jǐ tiān le?",
+    "vi": "Bạn sốt mấy ngày rồi?"
+   },
+   {
+    "zh": "先量一下体温吧。",
+    "py": "Xiān liáng yíxià tǐwēn ba.",
+    "vi": "Đo nhiệt độ trước đã."
+   },
+   {
+    "zh": "三十八度五，有点儿发烧。",
+    "py": "Sānshíbā dù wǔ, yǒudiǎnr fāshāo.",
+    "vi": "38 độ 5, hơi sốt."
+   },
+   {
+    "zh": "我给你开点儿药。",
+    "py": "Wǒ gěi nǐ kāi diǎnr yào.",
+    "vi": "Tôi kê cho bạn ít thuốc."
+   },
+   {
+    "zh": "这个药一天吃三次，一次两片。",
+    "py": "Zhège yào yì tiān chī sān cì, yí cì liǎng piàn.",
+    "vi": "Thuốc này một ngày uống ba lần, mỗi lần hai viên."
+   },
+   {
+    "zh": "多喝水，好好儿休息。",
+    "py": "Duō hē shuǐ, hǎohāor xiūxi.",
+    "vi": "Uống nhiều nước, nghỉ ngơi cho tốt."
+   },
+   {
+    "zh": "我想请一天假。",
+    "py": "Wǒ xiǎng qǐng yì tiān jià.",
+    "vi": "Tôi muốn xin nghỉ một ngày."
+   },
+   {
+    "zh": "附近有药店吗？",
+    "py": "Fùjìn yǒu yàodiàn ma?",
+    "vi": "Gần đây có hiệu thuốc không?"
+   },
+   {
+    "zh": "我对青霉素过敏。",
+    "py": "Wǒ duì qīngméisù guòmǐn.",
+    "vi": "Tôi bị dị ứng với penicillin."
+   }
+  ],
+  "grammar": [
+   {
+    "title": "有点儿 + tính từ/động từ",
+    "explain": "有点儿 (hơi, có chút) đứng trước tính từ hoặc động từ, thường diễn tả điều không như ý. Khác với 一点儿 đứng sau tính từ để so sánh (便宜一点儿 = rẻ hơn một chút).",
+    "examples": [
+     {
+      "zh": "我有点儿不舒服。",
+      "py": "Wǒ yǒudiǎnr bù shūfu.",
+      "vi": "Tôi hơi khó chịu."
+     },
+     {
+      "zh": "今天有点儿冷。",
+      "py": "Jīntiān yǒudiǎnr lěng.",
+      "vi": "Hôm nay hơi lạnh."
+     },
+     {
+      "zh": "能便宜一点儿吗？",
+      "py": "Néng piányi yìdiǎnr ma?",
+      "vi": "Rẻ hơn một chút được không?"
+     }
+    ]
+   },
+   {
+    "title": "Hỏi chuyện gì xảy ra: 怎么了？",
+    "explain": "怎么了？ dùng để hỏi ai đó gặp chuyện gì, bị làm sao. Câu trả lời thường có 了 ở cuối biểu thị tình trạng mới xuất hiện.",
+    "examples": [
+     {
+      "zh": "你怎么了？——我感冒了。",
+      "py": "Nǐ zěnme le? —— Wǒ gǎnmào le.",
+      "vi": "Bạn bị sao thế? — Tôi bị cảm rồi."
+     },
+     {
+      "zh": "他怎么了？——他拉肚子了。",
+      "py": "Tā zěnme le? —— Tā lā dùzi le.",
+      "vi": "Anh ấy bị sao vậy? — Anh ấy bị tiêu chảy."
+     }
+    ]
+   },
+   {
+    "title": "Nói tần suất: 一天…次，一次…片",
+    "explain": "Cấu trúc: 一 + khoảng thời gian + số lần + 次, rồi 一次 + số lượng + lượng từ. Lưu ý 一 biến điệu: 一天 yì tiān, 一次 yí cì.",
+    "examples": [
+     {
+      "zh": "一天吃三次，一次两片。",
+      "py": "Yì tiān chī sān cì, yí cì liǎng piàn.",
+      "vi": "Một ngày uống ba lần, mỗi lần hai viên."
+     },
+     {
+      "zh": "我一个星期去两次健身房。",
+      "py": "Wǒ yí ge xīngqī qù liǎng cì jiànshēnfáng.",
+      "vi": "Tôi đi phòng tập gym một tuần hai lần."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 111,
+  "topic": true,
+  "title_zh": "天气",
+  "title_py": "Tiānqì",
+  "title_vi": "Thời tiết",
+  "dialogs": [
+   {
+    "title": "(一) 今天真热",
+    "context": "Hai người bạn nói chuyện về thời tiết oi nóng ở Bắc Kinh và so sánh với Hà Nội.",
+    "lines": [
+     {
+      "s": "A",
+      "zh": "今天真热啊！多少度？",
+      "py": "Jīntiān zhēn rè a! Duōshao dù?",
+      "vi": "Hôm nay nóng thật! Bao nhiêu độ thế?"
+     },
+     {
+      "s": "B",
+      "zh": "我看看手机……三十六度。",
+      "py": "Wǒ kànkan shǒujī…… Sānshíliù dù.",
+      "vi": "Để tớ xem điện thoại… 36 độ."
+     },
+     {
+      "s": "A",
+      "zh": "太热了！明天会凉快一点儿吗？",
+      "py": "Tài rè le! Míngtiān huì liángkuai yìdiǎnr ma?",
+      "vi": "Nóng quá! Mai có mát hơn chút nào không?"
+     },
+     {
+      "s": "B",
+      "zh": "天气预报说明天下午有雨，可能会凉快一点儿。",
+      "py": "Tiānqì yùbào shuō míngtiān xiàwǔ yǒu yǔ, kěnéng huì liángkuai yìdiǎnr.",
+      "vi": "Dự báo nói chiều mai có mưa, có lẽ sẽ mát hơn một chút."
+     },
+     {
+      "s": "A",
+      "zh": "那明天出门要带伞。",
+      "py": "Nà míngtiān chūmén yào dài sǎn.",
+      "vi": "Vậy mai ra ngoài phải mang ô."
+     },
+     {
+      "s": "B",
+      "zh": "对。你们越南也这么热吗？",
+      "py": "Duì. Nǐmen Yuènán yě zhème rè ma?",
+      "vi": "Đúng. Việt Nam các cậu cũng nóng thế này à?"
+     },
+     {
+      "s": "A",
+      "zh": "河内的夏天也很热，还常常下雨。",
+      "py": "Hénèi de xiàtiān yě hěn rè, hái chángcháng xià yǔ.",
+      "vi": "Mùa hè Hà Nội cũng rất nóng, lại hay mưa nữa."
+     },
+     {
+      "s": "B",
+      "zh": "那冬天呢？",
+      "py": "Nà dōngtiān ne?",
+      "vi": "Thế còn mùa đông?"
+     },
+     {
+      "s": "A",
+      "zh": "冬天有点儿冷，可是不下雪。",
+      "py": "Dōngtiān yǒudiǎnr lěng, kěshì bú xià xuě.",
+      "vi": "Mùa đông hơi lạnh, nhưng không có tuyết."
+     }
+    ]
+   },
+   {
+    "title": "(二) 你最喜欢哪个季节",
+    "context": "Hai người nói về bốn mùa ở Bắc Kinh và rủ nhau đi ngắm lá đỏ.",
+    "lines": [
+     {
+      "s": "A",
+      "zh": "你来北京多长时间了？",
+      "py": "Nǐ lái Běijīng duō cháng shíjiān le?",
+      "vi": "Bạn đến Bắc Kinh bao lâu rồi?"
+     },
+     {
+      "s": "B",
+      "zh": "快一年了。",
+      "py": "Kuài yì nián le.",
+      "vi": "Sắp được một năm rồi."
+     },
+     {
+      "s": "A",
+      "zh": "你觉得北京的天气怎么样？",
+      "py": "Nǐ juéde Běijīng de tiānqì zěnmeyàng?",
+      "vi": "Bạn thấy thời tiết Bắc Kinh thế nào?"
+     },
+     {
+      "s": "B",
+      "zh": "春天风很大，夏天很热，冬天特别冷。",
+      "py": "Chūntiān fēng hěn dà, xiàtiān hěn rè, dōngtiān tèbié lěng.",
+      "vi": "Mùa xuân gió to, mùa hè rất nóng, mùa đông cực kỳ lạnh."
+     },
+     {
+      "s": "A",
+      "zh": "你最喜欢哪个季节？",
+      "py": "Nǐ zuì xǐhuan nǎge jìjié?",
+      "vi": "Bạn thích mùa nào nhất?"
+     },
+     {
+      "s": "B",
+      "zh": "我最喜欢秋天。秋天天气很好，不冷也不热。",
+      "py": "Wǒ zuì xǐhuan qiūtiān. Qiūtiān tiānqì hěn hǎo, bù lěng yě bú rè.",
+      "vi": "Mình thích mùa thu nhất. Mùa thu thời tiết đẹp, không lạnh cũng không nóng."
+     },
+     {
+      "s": "A",
+      "zh": "我也是。北京的秋天最漂亮。",
+      "py": "Wǒ yě shì. Běijīng de qiūtiān zuì piàoliang.",
+      "vi": "Mình cũng vậy. Mùa thu Bắc Kinh đẹp nhất."
+     },
+     {
+      "s": "B",
+      "zh": "下个周末我们去香山看红叶吧！",
+      "py": "Xià ge zhōumò wǒmen qù Xiāng Shān kàn hóngyè ba!",
+      "vi": "Cuối tuần sau chúng mình đi Hương Sơn ngắm lá đỏ đi!"
+     },
+     {
+      "s": "A",
+      "zh": "好主意！",
+      "py": "Hǎo zhǔyi!",
+      "vi": "Ý hay đấy!"
+     }
+    ]
+   }
+  ],
+  "vocab": [
+   {
+    "zh": "天气",
+    "py": "tiānqì",
+    "pos": "danh từ",
+    "hv": "thiên khí",
+    "vi": "thời tiết"
+   },
+   {
+    "zh": "晴天",
+    "py": "qíngtiān",
+    "pos": "danh từ",
+    "hv": "tình thiên",
+    "vi": "trời nắng, trời quang"
+   },
+   {
+    "zh": "下雨",
+    "py": "xià yǔ",
+    "pos": "động từ",
+    "hv": "hạ vũ",
+    "vi": "mưa"
+   },
+   {
+    "zh": "下雪",
+    "py": "xià xuě",
+    "pos": "động từ",
+    "hv": "hạ tuyết",
+    "vi": "tuyết rơi"
+   },
+   {
+    "zh": "风",
+    "py": "fēng",
+    "pos": "danh từ",
+    "hv": "phong",
+    "vi": "gió"
+   },
+   {
+    "zh": "度",
+    "py": "dù",
+    "pos": "lượng từ",
+    "hv": "độ",
+    "vi": "độ"
+   },
+   {
+    "zh": "气温",
+    "py": "qìwēn",
+    "pos": "danh từ",
+    "hv": "khí ôn",
+    "vi": "nhiệt độ (không khí)"
+   },
+   {
+    "zh": "天气预报",
+    "py": "tiānqì yùbào",
+    "pos": "danh từ",
+    "hv": "thiên khí dự báo",
+    "vi": "dự báo thời tiết"
+   },
+   {
+    "zh": "热",
+    "py": "rè",
+    "pos": "tính từ",
+    "hv": "nhiệt",
+    "vi": "nóng"
+   },
+   {
+    "zh": "冷",
+    "py": "lěng",
+    "pos": "tính từ",
+    "hv": "lãnh",
+    "vi": "lạnh"
+   },
+   {
+    "zh": "凉快",
+    "py": "liángkuai",
+    "pos": "tính từ",
+    "hv": "lương khoái",
+    "vi": "mát mẻ"
+   },
+   {
+    "zh": "伞",
+    "py": "sǎn",
+    "pos": "danh từ",
+    "hv": "tản",
+    "vi": "ô, dù"
+   },
+   {
+    "zh": "季节",
+    "py": "jìjié",
+    "pos": "danh từ",
+    "hv": "quý tiết",
+    "vi": "mùa"
+   },
+   {
+    "zh": "春天",
+    "py": "chūntiān",
+    "pos": "danh từ",
+    "hv": "xuân thiên",
+    "vi": "mùa xuân"
+   },
+   {
+    "zh": "夏天",
+    "py": "xiàtiān",
+    "pos": "danh từ",
+    "hv": "hạ thiên",
+    "vi": "mùa hè"
+   },
+   {
+    "zh": "秋天",
+    "py": "qiūtiān",
+    "pos": "danh từ",
+    "hv": "thu thiên",
+    "vi": "mùa thu"
+   },
+   {
+    "zh": "冬天",
+    "py": "dōngtiān",
+    "pos": "danh từ",
+    "hv": "đông thiên",
+    "vi": "mùa đông"
+   },
+   {
+    "zh": "空气",
+    "py": "kōngqì",
+    "pos": "danh từ",
+    "hv": "không khí",
+    "vi": "không khí"
+   }
+  ],
+  "proper": [],
+  "patterns": [
+   {
+    "zh": "今天天气怎么样？",
+    "py": "Jīntiān tiānqì zěnmeyàng?",
+    "vi": "Hôm nay thời tiết thế nào?"
+   },
+   {
+    "zh": "今天天气很好，是晴天。",
+    "py": "Jīntiān tiānqì hěn hǎo, shì qíngtiān.",
+    "vi": "Hôm nay trời đẹp, trời nắng."
+   },
+   {
+    "zh": "明天会下雨吗？",
+    "py": "Míngtiān huì xià yǔ ma?",
+    "vi": "Ngày mai có mưa không?"
+   },
+   {
+    "zh": "天气预报说明天有雨。",
+    "py": "Tiānqì yùbào shuō míngtiān yǒu yǔ.",
+    "vi": "Dự báo thời tiết nói mai có mưa."
+   },
+   {
+    "zh": "今天多少度？",
+    "py": "Jīntiān duōshao dù?",
+    "vi": "Hôm nay bao nhiêu độ?"
+   },
+   {
+    "zh": "最高气温三十五度。",
+    "py": "Zuì gāo qìwēn sānshíwǔ dù.",
+    "vi": "Nhiệt độ cao nhất là 35 độ."
+   },
+   {
+    "zh": "外面下雪了！",
+    "py": "Wàimiàn xià xuě le!",
+    "vi": "Bên ngoài có tuyết rơi rồi!"
+   },
+   {
+    "zh": "天冷了，多穿点儿衣服。",
+    "py": "Tiān lěng le, duō chuān diǎnr yīfu.",
+    "vi": "Trời lạnh rồi, mặc thêm áo vào."
+   },
+   {
+    "zh": "今天太热了！",
+    "py": "Jīntiān tài rè le!",
+    "vi": "Hôm nay nóng quá!"
+   },
+   {
+    "zh": "出门别忘了带伞。",
+    "py": "Chūmén bié wàngle dài sǎn.",
+    "vi": "Ra ngoài đừng quên mang ô."
+   },
+   {
+    "zh": "你喜欢哪个季节？",
+    "py": "Nǐ xǐhuan nǎge jìjié?",
+    "vi": "Bạn thích mùa nào?"
+   },
+   {
+    "zh": "我最喜欢秋天，不冷也不热。",
+    "py": "Wǒ zuì xǐhuan qiūtiān, bù lěng yě bú rè.",
+    "vi": "Tôi thích mùa thu nhất, không lạnh cũng không nóng."
+   },
+   {
+    "zh": "北京的冬天又冷又干。",
+    "py": "Běijīng de dōngtiān yòu lěng yòu gān.",
+    "vi": "Mùa đông Bắc Kinh vừa lạnh vừa khô."
+   },
+   {
+    "zh": "越南南方一年只有两个季节。",
+    "py": "Yuènán nánfāng yì nián zhǐ yǒu liǎng ge jìjié.",
+    "vi": "Miền Nam Việt Nam một năm chỉ có hai mùa."
+   },
+   {
+    "zh": "今天空气不太好。",
+    "py": "Jīntiān kōngqì bú tài hǎo.",
+    "vi": "Hôm nay không khí không tốt lắm."
+   }
+  ],
+  "grammar": [
+   {
+    "title": "了 biểu thị thay đổi trạng thái",
+    "explain": "了 ở cuối câu cho biết một tình huống mới đã xuất hiện, khác với trước: 天冷了 (trời đã trở lạnh), 下雨了 (trời bắt đầu mưa rồi).",
+    "examples": [
+     {
+      "zh": "天冷了。",
+      "py": "Tiān lěng le.",
+      "vi": "Trời lạnh rồi."
+     },
+     {
+      "zh": "下雨了！",
+      "py": "Xià yǔ le!",
+      "vi": "Mưa rồi!"
+     },
+     {
+      "zh": "秋天了，树叶红了。",
+      "py": "Qiūtiān le, shùyè hóng le.",
+      "vi": "Sang thu rồi, lá cây đỏ rồi."
+     }
+    ]
+   },
+   {
+    "title": "会 chỉ khả năng xảy ra (dự đoán)",
+    "explain": "会 + động từ/tính từ dùng để dự đoán một việc có thể xảy ra trong tương lai. Phủ định: 不会 (bú huì).",
+    "examples": [
+     {
+      "zh": "明天会下雨吗？",
+      "py": "Míngtiān huì xià yǔ ma?",
+      "vi": "Ngày mai có mưa không?"
+     },
+     {
+      "zh": "明天不会很冷。",
+      "py": "Míngtiān bú huì hěn lěng.",
+      "vi": "Ngày mai sẽ không lạnh lắm."
+     },
+     {
+      "zh": "下午可能会凉快一点儿。",
+      "py": "Xiàwǔ kěnéng huì liángkuai yìdiǎnr.",
+      "vi": "Buổi chiều có lẽ sẽ mát hơn một chút."
+     }
+    ]
+   },
+   {
+    "title": "不…也不… và 又…又…",
+    "explain": "不A也不B = không A cũng không B. 又A又B = vừa A vừa B (A, B là tính từ cùng chiều tốt hoặc cùng chiều xấu).",
+    "examples": [
+     {
+      "zh": "秋天不冷也不热。",
+      "py": "Qiūtiān bù lěng yě bú rè.",
+      "vi": "Mùa thu không lạnh cũng không nóng."
+     },
+     {
+      "zh": "北京的冬天又冷又干。",
+      "py": "Běijīng de dōngtiān yòu lěng yòu gān.",
+      "vi": "Mùa đông Bắc Kinh vừa lạnh vừa khô."
+     },
+     {
+      "zh": "这家的菜又便宜又好吃。",
+      "py": "Zhè jiā de cài yòu piányi yòu hǎochī.",
+      "vi": "Đồ ăn quán này vừa rẻ vừa ngon."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 112,
+  "topic": true,
+  "title_zh": "爱好和周末",
+  "title_py": "Àihào hé zhōumò",
+  "title_vi": "Sở thích và cuối tuần",
+  "dialogs": [
+   {
+    "title": "(一) 你有什么爱好",
+    "context": "Hai bạn cùng lớp nói chuyện về sở thích của nhau.",
+    "lines": [
+     {
+      "s": "A",
+      "zh": "你有什么爱好？",
+      "py": "Nǐ yǒu shénme àihào?",
+      "vi": "Bạn có sở thích gì?"
+     },
+     {
+      "s": "B",
+      "zh": "我喜欢运动，特别是打篮球。你呢？",
+      "py": "Wǒ xǐhuan yùndòng, tèbié shì dǎ lánqiú. Nǐ ne?",
+      "vi": "Mình thích thể thao, nhất là bóng rổ. Còn bạn?"
+     },
+     {
+      "s": "A",
+      "zh": "我不太喜欢运动，我喜欢看书、听音乐。",
+      "py": "Wǒ bú tài xǐhuan yùndòng, wǒ xǐhuan kàn shū, tīng yīnyuè.",
+      "vi": "Mình không thích thể thao lắm, mình thích đọc sách, nghe nhạc."
+     },
+     {
+      "s": "B",
+      "zh": "你喜欢听什么音乐？",
+      "py": "Nǐ xǐhuan tīng shénme yīnyuè?",
+      "vi": "Bạn thích nghe nhạc gì?"
+     },
+     {
+      "s": "A",
+      "zh": "我喜欢听中文歌，还可以学汉语。",
+      "py": "Wǒ xǐhuan tīng Zhōngwén gē, hái kěyǐ xué Hànyǔ.",
+      "vi": "Mình thích nghe nhạc Trung, lại còn học được tiếng Trung."
+     },
+     {
+      "s": "B",
+      "zh": "那你会唱中文歌吗？",
+      "py": "Nà nǐ huì chàng Zhōngwén gē ma?",
+      "vi": "Thế bạn có biết hát bài tiếng Trung không?"
+     },
+     {
+      "s": "A",
+      "zh": "会唱几首，可是唱得不好。",
+      "py": "Huì chàng jǐ shǒu, kěshì chàng de bù hǎo.",
+      "vi": "Biết hát vài bài, nhưng hát không hay."
+     },
+     {
+      "s": "B",
+      "zh": "下次我们一起去KTV唱歌吧！",
+      "py": "Xià cì wǒmen yìqǐ qù KTV chàng gē ba!",
+      "vi": "Lần sau chúng mình cùng đi karaoke nhé!"
+     },
+     {
+      "s": "A",
+      "zh": "好啊！",
+      "py": "Hǎo a!",
+      "vi": "Được đấy!"
+     }
+    ]
+   },
+   {
+    "title": "(二) 周末去爬长城",
+    "context": "Đầu tuần, hai người bạn hỏi thăm cuối tuần và rủ nhau đi leo Vạn Lý Trường Thành.",
+    "lines": [
+     {
+      "s": "A",
+      "zh": "周末过得怎么样？",
+      "py": "Zhōumò guò de zěnmeyàng?",
+      "vi": "Cuối tuần của cậu thế nào?"
+     },
+     {
+      "s": "B",
+      "zh": "挺好的。我和朋友去看了一部电影。你呢？",
+      "py": "Tǐng hǎo de. Wǒ hé péngyou qù kànle yí bù diànyǐng. Nǐ ne?",
+      "vi": "Khá vui. Mình đi xem một bộ phim với bạn. Còn cậu?"
+     },
+     {
+      "s": "A",
+      "zh": "我在家睡觉、打游戏。",
+      "py": "Wǒ zài jiā shuìjiào, dǎ yóuxì.",
+      "vi": "Mình ở nhà ngủ với chơi game."
+     },
+     {
+      "s": "B",
+      "zh": "这个周六我们去爬长城，你想一起去吗？",
+      "py": "Zhège zhōuliù wǒmen qù pá Chángchéng, nǐ xiǎng yìqǐ qù ma?",
+      "vi": "Thứ bảy này bọn mình đi leo Trường Thành, cậu muốn đi cùng không?"
+     },
+     {
+      "s": "A",
+      "zh": "想去！几点出发？",
+      "py": "Xiǎng qù! Jǐ diǎn chūfā?",
+      "vi": "Muốn chứ! Mấy giờ xuất phát?"
+     },
+     {
+      "s": "B",
+      "zh": "早上七点，在地铁站见。",
+      "py": "Zǎoshang qī diǎn, zài dìtiězhàn jiàn.",
+      "vi": "Bảy giờ sáng, gặp ở ga tàu điện ngầm."
+     },
+     {
+      "s": "A",
+      "zh": "七点太早了吧！",
+      "py": "Qī diǎn tài zǎo le ba!",
+      "vi": "Bảy giờ thì sớm quá!"
+     },
+     {
+      "s": "B",
+      "zh": "早点儿去人少。别忘了带水和吃的。",
+      "py": "Zǎo diǎnr qù rén shǎo. Bié wàngle dài shuǐ hé chī de.",
+      "vi": "Đi sớm thì ít người. Đừng quên mang nước và đồ ăn nhé."
+     },
+     {
+      "s": "A",
+      "zh": "好，不见不散！",
+      "py": "Hǎo, bú jiàn bú sàn!",
+      "vi": "Ok, không gặp không về!"
+     }
+    ]
+   }
+  ],
+  "vocab": [
+   {
+    "zh": "爱好",
+    "py": "àihào",
+    "pos": "danh từ",
+    "hv": "ái hiếu",
+    "vi": "sở thích"
+   },
+   {
+    "zh": "周末",
+    "py": "zhōumò",
+    "pos": "danh từ",
+    "hv": "chu mạt",
+    "vi": "cuối tuần"
+   },
+   {
+    "zh": "一般",
+    "py": "yìbān",
+    "pos": "phó từ",
+    "hv": "nhất ban",
+    "vi": "thường, thông thường"
+   },
+   {
+    "zh": "运动",
+    "py": "yùndòng",
+    "pos": "danh từ",
+    "hv": "vận động",
+    "vi": "thể thao, vận động"
+   },
+   {
+    "zh": "打篮球",
+    "py": "dǎ lánqiú",
+    "pos": "cụm từ",
+    "hv": "đả lam cầu",
+    "vi": "chơi bóng rổ"
+   },
+   {
+    "zh": "跑步",
+    "py": "pǎobù",
+    "pos": "động từ",
+    "hv": "bào bộ",
+    "vi": "chạy bộ"
+   },
+   {
+    "zh": "游泳",
+    "py": "yóuyǒng",
+    "pos": "động từ",
+    "hv": "du vịnh",
+    "vi": "bơi"
+   },
+   {
+    "zh": "爬山",
+    "py": "pá shān",
+    "pos": "cụm từ",
+    "hv": "ba sơn",
+    "vi": "leo núi"
+   },
+   {
+    "zh": "音乐",
+    "py": "yīnyuè",
+    "pos": "danh từ",
+    "hv": "âm nhạc",
+    "vi": "âm nhạc"
+   },
+   {
+    "zh": "电影",
+    "py": "diànyǐng",
+    "pos": "danh từ",
+    "hv": "điện ảnh",
+    "vi": "phim"
+   },
+   {
+    "zh": "唱歌",
+    "py": "chàng gē",
+    "pos": "động từ",
+    "hv": "xướng ca",
+    "vi": "hát"
+   },
+   {
+    "zh": "游戏",
+    "py": "yóuxì",
+    "pos": "danh từ",
+    "hv": "du hí",
+    "vi": "trò chơi, game"
+   },
+   {
+    "zh": "感兴趣",
+    "py": "gǎn xìngqù",
+    "pos": "cụm từ",
+    "hv": "cảm hứng thú",
+    "vi": "hứng thú, quan tâm"
+   },
+   {
+    "zh": "出发",
+    "py": "chūfā",
+    "pos": "động từ",
+    "hv": "xuất phát",
+    "vi": "xuất phát, khởi hành"
+   },
+   {
+    "zh": "安排",
+    "py": "ānpái",
+    "pos": "danh từ",
+    "hv": "an bài",
+    "vi": "sự sắp xếp, kế hoạch"
+   },
+   {
+    "zh": "特别",
+    "py": "tèbié",
+    "pos": "phó từ",
+    "hv": "đặc biệt",
+    "vi": "đặc biệt, nhất là"
+   },
+   {
+    "zh": "不见不散",
+    "py": "bú jiàn bú sàn",
+    "pos": "cụm từ",
+    "hv": "bất kiến bất tán",
+    "vi": "không gặp không về (hẹn chắc chắn)"
+   }
+  ],
+  "proper": [],
+  "patterns": [
+   {
+    "zh": "你有什么爱好？",
+    "py": "Nǐ yǒu shénme àihào?",
+    "vi": "Bạn có sở thích gì?"
+   },
+   {
+    "zh": "我喜欢听音乐、看电影。",
+    "py": "Wǒ xǐhuan tīng yīnyuè, kàn diànyǐng.",
+    "vi": "Tôi thích nghe nhạc, xem phim."
+   },
+   {
+    "zh": "你周末一般做什么？",
+    "py": "Nǐ zhōumò yìbān zuò shénme?",
+    "vi": "Cuối tuần bạn thường làm gì?"
+   },
+   {
+    "zh": "我周末常常在家休息。",
+    "py": "Wǒ zhōumò chángcháng zài jiā xiūxi.",
+    "vi": "Cuối tuần tôi thường nghỉ ngơi ở nhà."
+   },
+   {
+    "zh": "我每天早上跑步。",
+    "py": "Wǒ měi tiān zǎoshang pǎobù.",
+    "vi": "Sáng nào tôi cũng chạy bộ."
+   },
+   {
+    "zh": "你会游泳吗？",
+    "py": "Nǐ huì yóuyǒng ma?",
+    "vi": "Bạn biết bơi không?"
+   },
+   {
+    "zh": "我对中国菜很感兴趣。",
+    "py": "Wǒ duì Zhōngguó cài hěn gǎn xìngqù.",
+    "vi": "Tôi rất hứng thú với món ăn Trung Quốc."
+   },
+   {
+    "zh": "这个周末你有空吗？",
+    "py": "Zhège zhōumò nǐ yǒu kòng ma?",
+    "vi": "Cuối tuần này bạn có rảnh không?"
+   },
+   {
+    "zh": "我们一起去爬山吧！",
+    "py": "Wǒmen yìqǐ qù pá shān ba!",
+    "vi": "Chúng mình cùng đi leo núi nhé!"
+   },
+   {
+    "zh": "好啊，几点出发？",
+    "py": "Hǎo a, jǐ diǎn chūfā?",
+    "vi": "Được đấy, mấy giờ xuất phát?"
+   },
+   {
+    "zh": "不好意思，我已经有安排了。",
+    "py": "Bù hǎoyìsi, wǒ yǐjīng yǒu ānpái le.",
+    "vi": "Xin lỗi, tôi có kế hoạch khác rồi."
+   },
+   {
+    "zh": "下次吧！",
+    "py": "Xià cì ba!",
+    "vi": "Để lần sau nhé!"
+   },
+   {
+    "zh": "你打篮球打得怎么样？",
+    "py": "Nǐ dǎ lánqiú dǎ de zěnmeyàng?",
+    "vi": "Bạn chơi bóng rổ thế nào?"
+   },
+   {
+    "zh": "我打得不太好。",
+    "py": "Wǒ dǎ de bú tài hǎo.",
+    "vi": "Tôi chơi không giỏi lắm."
+   },
+   {
+    "zh": "周末过得怎么样？",
+    "py": "Zhōumò guò de zěnmeyàng?",
+    "vi": "Cuối tuần của bạn thế nào?"
+   }
+  ],
+  "grammar": [
+   {
+    "title": "Bổ ngữ trạng thái với 得",
+    "explain": "Động từ + 得 + tính từ dùng để đánh giá mức độ của hành động. Nếu có tân ngữ, lặp lại động từ: (Động từ +) Tân ngữ + Động từ + 得 + tính từ. Phủ định: 得 + 不 + tính từ.",
+    "examples": [
+     {
+      "zh": "你打篮球打得怎么样？",
+      "py": "Nǐ dǎ lánqiú dǎ de zěnmeyàng?",
+      "vi": "Bạn chơi bóng rổ thế nào?"
+     },
+     {
+      "zh": "他唱得很好。",
+      "py": "Tā chàng de hěn hǎo.",
+      "vi": "Anh ấy hát rất hay."
+     },
+     {
+      "zh": "周末过得怎么样？",
+      "py": "Zhōumò guò de zěnmeyàng?",
+      "vi": "Cuối tuần thế nào?"
+     }
+    ]
+   },
+   {
+    "title": "吧 để rủ rê, đề nghị",
+    "explain": "吧 ở cuối câu làm cho lời rủ rê, đề nghị nhẹ nhàng hơn: 我们…吧 = chúng ta… nhé.",
+    "examples": [
+     {
+      "zh": "我们一起去爬山吧！",
+      "py": "Wǒmen yìqǐ qù pá shān ba!",
+      "vi": "Chúng mình cùng đi leo núi nhé!"
+     },
+     {
+      "zh": "下次吧。",
+      "py": "Xià cì ba.",
+      "vi": "Để lần sau nhé."
+     },
+     {
+      "zh": "我们去KTV唱歌吧！",
+      "py": "Wǒmen qù KTV chàng gē ba!",
+      "vi": "Chúng mình đi karaoke nhé!"
+     }
+    ]
+   },
+   {
+    "title": "会 chỉ kỹ năng (biết làm)",
+    "explain": "会 + động từ = biết làm việc gì (kỹ năng có được nhờ học tập). Phủ định: 不会 (bú huì).",
+    "examples": [
+     {
+      "zh": "你会游泳吗？",
+      "py": "Nǐ huì yóuyǒng ma?",
+      "vi": "Bạn biết bơi không?"
+     },
+     {
+      "zh": "我会唱几首中文歌。",
+      "py": "Wǒ huì chàng jǐ shǒu Zhōngwén gē.",
+      "vi": "Tôi biết hát vài bài tiếng Trung."
+     },
+     {
+      "zh": "我不会打篮球。",
+      "py": "Wǒ bú huì dǎ lánqiú.",
+      "vi": "Tôi không biết chơi bóng rổ."
+     }
+    ]
+   }
+  ]
+ }
+]

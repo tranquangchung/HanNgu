@@ -1,0 +1,1778 @@
+[
+  {
+    "id": 1,
+    "title_zh": "你好",
+    "title_py": "Nǐ hǎo",
+    "title_vi": "Xin chào",
+    "dialogs": [
+      {
+        "title": "你好",
+        "context": "Hai người gặp nhau và chào hỏi.",
+        "lines": [
+          {
+            "s": "A",
+            "zh": "你好！",
+            "py": "Nǐ hǎo!",
+            "vi": "Xin chào!"
+          },
+          {
+            "s": "B",
+            "zh": "你好！",
+            "py": "Nǐ hǎo!",
+            "vi": "Xin chào!"
+          }
+        ]
+      }
+    ],
+    "vocab": [
+      {
+        "zh": "你",
+        "py": "nǐ",
+        "pos": "đại từ",
+        "hv": "nhĩ",
+        "vi": "anh, chị, bạn, ông, bà..."
+      },
+      {
+        "zh": "好",
+        "py": "hǎo",
+        "pos": "tính từ",
+        "hv": "hảo",
+        "vi": "tốt, đẹp, hay, ngon"
+      },
+      {
+        "zh": "你好",
+        "py": "nǐ hǎo",
+        "pos": "cụm từ",
+        "hv": "nhĩ hảo",
+        "vi": "xin chào"
+      },
+      {
+        "zh": "一",
+        "py": "yī",
+        "pos": "số từ",
+        "hv": "nhất",
+        "vi": "một"
+      },
+      {
+        "zh": "五",
+        "py": "wǔ",
+        "pos": "số từ",
+        "hv": "ngũ",
+        "vi": "năm"
+      },
+      {
+        "zh": "八",
+        "py": "bā",
+        "pos": "số từ",
+        "hv": "bát",
+        "vi": "tám"
+      },
+      {
+        "zh": "大",
+        "py": "dà",
+        "pos": "tính từ",
+        "hv": "đại",
+        "vi": "to, lớn"
+      },
+      {
+        "zh": "不",
+        "py": "bù",
+        "pos": "phó từ",
+        "hv": "bất",
+        "vi": "không, chẳng"
+      },
+      {
+        "zh": "口",
+        "py": "kǒu",
+        "pos": "danh từ, lượng từ",
+        "hv": "khẩu",
+        "vi": "miệng; nhân khẩu (lượng từ đếm người trong gia đình)"
+      },
+      {
+        "zh": "白",
+        "py": "bái",
+        "pos": "tính từ",
+        "hv": "bạch",
+        "vi": "trắng"
+      },
+      {
+        "zh": "女",
+        "py": "nǚ",
+        "pos": "tính từ",
+        "hv": "nữ",
+        "vi": "nữ, phụ nữ"
+      },
+      {
+        "zh": "马",
+        "py": "mǎ",
+        "pos": "danh từ",
+        "hv": "mã",
+        "vi": "con ngựa"
+      }
+    ],
+    "proper": [],
+    "patterns": [
+      {
+        "zh": "你好！",
+        "py": "Nǐ hǎo!",
+        "vi": "Xin chào!"
+      }
+    ],
+    "grammar": [
+      {
+        "title": "Cấu tạo âm tiết tiếng Hán",
+        "explain": "Phần lớn âm tiết tiếng Hán do thanh mẫu, vận mẫu và thanh điệu tạo thành. Phụ âm mở đầu âm tiết gọi là thanh mẫu (ví dụ b, m, h); phần còn lại sau thanh mẫu là vận mẫu (ví dụ a, ao). Thanh điệu là sự thay đổi độ cao âm thanh có tác dụng phân biệt nghĩa. Tiếng Phổ thông có hơn 400 tổ hợp thanh mẫu–vận mẫu, hơn 1200 âm tiết.",
+        "examples": [
+          {
+            "zh": "八",
+            "py": "bā",
+            "vi": "tám"
+          },
+          {
+            "zh": "马",
+            "py": "mǎ",
+            "vi": "ngựa"
+          },
+          {
+            "zh": "好",
+            "py": "hǎo",
+            "vi": "tốt"
+          }
+        ]
+      },
+      {
+        "title": "Thanh mẫu: b p m f d t n l g k h",
+        "explain": "b/p, d/t, g/k là các cặp âm tắc, khác nhau ở chỗ bật hơi hay không: b, d, g không bật hơi; p, t, k bật hơi (đặt tờ giấy trước miệng, âm bật hơi làm giấy lay động). m, n là âm mũi; f là âm môi răng xát; l là âm biên; h là âm cuống lưỡi xát.",
+        "examples": [
+          {
+            "zh": "八",
+            "py": "bā",
+            "vi": "tám"
+          },
+          {
+            "zh": "大",
+            "py": "dà",
+            "vi": "to"
+          },
+          {
+            "zh": "口",
+            "py": "kǒu",
+            "vi": "miệng"
+          }
+        ]
+      },
+      {
+        "title": "Vận mẫu đơn và vận mẫu ghép",
+        "explain": "Vận mẫu đơn: a, o, e, i, u, ü. Vận mẫu ghép: ai, ei, ao, ou. Trong ai, a đọc là [a]; trong ei, e đọc là [e]; trong ao, a đọc là [ɑ] (lưỡi hơi lùi về sau).",
+        "examples": [
+          {
+            "zh": "白",
+            "py": "bái",
+            "vi": "trắng"
+          },
+          {
+            "zh": "口",
+            "py": "kǒu",
+            "vi": "miệng"
+          },
+          {
+            "zh": "好",
+            "py": "hǎo",
+            "vi": "tốt"
+          }
+        ]
+      },
+      {
+        "title": "Quy tắc viết: i, u, ü đứng một mình",
+        "explain": "i, u, ü có thể tự thành âm tiết. Khi đó viết lần lượt thành yi, wu, yu.",
+        "examples": [
+          {
+            "zh": "一",
+            "py": "yī",
+            "vi": "một"
+          },
+          {
+            "zh": "五",
+            "py": "wǔ",
+            "vi": "năm"
+          }
+        ]
+      },
+      {
+        "title": "Thanh điệu và cách đánh dấu",
+        "explain": "Tiếng Phổ thông có 4 thanh cơ bản: thanh 1 (ˉ, 55), thanh 2 (ˊ, 35), thanh 3 (ˇ, 214), thanh 4 (ˋ, 51). Thanh điệu khác nhau thì nghĩa khác nhau. Dấu thanh đặt trên nguyên âm chính; khi đặt trên i thì bỏ dấu chấm của i (nǐ, bǐ). Nếu vận mẫu có từ hai nguyên âm trở lên, dấu đặt trên nguyên âm có độ mở miệng lớn nhất theo thứ tự: a o e i u ü (hǎo, mèi, lóu).",
+        "examples": [
+          {
+            "zh": "八",
+            "py": "bā",
+            "vi": "tám"
+          },
+          {
+            "zh": "拔",
+            "py": "bá",
+            "vi": "nhổ"
+          },
+          {
+            "zh": "靶",
+            "py": "bǎ",
+            "vi": "bia"
+          },
+          {
+            "zh": "爸",
+            "py": "bà",
+            "vi": "bố"
+          },
+          {
+            "zh": "妈",
+            "py": "mā",
+            "vi": "mẹ"
+          },
+          {
+            "zh": "马",
+            "py": "mǎ",
+            "vi": "ngựa"
+          },
+          {
+            "zh": "骂",
+            "py": "mà",
+            "vi": "mắng"
+          }
+        ]
+      },
+      {
+        "title": "Biến điệu của thanh 3 (1)",
+        "explain": "Khi hai âm tiết mang thanh 3 đi liền nhau, thanh 3 thứ nhất đọc thành thanh 2: ˇ + ˇ → ˊ + ˇ. Khi viết phiên âm vẫn giữ dấu thanh 3.",
+        "examples": [
+          {
+            "zh": "你好",
+            "py": "nǐ hǎo → ní hǎo",
+            "vi": "xin chào"
+          },
+          {
+            "zh": "美好",
+            "py": "měihǎo",
+            "vi": "tốt đẹp"
+          },
+          {
+            "zh": "五百",
+            "py": "wǔbǎi",
+            "vi": "năm trăm"
+          }
+        ]
+      },
+      {
+        "title": "Âm tiết và chữ Hán",
+        "explain": "Chữ Hán là ký hiệu viết của tiếng Hán. Mỗi âm tiết có thể được viết bằng một hoặc nhiều chữ Hán khác nhau.",
+        "examples": [
+          {
+            "zh": "八/拔/靶/爸",
+            "py": "bā/bá/bǎ/bà",
+            "vi": "tám/nhổ/bia/bố"
+          },
+          {
+            "zh": "一、衣、伊",
+            "py": "yī",
+            "vi": "một, áo, ..."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "title_zh": "汉语不太难",
+    "title_py": "Hànyǔ bú tài nán",
+    "title_vi": "Tiếng Hán không khó lắm",
+    "dialogs": [
+      {
+        "title": "汉语不太难",
+        "context": "",
+        "lines": [
+          {
+            "s": "A",
+            "zh": "你忙吗？",
+            "py": "Nǐ máng ma?",
+            "vi": "Bạn có bận không?"
+          },
+          {
+            "s": "B",
+            "zh": "很忙。",
+            "py": "Hěn máng.",
+            "vi": "Rất bận."
+          },
+          {
+            "s": "A",
+            "zh": "汉语难吗？",
+            "py": "Hànyǔ nán ma?",
+            "vi": "Tiếng Hán có khó không?"
+          },
+          {
+            "s": "B",
+            "zh": "不太难。",
+            "py": "Bú tài nán.",
+            "vi": "Không khó lắm."
+          }
+        ]
+      }
+    ],
+    "vocab": [
+      {
+        "zh": "忙",
+        "py": "máng",
+        "pos": "tính từ",
+        "hv": "mang",
+        "vi": "bận"
+      },
+      {
+        "zh": "吗",
+        "py": "ma",
+        "pos": "trợ từ",
+        "hv": "ma",
+        "vi": "trợ từ nghi vấn (cuối câu hỏi)"
+      },
+      {
+        "zh": "很",
+        "py": "hěn",
+        "pos": "phó từ",
+        "hv": "ngận, hẩn",
+        "vi": "rất"
+      },
+      {
+        "zh": "汉语",
+        "py": "Hànyǔ",
+        "pos": "danh từ",
+        "hv": "Hán ngữ",
+        "vi": "tiếng Hán"
+      },
+      {
+        "zh": "难",
+        "py": "nán",
+        "pos": "tính từ",
+        "hv": "nan",
+        "vi": "khó"
+      },
+      {
+        "zh": "太",
+        "py": "tài",
+        "pos": "phó từ",
+        "hv": "thái",
+        "vi": "hơi, quá, lắm"
+      },
+      {
+        "zh": "爸爸",
+        "py": "bàba",
+        "pos": "danh từ",
+        "hv": "bá bá",
+        "vi": "bố, ba"
+      },
+      {
+        "zh": "妈妈",
+        "py": "māma",
+        "pos": "danh từ",
+        "hv": "ma ma",
+        "vi": "mẹ, má"
+      },
+      {
+        "zh": "他",
+        "py": "tā",
+        "pos": "đại từ",
+        "hv": "tha",
+        "vi": "anh ta, ông ấy"
+      },
+      {
+        "zh": "她",
+        "py": "tā",
+        "pos": "đại từ",
+        "hv": "tha",
+        "vi": "chị ta, bà ấy"
+      },
+      {
+        "zh": "男",
+        "py": "nán",
+        "pos": "tính từ",
+        "hv": "nam",
+        "vi": "nam giới, con trai"
+      },
+      {
+        "zh": "哥哥",
+        "py": "gēge",
+        "pos": "danh từ",
+        "hv": "ca ca",
+        "vi": "anh trai"
+      },
+      {
+        "zh": "弟弟",
+        "py": "dìdi",
+        "pos": "danh từ",
+        "hv": "đệ đệ",
+        "vi": "em trai"
+      },
+      {
+        "zh": "妹妹",
+        "py": "mèimei",
+        "pos": "danh từ",
+        "hv": "muội muội",
+        "vi": "em gái"
+      }
+    ],
+    "proper": [],
+    "patterns": [
+      {
+        "zh": "你忙吗？",
+        "py": "Nǐ máng ma?",
+        "vi": "Bạn có bận không?"
+      },
+      {
+        "zh": "很忙。",
+        "py": "Hěn máng.",
+        "vi": "Rất bận."
+      },
+      {
+        "zh": "汉语难吗？",
+        "py": "Hànyǔ nán ma?",
+        "vi": "Tiếng Hán có khó không?"
+      },
+      {
+        "zh": "不太难。",
+        "py": "Bú tài nán.",
+        "vi": "Không khó lắm."
+      },
+      {
+        "zh": "你好吗？",
+        "py": "Nǐ hǎo ma?",
+        "vi": "Bạn khỏe không?"
+      },
+      {
+        "zh": "你爸爸妈妈好吗？",
+        "py": "Nǐ bàba māma hǎo ma?",
+        "vi": "Bố mẹ bạn có khỏe không?"
+      },
+      {
+        "zh": "他们都很好。",
+        "py": "Tāmen dōu hěn hǎo.",
+        "vi": "Họ đều rất khỏe."
+      }
+    ],
+    "grammar": [
+      {
+        "title": "Vận mẫu mũi: an en ang eng ong",
+        "explain": "a trong an đọc là [a], a trong ang đọc là [ɑ]. e trong en, eng đọc là [ə]. o trong ong đọc là [u].",
+        "examples": [
+          {
+            "zh": "忙",
+            "py": "máng",
+            "vi": "bận"
+          },
+          {
+            "zh": "很",
+            "py": "hěn",
+            "vi": "rất"
+          },
+          {
+            "zh": "难",
+            "py": "nán",
+            "vi": "khó"
+          }
+        ]
+      },
+      {
+        "title": "Thanh nhẹ (轻声)",
+        "explain": "Một số âm tiết không mang thanh điệu, đọc rất nhẹ và ngắn, gọi là thanh nhẹ. Độ cao của thanh nhẹ phụ thuộc vào thanh điệu của âm tiết đứng trước. Khi viết phiên âm, âm tiết thanh nhẹ không đánh dấu thanh.",
+        "examples": [
+          {
+            "zh": "妈妈",
+            "py": "māma",
+            "vi": "mẹ"
+          },
+          {
+            "zh": "白的",
+            "py": "bái de",
+            "vi": "cái màu trắng"
+          },
+          {
+            "zh": "你们",
+            "py": "nǐmen",
+            "vi": "các bạn"
+          },
+          {
+            "zh": "爸爸",
+            "py": "bàba",
+            "vi": "bố"
+          }
+        ]
+      },
+      {
+        "title": "Biến điệu của thanh 3 (2): nửa thanh 3",
+        "explain": "Âm tiết thanh 3 đứng trước âm tiết thanh 1, 2, 4 hoặc thanh nhẹ thì đọc thành nửa thanh 3: chỉ đọc phần đầu (xuống giọng), không đọc phần lên giọng phía sau, rồi đọc tiếp ngay âm tiết sau.",
+        "examples": [
+          {
+            "zh": "雨衣",
+            "py": "yǔyī",
+            "vi": "áo mưa"
+          },
+          {
+            "zh": "很忙",
+            "py": "hěn máng",
+            "vi": "rất bận"
+          },
+          {
+            "zh": "午饭",
+            "py": "wǔfàn",
+            "vi": "bữa trưa"
+          },
+          {
+            "zh": "好吗",
+            "py": "hǎo ma",
+            "vi": "khỏe không"
+          }
+        ]
+      },
+      {
+        "title": "Câu hỏi với 吗",
+        "explain": "Thêm trợ từ nghi vấn 吗 vào cuối câu trần thuật để tạo câu hỏi có/không. Công thức: Câu trần thuật + 吗？",
+        "examples": [
+          {
+            "zh": "你忙吗？",
+            "py": "Nǐ máng ma?",
+            "vi": "Bạn có bận không?"
+          },
+          {
+            "zh": "汉语难吗？",
+            "py": "Hànyǔ nán ma?",
+            "vi": "Tiếng Hán có khó không?"
+          },
+          {
+            "zh": "你好吗？",
+            "py": "Nǐ hǎo ma?",
+            "vi": "Bạn khỏe không?"
+          }
+        ]
+      },
+      {
+        "title": "很 + tính từ",
+        "explain": "Câu vị ngữ tính từ thường dùng phó từ 很 trước tính từ: Chủ ngữ + 很 + tính từ. Chủ ngữ có thể lược bỏ khi đã rõ.",
+        "examples": [
+          {
+            "zh": "很忙。",
+            "py": "Hěn máng.",
+            "vi": "Rất bận."
+          },
+          {
+            "zh": "很好。",
+            "py": "Hěn hǎo.",
+            "vi": "Rất khỏe/rất tốt."
+          },
+          {
+            "zh": "他很忙。",
+            "py": "Tā hěn máng.",
+            "vi": "Anh ấy rất bận."
+          }
+        ]
+      },
+      {
+        "title": "不 / 不太 + tính từ",
+        "explain": "不 đặt trước tính từ để phủ định; 不太 + tính từ nghĩa là 'không ... lắm', nói giảm nhẹ. 不 đứng trước thanh 4 (太) đọc thành bú.",
+        "examples": [
+          {
+            "zh": "不太难。",
+            "py": "Bú tài nán.",
+            "vi": "Không khó lắm."
+          },
+          {
+            "zh": "汉语不难。",
+            "py": "Hànyǔ bù nán.",
+            "vi": "Tiếng Hán không khó."
+          },
+          {
+            "zh": "不太忙。",
+            "py": "Bú tài máng.",
+            "vi": "Không bận lắm."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "title_zh": "明天见",
+    "title_py": "Míngtiān jiàn",
+    "title_vi": "Ngày mai gặp lại",
+    "dialogs": [
+      {
+        "title": "(一) 学汉语",
+        "context": "",
+        "lines": [
+          {
+            "s": "A",
+            "zh": "你学英语吗？",
+            "py": "Nǐ xué Yīngyǔ ma?",
+            "vi": "Bạn học tiếng Anh à?"
+          },
+          {
+            "s": "B",
+            "zh": "不，学汉语。",
+            "py": "Bù, xué Hànyǔ.",
+            "vi": "Không, (tôi) học tiếng Hán."
+          },
+          {
+            "s": "A",
+            "zh": "去北京吗？",
+            "py": "Qù Běijīng ma?",
+            "vi": "(Bạn) đi Bắc Kinh à?"
+          },
+          {
+            "s": "B",
+            "zh": "对。",
+            "py": "Duì.",
+            "vi": "Đúng vậy."
+          }
+        ]
+      },
+      {
+        "title": "(二) 明天见",
+        "context": "",
+        "lines": [
+          {
+            "s": "A",
+            "zh": "你去邮局寄信吗？",
+            "py": "Nǐ qù yóujú jì xìn ma?",
+            "vi": "Bạn đến bưu điện gửi thư à?"
+          },
+          {
+            "s": "B",
+            "zh": "不去。去银行取钱。",
+            "py": "Bú qù. Qù yínháng qǔ qián.",
+            "vi": "Không. (Tôi) đến ngân hàng rút tiền."
+          },
+          {
+            "s": "A",
+            "zh": "明天见！",
+            "py": "Míngtiān jiàn!",
+            "vi": "Ngày mai gặp lại!"
+          },
+          {
+            "s": "B",
+            "zh": "明天见！",
+            "py": "Míngtiān jiàn!",
+            "vi": "Ngày mai gặp lại!"
+          }
+        ]
+      }
+    ],
+    "vocab": [
+      {
+        "zh": "学",
+        "py": "xué",
+        "pos": "động từ",
+        "hv": "học",
+        "vi": "học"
+      },
+      {
+        "zh": "英语",
+        "py": "Yīngyǔ",
+        "pos": "danh từ",
+        "hv": "Anh ngữ",
+        "vi": "tiếng Anh"
+      },
+      {
+        "zh": "阿拉伯语",
+        "py": "Ālābóyǔ",
+        "pos": "danh từ",
+        "hv": "A lạp bá ngữ",
+        "vi": "tiếng Ả Rập"
+      },
+      {
+        "zh": "德语",
+        "py": "Déyǔ",
+        "pos": "danh từ",
+        "hv": "Đức ngữ",
+        "vi": "tiếng Đức"
+      },
+      {
+        "zh": "俄语",
+        "py": "Éyǔ",
+        "pos": "danh từ",
+        "hv": "Nga ngữ",
+        "vi": "tiếng Nga"
+      },
+      {
+        "zh": "法语",
+        "py": "Fǎyǔ",
+        "pos": "danh từ",
+        "hv": "Pháp ngữ",
+        "vi": "tiếng Pháp"
+      },
+      {
+        "zh": "韩国语",
+        "py": "Hánguóyǔ",
+        "pos": "danh từ",
+        "hv": "Hàn quốc ngữ",
+        "vi": "tiếng Hàn Quốc"
+      },
+      {
+        "zh": "日语",
+        "py": "Rìyǔ",
+        "pos": "danh từ",
+        "hv": "Nhật ngữ",
+        "vi": "tiếng Nhật"
+      },
+      {
+        "zh": "西班牙语",
+        "py": "Xībānyáyǔ",
+        "pos": "danh từ",
+        "hv": "Tây Ban Nha ngữ",
+        "vi": "tiếng Tây Ban Nha"
+      },
+      {
+        "zh": "去",
+        "py": "qù",
+        "pos": "động từ",
+        "hv": "khứ",
+        "vi": "đi, đến"
+      },
+      {
+        "zh": "对",
+        "py": "duì",
+        "pos": "tính từ",
+        "hv": "đối",
+        "vi": "đúng, được, chắc rồi"
+      },
+      {
+        "zh": "邮局",
+        "py": "yóujú",
+        "pos": "danh từ",
+        "hv": "bưu cục",
+        "vi": "bưu điện"
+      },
+      {
+        "zh": "寄",
+        "py": "jì",
+        "pos": "động từ",
+        "hv": "ký",
+        "vi": "gửi"
+      },
+      {
+        "zh": "信",
+        "py": "xìn",
+        "pos": "danh từ",
+        "hv": "tín",
+        "vi": "thư"
+      },
+      {
+        "zh": "银行",
+        "py": "yínháng",
+        "pos": "danh từ",
+        "hv": "ngân hàng",
+        "vi": "ngân hàng"
+      },
+      {
+        "zh": "取",
+        "py": "qǔ",
+        "pos": "động từ",
+        "hv": "thủ",
+        "vi": "rút, cử, nhấc; lấy"
+      },
+      {
+        "zh": "钱",
+        "py": "qián",
+        "pos": "danh từ",
+        "hv": "tiền",
+        "vi": "tiền"
+      },
+      {
+        "zh": "明天",
+        "py": "míngtiān",
+        "pos": "danh từ",
+        "hv": "minh thiên",
+        "vi": "ngày mai"
+      },
+      {
+        "zh": "天",
+        "py": "tiān",
+        "pos": "danh từ",
+        "hv": "thiên",
+        "vi": "ngày"
+      },
+      {
+        "zh": "见",
+        "py": "jiàn",
+        "pos": "động từ",
+        "hv": "kiến",
+        "vi": "gặp, thấy"
+      },
+      {
+        "zh": "六",
+        "py": "liù",
+        "pos": "số từ",
+        "hv": "lục",
+        "vi": "sáu"
+      },
+      {
+        "zh": "七",
+        "py": "qī",
+        "pos": "số từ",
+        "hv": "thất",
+        "vi": "bảy"
+      },
+      {
+        "zh": "九",
+        "py": "jiǔ",
+        "pos": "số từ",
+        "hv": "cửu",
+        "vi": "chín"
+      }
+    ],
+    "proper": [
+      {
+        "zh": "北京",
+        "py": "Běijīng",
+        "vi": "Bắc Kinh, thủ đô của Trung Quốc"
+      }
+    ],
+    "patterns": [
+      {
+        "zh": "你学英语吗？",
+        "py": "Nǐ xué Yīngyǔ ma?",
+        "vi": "Bạn học tiếng Anh à?"
+      },
+      {
+        "zh": "不，学汉语。",
+        "py": "Bù, xué Hànyǔ.",
+        "vi": "Không, học tiếng Hán."
+      },
+      {
+        "zh": "去北京吗？",
+        "py": "Qù Běijīng ma?",
+        "vi": "Đi Bắc Kinh à?"
+      },
+      {
+        "zh": "对。",
+        "py": "Duì.",
+        "vi": "Đúng vậy."
+      },
+      {
+        "zh": "你去邮局寄信吗？",
+        "py": "Nǐ qù yóujú jì xìn ma?",
+        "vi": "Bạn đến bưu điện gửi thư à?"
+      },
+      {
+        "zh": "去银行取钱。",
+        "py": "Qù yínháng qǔ qián.",
+        "vi": "Đến ngân hàng rút tiền."
+      },
+      {
+        "zh": "明天见！",
+        "py": "Míngtiān jiàn!",
+        "vi": "Ngày mai gặp lại!"
+      }
+    ],
+    "grammar": [
+      {
+        "title": "Thanh mẫu j q x",
+        "explain": "j [tɕ]: âm mặt lưỡi, tắc xát, không bật hơi. q [tɕʻ]: giống j nhưng bật hơi mạnh. x [ɕ]: âm mặt lưỡi, xát, dây thanh không rung. j, q, x chỉ kết hợp với i, ü và các vận mẫu bắt đầu bằng i, ü.",
+        "examples": [
+          {
+            "zh": "学",
+            "py": "xué",
+            "vi": "học"
+          },
+          {
+            "zh": "去",
+            "py": "qù",
+            "vi": "đi"
+          },
+          {
+            "zh": "见",
+            "py": "jiàn",
+            "vi": "gặp"
+          }
+        ]
+      },
+      {
+        "title": "Vận mẫu i-, ü-",
+        "explain": "Các vận mẫu: ia, ie, iao, iu (iou), ian, in, iang, ing, üe, üan, ün, iong.",
+        "examples": [
+          {
+            "zh": "钱",
+            "py": "qián",
+            "vi": "tiền"
+          },
+          {
+            "zh": "明天",
+            "py": "míngtiān",
+            "vi": "ngày mai"
+          },
+          {
+            "zh": "六",
+            "py": "liù",
+            "vi": "sáu"
+          }
+        ]
+      },
+      {
+        "title": "Quy tắc viết phiên âm",
+        "explain": "(1) Âm tiết bắt đầu bằng i thì viết i thành y: ia→ya, ie→ye, iao→yao, iou→you, ian→yan, in→yin, iang→yang, ing→ying, iong→yong. (2) Âm tiết bắt đầu bằng ü thì thêm y phía trước và bỏ hai chấm: üe→yue, üan→yuan, ün→yun. (3) ü, üe, üan, ün kết hợp với j, q, x thì bỏ hai chấm: ju, jue, juan, jun, qu, que... (4) ü kết hợp với n, l vẫn viết ü: nǚ, lǜ. (5) iou có thanh mẫu phía trước thì viết thành iu: liù.",
+        "examples": [
+          {
+            "zh": "邮局",
+            "py": "yóujú",
+            "vi": "bưu điện"
+          },
+          {
+            "zh": "银行",
+            "py": "yínháng",
+            "vi": "ngân hàng"
+          },
+          {
+            "zh": "女",
+            "py": "nǚ",
+            "vi": "nữ"
+          },
+          {
+            "zh": "六",
+            "py": "liù",
+            "vi": "sáu"
+          }
+        ]
+      },
+      {
+        "title": "Biến điệu của 不",
+        "explain": "Thanh điệu gốc của 不 là thanh 4 (bù). Khi đứng trước một âm tiết thanh 4 thì 不 đổi thành thanh 2 (bú). Trước thanh 1, 2, 3 vẫn đọc bù.",
+        "examples": [
+          {
+            "zh": "不去",
+            "py": "bú qù",
+            "vi": "không đi"
+          },
+          {
+            "zh": "不谢",
+            "py": "bú xiè",
+            "vi": "không cần cảm ơn"
+          },
+          {
+            "zh": "不难",
+            "py": "bù nán",
+            "vi": "không khó"
+          },
+          {
+            "zh": "不好",
+            "py": "bù hǎo",
+            "vi": "không tốt"
+          }
+        ]
+      },
+      {
+        "title": "Câu hỏi với 吗 và trả lời ngắn",
+        "explain": "Câu hỏi có/không dùng 吗 ở cuối câu. Trả lời khẳng định có thể dùng 对; phủ định dùng 不 + động từ. Trong khẩu ngữ thường lược chủ ngữ.",
+        "examples": [
+          {
+            "zh": "你学英语吗？——不，学汉语。",
+            "py": "Nǐ xué Yīngyǔ ma? — Bù, xué Hànyǔ.",
+            "vi": "Bạn học tiếng Anh à? — Không, học tiếng Hán."
+          },
+          {
+            "zh": "去北京吗？——对。",
+            "py": "Qù Běijīng ma? — Duì.",
+            "vi": "Đi Bắc Kinh à? — Đúng."
+          }
+        ]
+      },
+      {
+        "title": "Câu liên động 去 + nơi chốn + động từ",
+        "explain": "去 + địa điểm + động từ (+ tân ngữ): đi đến đâu để làm gì.",
+        "examples": [
+          {
+            "zh": "去邮局寄信",
+            "py": "qù yóujú jì xìn",
+            "vi": "đến bưu điện gửi thư"
+          },
+          {
+            "zh": "去银行取钱",
+            "py": "qù yínháng qǔ qián",
+            "vi": "đến ngân hàng rút tiền"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "title_zh": "你去哪儿",
+    "title_py": "Nǐ qù nǎr",
+    "title_vi": "Bạn đi đâu đấy",
+    "dialogs": [
+      {
+        "title": "(一) 你去哪儿",
+        "context": "",
+        "lines": [
+          {
+            "s": "A",
+            "zh": "今天星期几？",
+            "py": "Jīntiān xīngqī jǐ?",
+            "vi": "Hôm nay thứ mấy?"
+          },
+          {
+            "s": "B",
+            "zh": "今天星期二（一、三、四、五、六、天）。",
+            "py": "Jīntiān xīngqī'èr (yī, sān, sì, wǔ, liù, tiān).",
+            "vi": "Hôm nay thứ ba (thứ hai, thứ tư, thứ năm, thứ sáu, thứ bảy, chủ nhật)."
+          },
+          {
+            "s": "A",
+            "zh": "你去哪儿？",
+            "py": "Nǐ qù nǎr?",
+            "vi": "Bạn đi đâu?"
+          },
+          {
+            "s": "B",
+            "zh": "我去天安门，你去不去？",
+            "py": "Wǒ qù Tiān'ān Mén, nǐ qù bu qù?",
+            "vi": "Tôi đi Thiên An Môn, bạn có đi không?"
+          },
+          {
+            "s": "A",
+            "zh": "不去，我回学校。",
+            "py": "Bú qù, wǒ huí xuéxiào.",
+            "vi": "Không đi, tôi về trường."
+          },
+          {
+            "s": "B",
+            "zh": "再见！",
+            "py": "Zàijiàn!",
+            "vi": "Tạm biệt!"
+          },
+          {
+            "s": "A",
+            "zh": "再见！",
+            "py": "Zàijiàn!",
+            "vi": "Tạm biệt!"
+          }
+        ]
+      },
+      {
+        "title": "(二) 对不起",
+        "context": "",
+        "lines": [
+          {
+            "s": "A",
+            "zh": "对不起！",
+            "py": "Duìbuqǐ!",
+            "vi": "Xin lỗi!"
+          },
+          {
+            "s": "B",
+            "zh": "没关系！",
+            "py": "Méi guānxi!",
+            "vi": "Không sao!"
+          }
+        ]
+      }
+    ],
+    "vocab": [
+      {
+        "zh": "今天",
+        "py": "jīntiān",
+        "pos": "danh từ",
+        "hv": "kim thiên",
+        "vi": "hôm nay"
+      },
+      {
+        "zh": "昨天",
+        "py": "zuótiān",
+        "pos": "danh từ",
+        "hv": "tạc thiên",
+        "vi": "hôm qua"
+      },
+      {
+        "zh": "星期",
+        "py": "xīngqī",
+        "pos": "danh từ",
+        "hv": "tinh kỳ",
+        "vi": "tuần"
+      },
+      {
+        "zh": "星期一",
+        "py": "xīngqīyī",
+        "pos": "danh từ",
+        "hv": "tinh kỳ nhất",
+        "vi": "thứ hai"
+      },
+      {
+        "zh": "星期二",
+        "py": "xīngqī'èr",
+        "pos": "danh từ",
+        "hv": "tinh kỳ nhị",
+        "vi": "thứ ba"
+      },
+      {
+        "zh": "星期三",
+        "py": "xīngqīsān",
+        "pos": "danh từ",
+        "hv": "tinh kỳ tam",
+        "vi": "thứ tư"
+      },
+      {
+        "zh": "星期四",
+        "py": "xīngqīsì",
+        "pos": "danh từ",
+        "hv": "tinh kỳ tứ",
+        "vi": "thứ năm"
+      },
+      {
+        "zh": "星期五",
+        "py": "xīngqīwǔ",
+        "pos": "danh từ",
+        "hv": "tinh kỳ ngũ",
+        "vi": "thứ sáu"
+      },
+      {
+        "zh": "星期六",
+        "py": "xīngqīliù",
+        "pos": "danh từ",
+        "hv": "tinh kỳ lục",
+        "vi": "thứ bảy"
+      },
+      {
+        "zh": "星期天",
+        "py": "xīngqītiān",
+        "pos": "danh từ",
+        "hv": "tinh kỳ thiên",
+        "vi": "chủ nhật"
+      },
+      {
+        "zh": "几",
+        "py": "jǐ",
+        "pos": "đại từ",
+        "hv": "kỷ",
+        "vi": "mấy, vài"
+      },
+      {
+        "zh": "二",
+        "py": "èr",
+        "pos": "số từ",
+        "hv": "nhị",
+        "vi": "hai"
+      },
+      {
+        "zh": "三",
+        "py": "sān",
+        "pos": "số từ",
+        "hv": "tam",
+        "vi": "ba"
+      },
+      {
+        "zh": "四",
+        "py": "sì",
+        "pos": "số từ",
+        "hv": "tứ",
+        "vi": "bốn"
+      },
+      {
+        "zh": "哪儿",
+        "py": "nǎr",
+        "pos": "đại từ",
+        "hv": "ná nhi",
+        "vi": "ở đâu"
+      },
+      {
+        "zh": "那儿",
+        "py": "nàr",
+        "pos": "đại từ",
+        "hv": "na nhi",
+        "vi": "ở đó, nơi đó, chỗ kia"
+      },
+      {
+        "zh": "我",
+        "py": "wǒ",
+        "pos": "đại từ",
+        "hv": "ngã",
+        "vi": "tôi"
+      },
+      {
+        "zh": "回",
+        "py": "huí",
+        "pos": "động từ",
+        "hv": "hồi",
+        "vi": "về, trở về, quay về"
+      },
+      {
+        "zh": "学校",
+        "py": "xuéxiào",
+        "pos": "danh từ",
+        "hv": "học hiệu",
+        "vi": "trường học"
+      },
+      {
+        "zh": "再见",
+        "py": "zàijiàn",
+        "pos": "động từ",
+        "hv": "tái kiến",
+        "vi": "tạm biệt"
+      },
+      {
+        "zh": "对不起",
+        "py": "duìbuqǐ",
+        "pos": "động từ",
+        "hv": "đối bất khởi",
+        "vi": "xin lỗi"
+      },
+      {
+        "zh": "没关系",
+        "py": "méi guānxi",
+        "pos": "cụm từ",
+        "hv": "một quan hệ",
+        "vi": "không có gì, không sao"
+      }
+    ],
+    "proper": [
+      {
+        "zh": "天安门",
+        "py": "Tiān'ān Mén",
+        "vi": "Thiên An Môn (công trình nổi tiếng ở Bắc Kinh)"
+      }
+    ],
+    "patterns": [
+      {
+        "zh": "今天星期几？",
+        "py": "Jīntiān xīngqī jǐ?",
+        "vi": "Hôm nay thứ mấy?"
+      },
+      {
+        "zh": "今天星期二。",
+        "py": "Jīntiān xīngqī'èr.",
+        "vi": "Hôm nay thứ ba."
+      },
+      {
+        "zh": "你去哪儿？",
+        "py": "Nǐ qù nǎr?",
+        "vi": "Bạn đi đâu?"
+      },
+      {
+        "zh": "我去天安门，你去不去？",
+        "py": "Wǒ qù Tiān'ān Mén, nǐ qù bu qù?",
+        "vi": "Tôi đi Thiên An Môn, bạn có đi không?"
+      },
+      {
+        "zh": "不去，我回学校。",
+        "py": "Bú qù, wǒ huí xuéxiào.",
+        "vi": "Không đi, tôi về trường."
+      },
+      {
+        "zh": "再见！",
+        "py": "Zàijiàn!",
+        "vi": "Tạm biệt!"
+      },
+      {
+        "zh": "对不起！",
+        "py": "Duìbuqǐ!",
+        "vi": "Xin lỗi!"
+      },
+      {
+        "zh": "没关系！",
+        "py": "Méi guānxi!",
+        "vi": "Không sao!"
+      }
+    ],
+    "grammar": [
+      {
+        "title": "Thanh mẫu z c s",
+        "explain": "z [ts]: âm đầu lưỡi trước, tắc xát, không bật hơi. c [tsʻ]: giống z nhưng bật hơi mạnh. s [s]: âm đầu lưỡi trước, xát, dây thanh không rung.",
+        "examples": [
+          {
+            "zh": "再见",
+            "py": "zàijiàn",
+            "vi": "tạm biệt"
+          },
+          {
+            "zh": "四",
+            "py": "sì",
+            "vi": "bốn"
+          },
+          {
+            "zh": "昨天",
+            "py": "zuótiān",
+            "vi": "hôm qua"
+          }
+        ]
+      },
+      {
+        "title": "Vận mẫu -i [ɿ] sau z c s",
+        "explain": "Vận mẫu trong zi, ci, si là nguyên âm đầu lưỡi trước [ɿ], viết bằng chữ i. Vì [i] không xuất hiện sau z, c, s nên i trong zi, ci, si nhất định không đọc là [i]. Các vận mẫu khác: ua, uo, uai, ui (uei), uan, un (uen), uang, ueng.",
+        "examples": [
+          {
+            "zh": "四",
+            "py": "sì",
+            "vi": "bốn"
+          },
+          {
+            "zh": "字",
+            "py": "zì",
+            "vi": "chữ"
+          }
+        ]
+      },
+      {
+        "title": "er và vần cuốn lưỡi (儿化韵)",
+        "explain": "Phát âm er: đặt lưỡi ở vị trí của e rồi cong đầu lưỡi lên. er có thể kết hợp với vận mẫu khác thành vần cuốn lưỡi: phiên âm thêm r vào sau vận mẫu, chữ Hán thêm 儿 sau chữ gốc (đôi khi lược bỏ).",
+        "examples": [
+          {
+            "zh": "儿童",
+            "py": "értóng",
+            "vi": "trẻ em"
+          },
+          {
+            "zh": "二百",
+            "py": "èrbǎi",
+            "vi": "hai trăm"
+          },
+          {
+            "zh": "哪儿",
+            "py": "nǎr",
+            "vi": "ở đâu"
+          },
+          {
+            "zh": "画儿",
+            "py": "huàr",
+            "vi": "bức tranh"
+          },
+          {
+            "zh": "玩儿",
+            "py": "wánr",
+            "vi": "chơi"
+          }
+        ]
+      },
+      {
+        "title": "Quy tắc viết: u đầu âm tiết viết thành w",
+        "explain": "Âm tiết bắt đầu bằng u thì viết u thành w: ua→wa, uo→wo, uai→wai, uei→wei, uan→wan, uen→wen, uang→wang, ueng→weng. ui (uei), un (uen) khi có thanh mẫu đứng trước thì viết gọn thành ui, un.",
+        "examples": [
+          {
+            "zh": "我",
+            "py": "wǒ",
+            "vi": "tôi"
+          },
+          {
+            "zh": "回",
+            "py": "huí",
+            "vi": "về"
+          }
+        ]
+      },
+      {
+        "title": "Dấu cách âm (')",
+        "explain": "Khi âm tiết bắt đầu bằng a, o, e đứng liền sau một âm tiết khác, nếu ranh giới âm tiết dễ nhầm lẫn thì dùng dấu cách âm (') để tách.",
+        "examples": [
+          {
+            "zh": "天安门",
+            "py": "Tiān'ān Mén",
+            "vi": "Thiên An Môn"
+          },
+          {
+            "zh": "星期二",
+            "py": "xīngqī'èr",
+            "vi": "thứ ba"
+          }
+        ]
+      },
+      {
+        "title": "Câu hỏi chính phản (V 不 V)",
+        "explain": "Đặt dạng khẳng định và phủ định của động từ/tính từ cạnh nhau để hỏi: Chủ ngữ + V + 不 + V？ Không dùng thêm 吗. 不 ở giữa đọc thanh nhẹ.",
+        "examples": [
+          {
+            "zh": "你去不去？",
+            "py": "Nǐ qù bu qù?",
+            "vi": "Bạn có đi không?"
+          },
+          {
+            "zh": "对不对？",
+            "py": "Duì bu duì?",
+            "vi": "Đúng không?"
+          }
+        ]
+      },
+      {
+        "title": "Câu hỏi với đại từ nghi vấn 哪儿, 几",
+        "explain": "Đặt đại từ nghi vấn vào vị trí thông tin cần hỏi, giữ nguyên trật tự câu, không dùng 吗.",
+        "examples": [
+          {
+            "zh": "你去哪儿？",
+            "py": "Nǐ qù nǎr?",
+            "vi": "Bạn đi đâu?"
+          },
+          {
+            "zh": "今天星期几？",
+            "py": "Jīntiān xīngqī jǐ?",
+            "vi": "Hôm nay thứ mấy?"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "title_zh": "这是王老师",
+    "title_py": "Zhè shì Wáng lǎoshī",
+    "title_vi": "Đây là thầy giáo Vương",
+    "dialogs": [
+      {
+        "title": "这是王老师",
+        "context": "B dẫn thầy Vương về nhà giới thiệu với bố (C).",
+        "lines": [
+          {
+            "s": "A",
+            "zh": "这是王老师，这是我爸爸。",
+            "py": "Zhè shì Wáng lǎoshī, zhè shì wǒ bàba.",
+            "vi": "Đây là thầy Vương, đây là bố em."
+          },
+          {
+            "s": "B",
+            "zh": "王老师，您好！",
+            "py": "Wáng lǎoshī, nín hǎo!",
+            "vi": "Chào thầy Vương ạ!"
+          },
+          {
+            "s": "C",
+            "zh": "您好！请进！请坐！请喝茶！",
+            "py": "Nín hǎo! Qǐng jìn! Qǐng zuò! Qǐng hē chá!",
+            "vi": "Chào ông! Mời vào! Mời ngồi! Mời uống trà!"
+          },
+          {
+            "s": "B",
+            "zh": "谢谢！",
+            "py": "Xièxie!",
+            "vi": "Cảm ơn!"
+          },
+          {
+            "s": "C",
+            "zh": "不客气！",
+            "py": "Bú kèqi!",
+            "vi": "Đừng khách sáo!"
+          },
+          {
+            "s": "C",
+            "zh": "工作忙吗？",
+            "py": "Gōngzuò máng ma?",
+            "vi": "Công việc có bận không ạ?"
+          },
+          {
+            "s": "B",
+            "zh": "不太忙。",
+            "py": "Bú tài máng.",
+            "vi": "Không bận lắm."
+          },
+          {
+            "s": "C",
+            "zh": "身体好吗？",
+            "py": "Shēntǐ hǎo ma?",
+            "vi": "Sức khỏe tốt chứ ạ?"
+          },
+          {
+            "s": "B",
+            "zh": "很好！",
+            "py": "Hěn hǎo!",
+            "vi": "Rất tốt!"
+          }
+        ]
+      }
+    ],
+    "vocab": [
+      {
+        "zh": "这",
+        "py": "zhè",
+        "pos": "đại từ",
+        "hv": "giá",
+        "vi": "đây, này"
+      },
+      {
+        "zh": "是",
+        "py": "shì",
+        "pos": "động từ",
+        "hv": "thị",
+        "vi": "là"
+      },
+      {
+        "zh": "老师",
+        "py": "lǎoshī",
+        "pos": "danh từ",
+        "hv": "lão sư",
+        "vi": "thầy giáo, cô giáo"
+      },
+      {
+        "zh": "您",
+        "py": "nín",
+        "pos": "đại từ",
+        "hv": "nhẫm",
+        "vi": "ngài, ông, bà (kính trọng)"
+      },
+      {
+        "zh": "请",
+        "py": "qǐng",
+        "pos": "động từ",
+        "hv": "thỉnh",
+        "vi": "mời"
+      },
+      {
+        "zh": "进",
+        "py": "jìn",
+        "pos": "động từ",
+        "hv": "tiến",
+        "vi": "vào"
+      },
+      {
+        "zh": "坐",
+        "py": "zuò",
+        "pos": "động từ",
+        "hv": "tọa",
+        "vi": "ngồi"
+      },
+      {
+        "zh": "喝",
+        "py": "hē",
+        "pos": "động từ",
+        "hv": "hát",
+        "vi": "uống"
+      },
+      {
+        "zh": "茶",
+        "py": "chá",
+        "pos": "danh từ",
+        "hv": "trà",
+        "vi": "trà, chè"
+      },
+      {
+        "zh": "谢谢",
+        "py": "xièxie",
+        "pos": "động từ",
+        "hv": "tạ tạ",
+        "vi": "cảm ơn"
+      },
+      {
+        "zh": "不客气",
+        "py": "bú kèqi",
+        "pos": "cụm từ",
+        "hv": "bất khách khí",
+        "vi": "không có gì, đừng khách sáo"
+      },
+      {
+        "zh": "客气",
+        "py": "kèqi",
+        "pos": "tính từ",
+        "hv": "khách khí",
+        "vi": "khách khí, lịch sự"
+      },
+      {
+        "zh": "工作",
+        "py": "gōngzuò",
+        "pos": "danh từ, động từ",
+        "hv": "công tác",
+        "vi": "công việc, làm việc"
+      },
+      {
+        "zh": "身体",
+        "py": "shēntǐ",
+        "pos": "danh từ",
+        "hv": "thân thể",
+        "vi": "sức khỏe, thân thể"
+      },
+      {
+        "zh": "身",
+        "py": "shēn",
+        "pos": "danh từ",
+        "hv": "thân",
+        "vi": "thân thể, thể xác"
+      },
+      {
+        "zh": "十",
+        "py": "shí",
+        "pos": "số từ",
+        "hv": "thập",
+        "vi": "mười"
+      },
+      {
+        "zh": "日",
+        "py": "rì",
+        "pos": "danh từ",
+        "hv": "nhật",
+        "vi": "ngày"
+      }
+    ],
+    "proper": [
+      {
+        "zh": "王",
+        "py": "Wáng",
+        "vi": "Vương (họ của người Trung Quốc)"
+      }
+    ],
+    "patterns": [
+      {
+        "zh": "这是王老师。",
+        "py": "Zhè shì Wáng lǎoshī.",
+        "vi": "Đây là thầy Vương."
+      },
+      {
+        "zh": "王老师，您好！",
+        "py": "Wáng lǎoshī, nín hǎo!",
+        "vi": "Chào thầy Vương ạ!"
+      },
+      {
+        "zh": "请进！请坐！",
+        "py": "Qǐng jìn! Qǐng zuò!",
+        "vi": "Mời vào! Mời ngồi!"
+      },
+      {
+        "zh": "请喝茶！",
+        "py": "Qǐng hē chá!",
+        "vi": "Mời uống trà!"
+      },
+      {
+        "zh": "谢谢！——不客气！",
+        "py": "Xièxie! — Bú kèqi!",
+        "vi": "Cảm ơn! — Không có gì!"
+      },
+      {
+        "zh": "工作忙吗？",
+        "py": "Gōngzuò máng ma?",
+        "vi": "Công việc có bận không?"
+      },
+      {
+        "zh": "身体好吗？",
+        "py": "Shēntǐ hǎo ma?",
+        "vi": "Sức khỏe có tốt không?"
+      }
+    ],
+    "grammar": [
+      {
+        "title": "Thanh mẫu zh ch sh r",
+        "explain": "zh [tʂ]: âm đầu lưỡi quặt, tắc xát, không bật hơi (đầu lưỡi cong lên chạm ngạc cứng). ch [tʂʻ]: như zh nhưng bật hơi. sh [ʂ]: âm đầu lưỡi quặt, xát, vô thanh. r [ʐ]: vị trí như sh nhưng là âm hữu thanh, dây thanh rung.",
+        "examples": [
+          {
+            "zh": "这",
+            "py": "zhè",
+            "vi": "đây"
+          },
+          {
+            "zh": "茶",
+            "py": "chá",
+            "vi": "trà"
+          },
+          {
+            "zh": "是",
+            "py": "shì",
+            "vi": "là"
+          },
+          {
+            "zh": "日",
+            "py": "rì",
+            "vi": "ngày"
+          }
+        ]
+      },
+      {
+        "title": "Vận mẫu -i [ʅ] sau zh ch sh r",
+        "explain": "Vận mẫu trong zhi, chi, shi, ri là nguyên âm đầu lưỡi sau [ʅ], viết bằng chữ i. Vì [i] không xuất hiện sau zh, ch, sh, r nên i trong zhi, chi, shi, ri nhất định không đọc là [i].",
+        "examples": [
+          {
+            "zh": "老师",
+            "py": "lǎoshī",
+            "vi": "thầy giáo"
+          },
+          {
+            "zh": "十",
+            "py": "shí",
+            "vi": "mười"
+          },
+          {
+            "zh": "日",
+            "py": "rì",
+            "vi": "ngày"
+          }
+        ]
+      },
+      {
+        "title": "Biến điệu của thanh 3",
+        "explain": "Ôn lại: thanh 3 + thanh 3 → thanh 2 + thanh 3; thanh 3 đứng trước thanh 1, 2, 4, thanh nhẹ → nửa thanh 3.",
+        "examples": [
+          {
+            "zh": "老师",
+            "py": "lǎoshī",
+            "vi": "thầy giáo (nửa thanh 3)"
+          },
+          {
+            "zh": "你好",
+            "py": "nǐ hǎo",
+            "vi": "xin chào (ní hǎo)"
+          },
+          {
+            "zh": "可以",
+            "py": "kěyǐ",
+            "vi": "có thể"
+          }
+        ]
+      },
+      {
+        "title": "您 – cách xưng hô kính trọng",
+        "explain": "您 là dạng kính trọng của đại từ nhân xưng ngôi thứ hai 你, dùng với người lớn tuổi, cấp trên, thầy cô...",
+        "examples": [
+          {
+            "zh": "王老师，您好！",
+            "py": "Wáng lǎoshī, nín hǎo!",
+            "vi": "Chào thầy Vương ạ!"
+          }
+        ]
+      },
+      {
+        "title": "Câu giới thiệu 这是…",
+        "explain": "这是 + danh từ/tên: Đây là ... Dùng để giới thiệu người hoặc vật.",
+        "examples": [
+          {
+            "zh": "这是王老师。",
+            "py": "Zhè shì Wáng lǎoshī.",
+            "vi": "Đây là thầy Vương."
+          },
+          {
+            "zh": "这是我爸爸。",
+            "py": "Zhè shì wǒ bàba.",
+            "vi": "Đây là bố tôi."
+          }
+        ]
+      },
+      {
+        "title": "Câu mời 请 + động từ",
+        "explain": "请 + động từ (+ tân ngữ): mời ai làm gì, cách nói lịch sự.",
+        "examples": [
+          {
+            "zh": "请进！",
+            "py": "Qǐng jìn!",
+            "vi": "Mời vào!"
+          },
+          {
+            "zh": "请坐！",
+            "py": "Qǐng zuò!",
+            "vi": "Mời ngồi!"
+          },
+          {
+            "zh": "请喝茶！",
+            "py": "Qǐng hē chá!",
+            "vi": "Mời uống trà!"
+          }
+        ]
+      },
+      {
+        "title": "不太 + tính từ / 很 + tính từ (ôn tập)",
+        "explain": "Trả lời câu hỏi với 吗 bằng 很 + tính từ (khẳng định) hoặc 不太 + tính từ (phủ định nhẹ).",
+        "examples": [
+          {
+            "zh": "工作忙吗？——不太忙。",
+            "py": "Gōngzuò máng ma? — Bú tài máng.",
+            "vi": "Công việc bận không? — Không bận lắm."
+          },
+          {
+            "zh": "身体好吗？——很好！",
+            "py": "Shēntǐ hǎo ma? — Hěn hǎo!",
+            "vi": "Sức khỏe tốt không? — Rất tốt!"
+          }
+        ]
+      }
+    ]
+  }
+]
