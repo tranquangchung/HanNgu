@@ -18,11 +18,14 @@ for l in L:
     pack = {}
     for w in l['vocab']:
         if w['zh'] in H: pack['f|' + w['zh']] = ref(H[w['zh']])
-    for t in texts:
-        t = t.replace('……', '').replace('...', '').strip()
+    for raw in texts:
+        # the page strips "……" before looking a clip up, but dialog clips were
+        # generated from the raw text: accept either key, store the stripped one
+        t = raw.replace('……', '').replace('...', '').strip()
         for v in 'fm':
             k = f'{v}|{t}'
-            if k in M and k not in pack: pack[k] = ref(M[k])
+            src = next((x for x in (k, f'{v}|{raw.strip()}') if x in M), None)
+            if src and k not in pack: pack[k] = ref(M[src])
     for t in vis:
         k = 'v|' + t.strip()
         if k in M: pack[k] = ref(M[k])
@@ -49,6 +52,14 @@ for w in G['words']:
     h = f'audio/human/cmn-{w}.mp3'
     if os.path.exists(f'{W}/{h}'): d['f|' + w] = ref(h)
     elif 'f|' + w in M: d['f|' + w] = ref(M['f|' + w])
+# every lesson's vocab too: a word tapped in lesson 9 (e.g. 银行) may be taught in lesson 3,
+# whose pack is not loaded
+for l in L:
+    for w in l['vocab'] + l.get('proper', []):
+        z = w['zh'].replace('……', '').replace('...', '').strip(); k = 'f|' + z
+        if k in d: continue
+        if z in H: d[k] = ref(H[z])
+        elif k in M: d[k] = ref(M[k])
 json.dump(d, open(f'{OUT}/packs/dict.json', 'w'), ensure_ascii=False)
 # pinyin chart
 P = json.load(open(f'{W}/pinyin.json')); pa = {}

@@ -9,8 +9,8 @@ android {
         applicationId = "vn.hanngu.app"
         minSdk = 24
         targetSdk = 34
-        versionCode = 3
-        versionName = "1.0.2"
+        versionCode = 4
+        versionName = "1.0.3"
     }
     // Signing key kept inside the project (on /data) so a machine reset (which wipes
     // ~/.android/debug.keystore) no longer changes the key and breaks app updates.
