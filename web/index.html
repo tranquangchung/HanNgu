@@ -180,7 +180,27 @@ function home(){
  const total=list.reduce((a,l)=>a+l.vocab.length,0), k=list.reduce((a,l)=>a+l.vocab.filter(w=>kn(l,w)).length,0);
  const item=l=>`<button class="les" data-i="${L.indexOf(l)}"><div class="num ${l.topic?'tp':''}">${l.topic?l.id-100:l.id}</div><div><b class="zh">${esc(l.title_zh)}</b><span>${esc(l.title_py)} · ${esc(l.title_vi)}</span></div><div class="meter">${pct(l)}%<i style="--p:${pct(l)}%"></i></div></button>`;
  app.innerHTML=`<div class="hero"><div class="seal zh">${grp==='topic'?'聊':'学'}</div><div><h2>${grp==='topic'?'Nói được ngay những câu dùng hằng ngày':'Học hội thoại, từ mới và ngữ pháp'}</h2><p>Đã thuộc ${k}/${total} từ · chạm vào chữ để tra nghĩa</p></div></div>
- <div class="list">${list.map(item).join('')}</div>`;
+ <div class="list">${list.map(item).join('')}</div>
+ <p class="q" style="text-align:center;margin:18px 0 8px"><a href="#gioi-thieu" style="color:inherit">ℹ️ Giới thiệu &amp; nguồn tài liệu</a></p>`;
+ scrollTo(0,0);
+}
+function aboutView(){
+ cur=null;chrome(false);nav(MAIN,'','data-g');$('#back').hidden=false;
+ $('#ttl').innerHTML='Giới thiệu<small>Hán Ngữ 1 · ứng dụng học tiếng Trung miễn phí</small>';
+ app.innerHTML=`<div class="about" style="padding:4px 16px 24px;line-height:1.6">
+ <h2>Hán Ngữ 1</h2>
+ <p>Ứng dụng miễn phí, phi thương mại, giúp người Việt tự học tiếng Trung sơ cấp. Thứ tự bài học bám theo giáo trình <b>Hán ngữ 1 (phiên bản 3)</b> để bạn học song song với sách. Ứng dụng không thay thế giáo trình; hãy mua sách để có đầy đủ bài tập và giải thích.</p>
+ <h3>Âm thanh</h3>
+ <ul>
+  <li>Phát âm người bản xứ: dự án <a href="https://github.com/hugolpz/audio-cmn">audio-cmn</a> (âm tiết: Chen Wang; từ HSK: Yue Tan), giấy phép <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.vi">CC BY-SA</a>. Các tệp này được dùng nguyên bản, chỉ nén lại.</li>
+  <li>Câu hội thoại và nghĩa tiếng Việt: giọng tổng hợp bằng <a href="https://github.com/k2-fsa/OmniVoice">OmniVoice</a> (k2-fsa).</li>
+ </ul>
+ <h3>Dữ liệu chữ Hán</h3>
+ <ul><li>Số nét đối chiếu với <a href="https://www.unicode.org/charts/unihan.html">Unicode Unihan</a>.</li></ul>
+ <h3>Góp ý</h3>
+ <p>Thấy lỗi phát âm, nghĩa sai hay muốn thêm bài? Báo tại <a href="https://github.com/tranquangchung/HanNgu/issues">github.com/tranquangchung/HanNgu</a>.</p>
+ <p class="q">Tác giả: Trần Quang Chung</p>
+ </div>`;
  scrollTo(0,0);
 }
 const packs={};
@@ -443,7 +463,7 @@ document.addEventListener('click',e=>{
  if(d.clr!==undefined){qs.pick=[];upd();return}
 });
 document.addEventListener('click',e=>{if(e.target.classList.contains('sheet'))e.target.remove();const z=e.target.closest('.wz');if(z){sheet(z.dataset.w);return}const c=e.target.closest('#card .inner');if(c)c.parentNode.classList.toggle('flip')});
-function route(){if(location.hash==='#pinyin'){pinyinView();return}if(location.hash==='#nghe'){listenView();return}const m=location.hash.match(/^#bai-(\d+)$/);const i=m?L.findIndex(l=>l.id===+m[1]):-1;i>=0?open(i,'dialog'):home()}
+function route(){if(location.hash==='#gioi-thieu'){aboutView();return}if(location.hash==='#pinyin'){pinyinView();return}if(location.hash==='#nghe'){listenView();return}const m=location.hash.match(/^#bai-(\d+)$/);const i=m?L.findIndex(l=>l.id===+m[1]):-1;i>=0?open(i,'dialog'):home()}
 addEventListener('hashchange',route);
 fetch('gloss.json').then(r=>r.json()).then(g=>{GL=g;D=null;if(cur&&tab!=='practice')render()}).catch(()=>{});
 fetch('packs/dict.json').then(r=>r.json()).then(p=>{for(const k in p)if(!(k in AU))AU[k]=p[k]}).catch(()=>{});

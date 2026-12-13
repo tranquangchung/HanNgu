@@ -57,3 +57,17 @@ See [ios/README.md](ios/README.md). It needs a Mac with Xcode 15 and xcodegen.
 - Native-speaker audio comes from the **audio-cmn** project (Chen Wang, Yue Tan), licensed **CC BY-SA**.
 - The scripts in `tools/` generate the remaining audio with TTS.
 - Lesson content follows the Hán Ngữ 1 textbook and is for personal study only.
+
+## Credits and licenses
+
+Hán Ngữ 1 is a free, non-commercial study companion. The lesson order follows the *Hán ngữ 1 (3rd edition)* textbook so learners can study alongside the book; it does not replace the book.
+
+- **Native-speaker audio:** [audio-cmn](https://github.com/hugolpz/audio-cmn) (syllables by Chen Wang, HSK words by Yue Tan), licensed [CC BY-SA](https://creativecommons.org/licenses/by-sa/4.0/). Files are used unchanged apart from compression.
+- **Synthesized speech** for dialogues and Vietnamese meanings: [OmniVoice](https://github.com/k2-fsa/OmniVoice) (k2-fsa).
+- **Stroke counts** checked against [Unicode Unihan](https://www.unicode.org/charts/unihan.html).
+
+The same credits are shown in the app under *Giới thiệu & nguồn tài liệu* (bottom of the home screen).
+
+## Install (Android)
+
+Download the latest `HanNgu-x.y.z.apk` from [Releases](https://github.com/tranquangchung/HanNgu/releases), open it on your phone and allow installing from this source when Android asks. Android 7.0 or later.

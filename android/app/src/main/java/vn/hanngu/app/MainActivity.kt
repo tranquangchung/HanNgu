@@ -36,6 +36,15 @@ class MainActivity : Activity() {
             webViewClient = object : WebViewClient() {
                 override fun shouldInterceptRequest(view: WebView, request: WebResourceRequest): WebResourceResponse? =
                     loader.shouldInterceptRequest(request.url)
+
+                // Links outside the bundled pages (credits, GitHub) open in the browser.
+                override fun shouldOverrideUrlLoading(view: WebView, request: WebResourceRequest): Boolean {
+                    if (request.url.host == "appassets.androidplatform.net") return false
+                    runCatching {
+                        startActivity(android.content.Intent(android.content.Intent.ACTION_VIEW, request.url))
+                    }
+                    return true
+                }
             }
             addJavascriptInterface(Bridge(), "HN")
         }
